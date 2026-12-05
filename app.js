@@ -31,7 +31,9 @@ const TIERS = ["S", "A", "B", "C", "D"];
 const ORDEN = { perfil: "Grupo", nombre: "Nombre", casa: "Casa", puntaje: "Mi puntaje", amigos: "Promedio de amigos", tier: "Tier" };
 const LISTAS = { todos: "Todos", "por-probar": "Por probar", probados: "Probados", tengo: "Los que tengo" };
 const YN = { usaria: "¿Lo usaría?", recomienda: "¿Lo recomendaría?", compraria: "¿Lo compraría?" };
+if (!PF.some((f) => f.id === "NV")) PF.push({ id: "NV", name: "Agregados", desc: "Perfumes que sumaste desde la página.", tipo: "grupo" });
 const PERFIL = Object.fromEntries(PF.map((f) => [f.id, f]));
+const BASE_IDS = new Set(P.map((p) => p.id));
 
 // ---------- Base de datos (Supabase): todos leen, solo el admin escribe ----------
 const SB_URL = "https://nuqgalljucvxjgywgezu.supabase.co";
@@ -97,14 +99,81 @@ function setOp(p, n, patch, wait = 0) {
 	return true;
 }
 
+// ---------- Perfumes agregados u ocultos desde la página ----------
+const splitList = (s) => String(s || "").split(/[,\n]/).map((x) => x.trim()).filter(Boolean).map((x) => x.charAt(0).toUpperCase() + x.slice(1));
+function buildPerfume(id, d, n) {
+	const pyr = d.salida || d.corazon || d.fondo ? { salida: splitList(d.salida), corazon: splitList(d.corazon), fondo: splitList(d.fondo) } : null;
+	return { id, n, nombre: d.nombre, casa: d.casa || "Casa por confirmar", perfil: PERFIL[d.grupo] ? d.grupo : "NV", insp: d.insp || "Por confirmar", inspCasa: "",
+		notas: [], notasTxt: "", acordes: [], acordesAprox: false, color: d.color || "#cfcac1", ...(d.color ? { colorFrasco: d.color } : {}),
+		sensacion: d.sensacion || "", temporada: null, temporadaTxt: "", momento: "", ocasiones: [], link: d.link || "",
+		piramide: pyr, notasPlano: null, fuente: "Agregado por vos", ...(d.foto ? { foto: d.foto } : {}),
+		probado: !!d.probado, tengo: d.tengo || "", tier: "", puntaje: null, favorito: false, opinion: "", resenas: {}, custom: true, datos: d };
+}
+let EXTRA = {};
+function applyExtra(rows) {
+	EXTRA = Object.fromEntries(rows.map((r) => [r.id, r]));
+	for (let i = P.length - 1; i >= 0; i--) if (P[i].custom || EXTRA[P[i].id]?.oculto) { BY.delete(P[i].id); P.splice(i, 1); }
+	rows.forEach((r, i) => { if (!r.oculto && r.datos?.nombre && !BASE_IDS.has(r.id)) { const p = buildPerfume(r.id, r.datos, 1000 + i); P.push(p); BY.set(p.id, p); } });
+}
+const slugify = (s) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+const grupoLabel = (f) => (f.id === "NV" ? f.name : f.tipo === "grupo" ? `Probados · ${f.name}` : `${f.id} · ${f.name}`);
+const GRUPO_OPTS = () => PF.map((f) => [f.id, grupoLabel(f)]);
+function addBody(p) {
+	const d = p?.datos || { grupo: "NV" };
+	const sel = (id, opts, v) => `<select class="txt" id="${id}">${opts.map(([k, l]) => `<option value="${esc(k)}" ${k === v ? "selected" : ""}>${esc(l)}</option>`).join("")}</select>`;
+	const f = (id, l, v, ph = "", req = false) => `<label class="lf"><span class="label">${l}</span><input class="txt" id="${id}" value="${esc(v || "")}" placeholder="${esc(ph)}" ${req ? "required" : ""}></label>`;
+	return `<form class="opt" id="add-form" data-edit="${p ? esc(p.id) : ""}">
+		${f("ad-nombre", "Nombre *", d.nombre, "Ej.: Khamrah Qahwa", true)}
+		${f("ad-casa", "Casa *", d.casa, "Ej.: Lattafa", true)}
+		${f("ad-insp", "Inspiración", d.insp, "Ej.: Angels' Share, Kilian")}
+		<label class="lf"><span class="label">Grupo</span>${sel("ad-grupo", GRUPO_OPTS(), d.grupo || "NV")}</label>
+		<div class="row">
+			<label class="lf" style="flex:1"><span class="label">¿Lo probé?</span>${sel("ad-probado", [["no", "No"], ["si", "Sí"]], d.probado ? "si" : "no")}</label>
+			<label class="lf" style="flex:1"><span class="label">¿Lo tengo?</span>${sel("ad-tengo", Object.entries(TENGO), d.tengo || "")}</label>
+		</div>
+		${f("ad-salida", "Notas de salida", d.salida, "Separadas por coma")}
+		${f("ad-corazon", "Notas de corazón", d.corazon, "Separadas por coma")}
+		${f("ad-fondo", "Notas de fondo", d.fondo, "Separadas por coma")}
+		${f("ad-link", "Link (Fragrantica o tienda)", d.link, "https://…")}
+		${f("ad-foto", "Link de la foto", d.foto, "https://… (opcional)")}
+		<label class="lf"><span class="label">Color del frasco</span><input type="color" id="ad-color" value="${esc(d.color || "#9a948b")}"></label>
+		<p class="hint">La pirámide, los acordes y la foto de Fragrantica no se pueden traer solos desde la página: si querés, pedímelos y los completo.</p>
+		<p class="hint" id="ad-msg" role="alert"></p>
+		<div class="row"><button class="btn">${p ? "Guardar cambios" : "Agregar perfume"}</button></div>
+	</form>`;
+}
+function openAdd(p) { lastFocus = document.activeElement; $("#settings-title").textContent = p ? "Editar perfume" : "Agregar perfume"; $("#settings-body").innerHTML = addBody(p); $("#settings").hidden = false; $("#ad-nombre").focus(); }
+async function saveAdd(form) {
+	const v = (id) => $("#" + id).value.trim();
+	const d = { nombre: v("ad-nombre"), casa: v("ad-casa"), insp: v("ad-insp"), grupo: v("ad-grupo"), probado: v("ad-probado") === "si", tengo: v("ad-tengo"),
+		salida: v("ad-salida"), corazon: v("ad-corazon"), fondo: v("ad-fondo"), link: v("ad-link"), foto: v("ad-foto"), color: $("#ad-color").value };
+	for (const k of ["link", "foto"]) if (d[k] && !/^https:\/\//i.test(d[k])) { $("#ad-msg").textContent = "Los links tienen que empezar con https://"; return; }
+	if (!d.nombre || !d.casa) return;
+	const id = form.dataset.edit || `x-${slugify(d.nombre + "-" + d.casa)}`;
+	if (!form.dataset.edit && BY.has(id)) { $("#ad-msg").textContent = "Ese perfume ya está en la lista."; return; }
+	$("#ad-msg").textContent = "Guardando…";
+	const { error } = await sb.from("perfumes_extra").upsert({ id, datos: d, oculto: false });
+	if (error) { $("#ad-msg").textContent = "No se pudo guardar: " + error.message; return; }
+	await dbLoad(); closeSettings(); toast(form.dataset.edit ? "Perfume actualizado" : `${d.nombre} agregado`);
+	const target = "#/p/" + id; if (location.hash === target) render(); else location.hash = target;
+}
+let CONFIRM_DEL = null;
+async function removePerfume(p) {
+	const { error } = p.custom ? await sb.from("perfumes_extra").delete().eq("id", p.id) : await sb.from("perfumes_extra").upsert({ id: p.id, oculto: true });
+	if (error) return toast("No se pudo quitar: " + error.message);
+	await dbLoad(); toast(`${p.nombre} quitado de la lista`); location.hash = "#/";
+}
+
 async function dbLoad() {
 	if (!sb) return;
 	try {
-		const [rv, op] = await Promise.all([
+		const [rv, op, ex] = await Promise.all([
 			sb.from("resenadores").select("nombre,orden").order("orden").order("creado"),
 			sb.from("opiniones").select("*").range(0, 9999),
+			sb.from("perfumes_extra").select("*").order("creado"),
 		]);
 		if (rv.error || op.error) throw rv.error || op.error;
+		if (!ex.error) applyExtra(ex.data);
 		if (rv.data.length) REV = rv.data.map((x) => x.nombre);
 		DB.rows = {};
 		for (const r of op.data) (DB.rows[r.perfume_id] ||= {})[r.resenador] = r;
@@ -316,8 +385,45 @@ function groups(list) {
 	if (UI.orden !== "perfil") return [[null, list]];
 	return PF.map((f) => [f, list.filter((p) => p.perfil === f.id)]).filter(([, l]) => l.length);
 }
+// ---------- Modo cata: perfumes por fila, reseñadores por columna ----------
+let EDITCELL = null;
+function cellView(p, n) {
+	const o = opOf(p, n), star = o.favorito || o.destacado;
+	if (!hasOp({ nota: o.puntaje, usaria: o.usaria, recomienda: o.recomienda, favorito: star })) return `<span class="c-empty">–</span>`;
+	const yn = (v, l) => v == null ? "" : `<i class="${v ? "y" : "n"}" title="${l}: ${v ? "sí" : "no"}">${l[0]}</i>`;
+	return `<b>${o.puntaje == null ? "–" : fmt(o.puntaje)}</b><span class="c-yn">${yn(o.usaria, "Usaría")}${yn(o.recomienda, "Recomienda")}${star ? `<i class="st" title="Destacado">★</i>` : ""}</span>`;
+}
+function cellEdit(p, n) {
+	const o = opOf(p, n), star = o.favorito || o.destacado;
+	const tg = (k, v, l) => `<button data-cyn="${k}" aria-pressed="${v === true}" class="${v === false ? "is-no" : ""}" title="${l}: ${v === true ? "sí" : v === false ? "no" : "sin responder"} (tocá para cambiar)">${v === false ? "✕ " : ""}${l}</button>`;
+	return `<div class="c-edit">
+		<input type="number" min="0" max="10" step="0.5" inputmode="decimal" value="${o.puntaje ?? ""}" data-cnota="${esc(p.id)}|${esc(n)}" aria-label="Nota de ${esc(n)}" placeholder="–">
+		<div class="seg">${tg("usaria", o.usaria, "Usaría")}${tg("recomienda", o.recomienda, "Recom.")}<button data-cyn="star" aria-pressed="${star}" title="Destacado">★</button></div>
+		<button class="link" data-cdone>Listo</button>
+	</div>`;
+}
+function cataTable(list) {
+	const cols = REV;
+	const head = `<tr><th class="c-pf" scope="col">Perfume</th>${cols.map((n) => `<th scope="col">${esc(n)}</th>`).join("")}<th scope="col">Prom.</th></tr>`;
+	const rowsFor = (l) => l.map((p) => {
+		const vals = cols.map((n) => opOf(p, n).puntaje).filter((x) => x != null);
+		const av = vals.length ? Math.round((vals.reduce((s, x) => s + x, 0) / vals.length) * 10) / 10 : null;
+		return `<tr style="${vars(p)}"><th class="c-pf" scope="row"><a href="#/p/${p.id}">${thumb(p)}<span><b>${esc(p.nombre)}</b><small>${esc(p.casa)}</small></span></a></th>
+			${cols.map((n) => {
+				const k = p.id + "|" + n, ed = EDITCELL === k;
+				return `<td class="${ed ? "editing" : ""}">${ed ? cellEdit(p, n) : canEdit() ? `<button class="c-btn" data-cell="${esc(k)}" aria-label="Editar ${esc(n)} en ${esc(p.nombre)}">${cellView(p, n)}</button>` : cellView(p, n)}</td>`;
+			}).join("")}
+			<td class="c-avg">${av == null ? "–" : fmt(av)}</td></tr>`;
+	}).join("");
+	return `<p class="hint c-legend">Nota · <i class="y">U</i> lo usaría · <i class="y">R</i> lo recomienda · ★ destacado${canEdit() ? " · Tocá una casilla para editarla." : ""}</p>
+		<div class="cata-wrap"><table class="cata">
+		<thead>${head}</thead>
+		${groups(list).map(([f, l]) => `<tbody>${f ? `<tr class="c-group"><th colspan="${cols.length + 2}">${esc(grupoLabel(f))}</th></tr>` : ""}${rowsFor(l)}</tbody>`).join("")}
+	</table></div>`;
+}
 function listBody(list) {
 	if (!list.length) return `<div class="empty"><p>Nada coincide con esos filtros.</p><button class="btn" data-clearall>Limpiar filtros</button></div>`;
+	if (UI.vista === "cata") return cataTable(list);
 	if (UI.vista === "lista") {
 		return `<div class="table" role="table">
 			<div class="trow thead" role="row"><span>#</span><span></span><span>Perfume</span><span>Acordes</span><span>Temporada</span><span>Estado</span><span>Tier</span><span>Mía</span><span></span></div>
@@ -336,7 +442,7 @@ function listView() {
 	return `<div class="head">
 			<div><h1>${UI.lista === "todos" ? "Perfumes" : LISTAS[UI.lista]}</h1>
 			<p>${list.length} perfumes · ${porProbar} por probar · ${probados} probados · ${tengo} en mi colección · ${favs} favoritos</p></div>
-			<div class="head-tools"><button class="btn ghost" data-genlist>${ICON.list}Generar lista</button>
+			<div class="head-tools">${canEdit() ? `<button class="btn ghost" data-add>+ Agregar perfume</button>` : ""}<button class="btn ghost" data-genlist>${ICON.list}Generar lista</button>
 			<div class="seg lista-seg" role="group" aria-label="Lista">${Object.entries(LISTAS).map(([k, v]) => `<button data-lista="${k}" aria-pressed="${UI.lista === k}">${v}</button>`).join("")}</div></div>
 		</div>
 		${pills()}
@@ -451,6 +557,10 @@ function pdpView(p) {
 					${p.link ? `<a class="btn" href="${esc(p.link)}" target="_blank" rel="noopener">Ver en ${ref} ${ICON.ext}</a>` : ""}
 					<a class="btn ghost" href="${TIENDAS}" target="_blank" rel="noopener">Tiendas y precios ${ICON.ext}</a>
 				</div>
+				${canEdit() ? `<div class="admin-row">
+					${p.custom ? `<button class="link" data-editp="${esc(p.id)}">Editar datos del perfume</button>` : ""}
+					<button class="link danger" data-delp="${esc(p.id)}">${CONFIRM_DEL === p.id ? "¿Seguro? Tocá de nuevo para quitarlo" : "Quitar de la lista"}</button>
+				</div>` : ""}
 			</div>
 		</div>`;
 }
@@ -464,6 +574,7 @@ function setTint(p) {
 function render(animate) {
 	const p = route(), v = $("#view");
 	const draw = () => {
+		v.classList.toggle("still", !animate);
 		v.innerHTML = p ? pdpView(p) : listView();
 		document.title = p ? `${p.nombre} · Perfumería` : "Perfumería · Lucas Gaetani";
 		setTint(p);
@@ -475,13 +586,14 @@ function render(animate) {
 function refreshList() {
 	const list = sorted(P.filter(matches));
 	const keep = document.activeElement?.id;
+	$("#view").classList.add("still");
 	$("#view").innerHTML = listView();
 	if (keep) $("#" + keep)?.focus();
 	return list;
 }
 let lastRoute = null;
 window.addEventListener("hashchange", () => {
-	OPTAB = "mia"; EDITING = null;
+	OPTAB = "mia"; EDITING = null; CONFIRM_DEL = null;
 	const was = lastRoute, p = render(true);
 	lastRoute = p;
 	if (p) window.scrollTo({ top: 0 });
@@ -507,6 +619,18 @@ document.addEventListener("click", (e) => {
 	if (d.untag) { F[d.untag].delete(d.v); return refreshList(); }
 	if (d.unq !== undefined) { Q = ""; $("#q").value = ""; return refreshList(); }
 	if (d.note) { e.preventDefault(); Q = d.note; $("#q").value = Q; location.hash = "#/"; return; }
+	if (d.add !== undefined) return openAdd();
+	if (d.editp) return openAdd(BY.get(d.editp));
+	if (d.delp) { const p = BY.get(d.delp); if (CONFIRM_DEL !== p.id) { CONFIRM_DEL = p.id; return render(); } CONFIRM_DEL = null; removePerfume(p); return; }
+	if (d.cell) { EDITCELL = d.cell; const y = window.scrollY; refreshList(); window.scrollTo(0, y); $(".c-edit input")?.focus(); return; }
+	if (d.cdone !== undefined) { EDITCELL = null; const y = window.scrollY; refreshList(); window.scrollTo(0, y); return; }
+	if (d.cyn && EDITCELL) {
+		const [id, n] = EDITCELL.split("|"), p = BY.get(id), o = opOf(p, n);
+		// Sí → No → sin respuesta → Sí
+		const next = (v) => (v === true ? false : v === false ? null : true);
+		const patch = d.cyn === "star" ? { favorito: !(o.favorito || o.destacado), destacado: false } : { [d.cyn]: next(o[d.cyn]) };
+		setOp(p, n, patch); const y = window.scrollY; refreshList(); window.scrollTo(0, y); return;
+	}
 	if (d.genlist !== undefined) { if (openPop) { openPop = null; refreshList(); } return openGen(); }
 	if (d.lista) { UI.lista = d.lista; save("mp.ui", UI); return refreshList(); }
 	if (d.optab) { OPTAB = d.optab; EDITING = null; return render(); }
@@ -537,6 +661,11 @@ document.addEventListener("input", (e) => {
 	const t = e.target;
 	if (t.id === "q") { Q = t.value.trim(); if (route()) { location.hash = "#/"; } else { const pos = t.selectionStart; refreshList(); t.focus(); t.setSelectionRange(pos, pos); } }
 	if (t.id === "puntaje") { const v = Number(t.value); $("#puntaje-out").innerHTML = `${fmt(v)}<small> /10</small>`; setOp(route(), actor(), { puntaje: v }, 700); }
+	if (t.dataset.cnota) {
+		const [id, n] = t.dataset.cnota.split("|"), raw = t.value.replace(",", ".");
+		const v = raw === "" ? null : Math.max(0, Math.min(10, Math.round(Number(raw) * 2) / 2));
+		if (raw === "" || !Number.isNaN(v)) setOp(BY.get(id), n, { puntaje: v }, 700);
+	}
 	if (t.id === "fr-nota") { FRDRAFT.nota = Number(t.value); $("#fr-out").innerHTML = `${fmt(FRDRAFT.nota)}<small> /10</small>`; }
 	if (t.id === "opinion") { clearTimeout(opTimer); $("#saved").textContent = "Guardando…"; setOp(route(), actor(), { opinion: t.value }, 800); }
 });
@@ -748,6 +877,7 @@ $("#settings").addEventListener("click", (e) => {
 $("#settings").addEventListener("submit", (e) => {
 	e.preventDefault();
 	if (e.target.id === "login-form") return doLogin();
+	if (e.target.id === "add-form") return saveAdd(e.target);
 	const n = $("#rev-new").value.trim().replace(/\s+/g, " ");
 	if (!n || REV.some((x) => x.toLowerCase() === n.toLowerCase())) return;
 	sb.from("resenadores").insert({ nombre: n, orden: REV.length }).then(({ error }) => {
