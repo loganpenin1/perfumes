@@ -2,7 +2,7 @@
 // Todo es JavaScript sin dependencias. Los datos vienen de data.js.
 "use strict";
 
-const P = window.PERFUMES, PF = window.PERFILES, AC = window.ACORDES;
+const P = window.PERFUMES, PF = window.PERFILES;
 const BY = new Map(P.map((p) => [p.id, p]));
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -39,7 +39,9 @@ let Q = "", openPop = null, listScroll = 0;
 
 // ---------- Piezas ----------
 const c1 = (p) => p.colorFrasco || p.color;
-const c2 = (p) => (p.acordes[1] ? AC[p.acordes[1].k].color : c1(p));
+const c2 = (p) => (p.colorFrasco ? `color-mix(in srgb, ${p.colorFrasco} 62%, #0c0c0c)` : p.acordes[1]?.c || c1(p));
+const allNotes = (p) => (p.piramide ? [...p.piramide.salida, ...p.piramide.corazon, ...p.piramide.fondo] : p.notasPlano || p.notas);
+const showPhoto = (p) => p.foto && AP.frascos !== "dibujos";
 const vars = (p) => `--c1:${c1(p)};--c2:${c2(p)}`;
 const sdot = (k) => `<span class="sdot" style="background:var(--s-${k})"></span>`;
 const fmt = (n) => (n == null || n === "" ? "—" : String(n).replace(".", ","));
@@ -53,12 +55,19 @@ const ICON = {
 
 function stripe(p) {
 	const a = p.acordes.slice(0, 4), tot = a.reduce((s, x) => s + x.v, 0) || 1;
-	return `<div class="stripe" aria-hidden="true">${a.map((x) => `<i style="width:${(x.v / tot) * 100}%;background:${AC[x.k].color}"></i>`).join("")}</div>`;
+	return `<div class="stripe" aria-hidden="true">${a.map((x) => `<i style="width:${(x.v / tot) * 100}%;background:${x.c}"></i>`).join("")}</div>`;
 }
 function visual(p) {
-	if (p.foto) return `<img src="${esc(p.foto)}" alt="Frasco de ${esc(p.nombre)}" loading="lazy">`;
+	if (showPhoto(p)) return `<img src="${esc(p.foto)}" alt="Frasco de ${esc(p.nombre)}" loading="lazy" decoding="async">`;
 	return `<div class="bottle" aria-hidden="true"><span class="cap"></span><span class="neck"></span><span class="body"></span></div>`;
 }
+// Si una foto no carga (la fuente la movió o la bloqueó), queda el dibujo con el color del frasco
+const DRAWN = `<div class="bottle" aria-hidden="true"><span class="cap"></span><span class="neck"></span><span class="body"></span></div>`;
+document.addEventListener("error", (e) => {
+	const img = e.target;
+	if (img.tagName !== "IMG" || !img.closest(".tile, .pdp-visual")) return;
+	const box = img.closest(".tile, .pdp-visual"); box.classList.remove("photo"); img.outerHTML = DRAWN;
+}, true);
 const favBtn = (p, m, cls) => `<button class="${cls}${m.favorito ? " on" : ""}" data-fav="${p.id}" aria-pressed="${m.favorito}" aria-label="${m.favorito ? "Quitar de favoritos" : "Agregar a favoritos"}">${ICON.heart}</button>`;
 
 // ---------- Filtrar y ordenar ----------
@@ -71,8 +80,8 @@ function matches(p) {
 	if (F.casa.size && !F.casa.has(p.casa)) return false;
 	if (F.fav && !m.favorito) return false;
 	if (Q) {
-		const hay = norm([p.nombre, p.casa, p.insp, p.inspCasa, p.notas.join(" "), PERFIL[p.perfil].name, p.ocasiones.join(" "),
-			p.acordes.map((a) => AC[a.k].name).join(" "), m.opinion].join(" "));
+		const hay = norm([p.nombre, p.casa, p.insp, p.inspCasa, p.notas.join(" "), allNotes(p).join(" "), PERFIL[p.perfil].name, p.ocasiones.join(" "),
+			p.acordes.map((a) => a.n).join(" "), m.opinion].join(" "));
 		if (!norm(Q).split(/\s+/).filter(Boolean).every((w) => hay.includes(w))) return false;
 	}
 	return true;
@@ -139,7 +148,7 @@ function activeTags() {
 function card(p) {
 	const m = mine(p);
 	return `<article class="card" style="${vars(p)}">
-		<a class="tile" href="#/p/${p.id}" aria-label="${esc(p.nombre)}, ${esc(p.casa)}">${visual(p)}</a>
+		<a class="tile${showPhoto(p) ? " photo" : ""}" href="#/p/${p.id}" aria-label="${esc(p.nombre)}, ${esc(p.casa)}">${visual(p)}</a>
 		${m.tier ? `<span class="badge" aria-label="Tier ${m.tier}">${m.tier}</span>` : ""}
 		${favBtn(p, m, "card-fav")}
 		<a class="card-txt" href="#/p/${p.id}" tabindex="-1">
@@ -205,7 +214,7 @@ function pdpView(p) {
 			<div class="pdp-step"><a href="#/p/${prev.id}" aria-label="Anterior: ${esc(prev.nombre)}">${ICON.left}</a><span>${i + 1} / ${P.length}</span><a href="#/p/${next.id}" aria-label="Siguiente: ${esc(next.nombre)}">${ICON.right}</a></div>
 		</nav>
 		<div class="pdp" style="${vars(p)}">
-			<div class="pdp-visual">${visual(p)}</div>
+			<div class="pdp-visual${showPhoto(p) ? " photo" : ""}">${visual(p)}</div>
 			<div class="pdp-info">
 				<div class="pdp-title">
 					<span class="label">${f.id} · ${esc(f.name)}</span>
@@ -228,12 +237,17 @@ function pdpView(p) {
 					<span class="hint" id="saved">${MINE[p.id]?.editado ? "Guardado en este navegador" : "Se guarda solo, en este navegador"}</span>
 				</section>
 
-				<section class="sec"><span class="label">Acordes <span style="text-transform:none;letter-spacing:0;font-weight:400">(aproximados, según las notas)</span></span>
-					<div class="bars">${p.acordes.map((a, j) => `<div class="bar"><span>${AC[a.k].name}</span><div><i style="width:${a.v}%;background:${AC[a.k].color};animation-delay:${j * 60}ms"></i></div></div>`).join("")}</div>
+				<section class="sec"><span class="label">Acordes principales <span class="src">${p.acordesAprox ? "aproximados, según las notas" : "según Fragrantica"}</span></span>
+					<div class="bars">${p.acordes.map((a, j) => `<div class="bar"><span>${esc(a.n)}</span><div><i style="width:${a.v}%;background:${a.c};animation-delay:${j * 50}ms"></i></div></div>`).join("")}</div>
 				</section>
 
-				<section class="sec"><span class="label">Notas clave</span>
-					<div class="chips">${p.notas.map((n) => `<a class="chip" href="#/" data-note="${esc(n)}">${esc(n)}</a>`).join("")}</div>
+				<section class="sec"><span class="label">Pirámide olfativa <span class="src">${p.fuente === "Documento" ? "notas clave de tu doc" : "según " + p.fuente}</span></span>
+					${p.piramide ? `<div class="pyr">
+						${[["salida", "Salida", "Lo primero, los primeros minutos"], ["corazon", "Corazón", "Lo que queda las primeras horas"], ["fondo", "Fondo", "El final, lo que dura en la piel"]]
+							.filter(([k]) => p.piramide[k].length)
+							.map(([k, l, d]) => `<div class="pyr-row"><div class="pyr-lbl"><b>${l}</b><span>${d}</span></div><div class="chips">${p.piramide[k].map((n) => `<a class="chip" href="#/" data-note="${esc(n)}">${esc(n)}</a>`).join("")}</div></div>`).join("")}
+					</div>` : `<div class="chips">${allNotes(p).map((n) => `<a class="chip" href="#/" data-note="${esc(n)}">${esc(n)}</a>`).join("")}</div>
+					<p class="hint">${p.fuente === "Documento" ? "No encontré la pirámide publicada de este perfume." : p.fuente + " no lo separa en salida, corazón y fondo."}</p>`}
 					${p.notasTxt.includes(".") && p.notasTxt.split(".").filter(Boolean).length > 1 ? `<p class="hint">${esc(p.notasTxt)}</p>` : ""}
 				</section>
 
@@ -348,7 +362,7 @@ function toast(msg) {
 
 // ---------- Apariencia ----------
 const ACENTOS = [["Grafito", ""], ["Salvia", "#56735f"], ["Niebla", "#52698a"], ["Arcilla", "#9a5f45"], ["Lila", "#74649a"], ["Oliva", "#686d3c"]];
-let AP = Object.assign({ tema: "light", fuente: "moderna", bordes: "suave", tamano: "m", acento: "", tinte: 30 }, load("mp.apariencia", {}));
+let AP = Object.assign({ tema: "light", frascos: "fotos", fuente: "moderna", bordes: "suave", tamano: "m", acento: "", tinte: 30 }, load("mp.apariencia", {}));
 const darkMQ = matchMedia("(prefers-color-scheme: dark)");
 function applyAp() {
 	const h = document.documentElement;
@@ -371,6 +385,8 @@ function settingsBody() {
 	return segOpt("tema", "Tema", [["light", "Claro"], ["dark", "Oscuro"], ["auto", "Según el sistema"]]) +
 		`<div class="opt"><span class="label">Color de acento</span><div class="swatches">
 			${ACENTOS.map(([n, c]) => `<button class="swatch" style="--sw:${c || "var(--fg)"}" data-ap="acento" data-val="${c}" aria-pressed="${AP.acento === c}" aria-label="${n}" title="${n}"></button>`).join("")}</div></div>` +
+		segOpt("frascos", "Frascos", [["fotos", "Fotos"], ["dibujos", "Dibujos"]]) +
+		`<p class="hint" style="margin-top:-8px;padding-bottom:12px">Con “Fotos”, los que no tienen foto se muestran dibujados igual.</p>` +
 		segOpt("fuente", "Tipografía", [["moderna", "Moderna"], ["editorial", "Editorial"], ["tecnica", "Técnica"]]) +
 		segOpt("bordes", "Bordes", [["recto", "Rectos"], ["suave", "Suaves"], ["redondo", "Redondos"]]) +
 		segOpt("tamano", "Tamaño de tarjetas", [["s", "Chicas"], ["m", "Medianas"], ["l", "Grandes"]]) +
@@ -388,8 +404,8 @@ $("#settings-btn").addEventListener("click", openSettings);
 $("#settings").addEventListener("click", (e) => {
 	if (e.target.closest("[data-close]")) return closeSettings();
 	const b = e.target.closest("[data-ap]");
-	if (b) { AP[b.dataset.ap] = b.dataset.val; applyAp(); $("#settings-body").innerHTML = settingsBody(); $(`[data-ap="${b.dataset.ap}"][data-val="${CSS.escape(b.dataset.val)}"]`)?.focus(); }
-	if (e.target.id === "reset-ap") { AP = { tema: "light", fuente: "moderna", bordes: "suave", tamano: "m", acento: "", tinte: 30 }; applyAp(); $("#settings-body").innerHTML = settingsBody(); }
+	if (b) { AP[b.dataset.ap] = b.dataset.val; applyAp(); if (b.dataset.ap === "frascos") render(); $("#settings-body").innerHTML = settingsBody(); $(`[data-ap="${b.dataset.ap}"][data-val="${CSS.escape(b.dataset.val)}"]`)?.focus(); }
+	if (e.target.id === "reset-ap") { AP = { tema: "light", frascos: "fotos", fuente: "moderna", bordes: "suave", tamano: "m", acento: "", tinte: 30 }; applyAp(); render(); $("#settings-body").innerHTML = settingsBody(); }
 	if (e.target.id === "export") {
 		const blob = new Blob([JSON.stringify({ version: 1, exportado: new Date().toISOString(), mio: MINE }, null, 2)], { type: "application/json" });
 		const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = `perfumeria-mis-datos-${new Date().toISOString().slice(0, 10)}.json`; a.click();
