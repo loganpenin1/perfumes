@@ -48,6 +48,42 @@ window.PERFILES = [
   "name": "Vainilla, frutos secos y resinas",
   "desc": "Dulzor envolvente, humo y matices licorosos.",
   "nota": "Ron, brandy o ciruela licorosa pueden pesar tanto como la vainilla. Affection aporta frutos secos, flores y textura lechosa."
+ },
+ {
+  "id": "C1",
+  "name": "Cata 1",
+  "desc": "La primera tanda de decants que probamos.",
+  "tipo": "grupo"
+ },
+ {
+  "id": "C2",
+  "name": "Cata 2",
+  "desc": "Segundo pedido, con las correcciones que hiciste después.",
+  "tipo": "grupo"
+ },
+ {
+  "id": "C3",
+  "name": "Cata 3",
+  "desc": "Tercer pedido, probado con Marce, Belu, Franco y Romi.",
+  "tipo": "grupo"
+ },
+ {
+  "id": "DV",
+  "name": "Otras pruebas y devoluciones",
+  "desc": "Decants, muestras de amigos y frascos que comentaste después.",
+  "tipo": "grupo"
+ },
+ {
+  "id": "PR",
+  "name": "Míos y originales",
+  "desc": "Perfumes que tenés o tuviste, y originales que probaste.",
+  "tipo": "grupo"
+ },
+ {
+  "id": "PE",
+  "name": "Comprados, sin opinión todavía",
+  "desc": "Están en tus pedidos, pero no anotaste qué te parecieron.",
+  "tipo": "grupo"
  }
 ];
 window.PERFUMES = [
@@ -5435,5 +5471,11473 @@ window.PERFUMES = [
   "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.86871.jpg",
   "acordesAprox": false,
   "colorFrasco": "#8a8a3a"
+ },
+ {
+  "id": "sauvage-elixir-dior",
+  "n": 100,
+  "nombre": "Sauvage Elixir",
+  "casa": "Dior",
+  "perfil": "C1",
+  "insp": "Original",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Especiado cálido",
+    "v": 100,
+    "c": "#CC3300"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 82,
+    "c": "#83C928"
+   },
+   {
+    "n": "Aromático",
+    "v": 79,
+    "c": "#37a089"
+   },
+   {
+    "n": "Amaderado",
+    "v": 79,
+    "c": "#774414"
+   },
+   {
+    "n": "Lavanda",
+    "v": 77,
+    "c": "#9B7DB8"
+   },
+   {
+    "n": "Especiado suave",
+    "v": 69,
+    "c": "#E27752"
+   },
+   {
+    "n": "Canela",
+    "v": 61,
+    "c": "#D2691E"
+   },
+   {
+    "n": "Ámbar",
+    "v": 54,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Atalcado",
+    "v": 50,
+    "c": "#EEDDCC"
+   },
+   {
+    "n": "Balsámico",
+    "v": 49,
+    "c": "#ad8359"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#CC3300",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Dior/Sauvage-Elixir-68415.html",
+  "piramide": {
+   "salida": [
+    "Nuez moscada",
+    "Canela",
+    "Cardamomo",
+    "Pomelo"
+   ],
+   "corazon": [
+    "Lavanda"
+   ],
+   "fondo": [
+    "Regaliz",
+    "Sándalo",
+    "Ámbar",
+    "Pachulí",
+    "Vetiver de Haití"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.68415.jpg",
+  "colorFrasco": "#1d2433",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": 5,
+  "favorito": false,
+  "opinion": "En mi resumen de la primera cata, de los que menos me gustaron.",
+  "usaria": false,
+  "recomienda": false,
+  "compraria": null,
+  "resenas": {
+   "Diego": {
+    "nota": 5,
+    "usaria": false,
+    "recomienda": false,
+    "destacado": false
+   }
+  }
+ },
+ {
+  "id": "9pm-afnan",
+  "n": 101,
+  "nombre": "9PM",
+  "casa": "Afnan",
+  "perfil": "C1",
+  "insp": "Ultra Male, Jean Paul Gaultier",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Vainilla",
+    "v": 100,
+    "c": "#FFFEC0"
+   },
+   {
+    "n": "Ámbar",
+    "v": 63,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Especiado cálido",
+    "v": 60,
+    "c": "#CC3300"
+   },
+   {
+    "n": "Frutal",
+    "v": 57,
+    "c": "#FC4B29"
+   },
+   {
+    "n": "Canela",
+    "v": 55,
+    "c": "#D2691E"
+   },
+   {
+    "n": "Dulce",
+    "v": 55,
+    "c": "#ee363b"
+   },
+   {
+    "n": "Lavanda",
+    "v": 54,
+    "c": "#9B7DB8"
+   },
+   {
+    "n": "Fresco",
+    "v": 51,
+    "c": "#9be5ed"
+   },
+   {
+    "n": "Aromático",
+    "v": 51,
+    "c": "#37a089"
+   },
+   {
+    "n": "Atalcado",
+    "v": 50,
+    "c": "#EEDDCC"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#FFFEC0",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Afnan/9pm-65414.html",
+  "piramide": {
+   "salida": [
+    "Manzana",
+    "Canela",
+    "Lavanda silvestre",
+    "Bergamota"
+   ],
+   "corazon": [
+    "Azahar",
+    "Muguet"
+   ],
+   "fondo": [
+    "Vainilla",
+    "Haba tonka",
+    "Ámbar",
+    "Pachulí"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.65414.jpg",
+  "colorFrasco": "#232323",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": 6,
+  "favorito": false,
+  "opinion": "En mi resumen de la primera cata, de los que más me gustaron.",
+  "usaria": false,
+  "recomienda": true,
+  "compraria": null,
+  "resenas": {
+   "Diego": {
+    "nota": 6,
+    "usaria": false,
+    "recomienda": true,
+    "destacado": false
+   }
+  }
+ },
+ {
+  "id": "9am-dive-afnan",
+  "n": 102,
+  "nombre": "9AM Dive",
+  "casa": "Afnan",
+  "perfil": "C1",
+  "insp": "Por confirmar",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Frutal",
+    "v": 100,
+    "c": "#FC4B29"
+   },
+   {
+    "n": "Verde",
+    "v": 98,
+    "c": "#0E8C1D"
+   },
+   {
+    "n": "Amaderado",
+    "v": 95,
+    "c": "#774414"
+   },
+   {
+    "n": "Cítrico",
+    "v": 88,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 87,
+    "c": "#83C928"
+   },
+   {
+    "n": "Aromático",
+    "v": 86,
+    "c": "#37a089"
+   },
+   {
+    "n": "Fresco",
+    "v": 82,
+    "c": "#9be5ed"
+   },
+   {
+    "n": "Especiado suave",
+    "v": 54,
+    "c": "#E27752"
+   },
+   {
+    "n": "Especiado cálido",
+    "v": 54,
+    "c": "#CC3300"
+   },
+   {
+    "n": "Balsámico",
+    "v": 49,
+    "c": "#ad8359"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#FC4B29",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Afnan/9am-Dive-78611.html",
+  "piramide": {
+   "salida": [
+    "Limón",
+    "Menta",
+    "Grosella negra",
+    "Pimienta rosa"
+   ],
+   "corazon": [
+    "Manzana",
+    "Cedro",
+    "Incienso"
+   ],
+   "fondo": [
+    "Jengibre",
+    "Sándalo",
+    "Pachulí",
+    "Jazmín"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.78611.jpg",
+  "colorFrasco": "#7fb6d6",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": 7,
+  "favorito": false,
+  "opinion": "En mi resumen de la primera cata, de los que más me gustaron.",
+  "usaria": true,
+  "recomienda": true,
+  "compraria": null,
+  "resenas": {
+   "Diego": {
+    "nota": 7,
+    "usaria": true,
+    "recomienda": true,
+    "destacado": false
+   }
+  }
+ },
+ {
+  "id": "club-de-nuit-intense-man-armaf",
+  "n": 103,
+  "nombre": "Club de Nuit Intense Man",
+  "casa": "Armaf",
+  "perfil": "C1",
+  "insp": "Aventus, Creed",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Cítrico",
+    "v": 100,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Frutal",
+    "v": 70,
+    "c": "#FC4B29"
+   },
+   {
+    "n": "Cuero",
+    "v": 61,
+    "c": "#78483A"
+   },
+   {
+    "n": "Ahumado",
+    "v": 55,
+    "c": "#827487"
+   },
+   {
+    "n": "Amaderado",
+    "v": 55,
+    "c": "#774414"
+   },
+   {
+    "n": "Aromático",
+    "v": 54,
+    "c": "#37a089"
+   },
+   {
+    "n": "Dulce",
+    "v": 51,
+    "c": "#ee363b"
+   },
+   {
+    "n": "Fresco",
+    "v": 51,
+    "c": "#9be5ed"
+   },
+   {
+    "n": "Almizclado",
+    "v": 46,
+    "c": "#E7D8EA"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#F9FF52",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Armaf/Club-de-Nuit-Intense-Man-34696.html",
+  "piramide": {
+   "salida": [
+    "Limón",
+    "Ananá",
+    "Bergamota",
+    "Grosella negra",
+    "Manzana"
+   ],
+   "corazon": [
+    "Abedul",
+    "Jazmín",
+    "Rosa"
+   ],
+   "fondo": [
+    "Almizcle",
+    "Ámbar gris",
+    "Pachulí",
+    "Vainilla"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.34696.jpg",
+  "colorFrasco": "#222222",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": 5,
+  "favorito": false,
+  "opinion": "En mi resumen de la primera cata, de los que menos me gustaron.",
+  "usaria": false,
+  "recomienda": false,
+  "compraria": null,
+  "resenas": {
+   "Diego": {
+    "nota": 5,
+    "usaria": false,
+    "recomienda": false,
+    "destacado": false
+   }
+  }
+ },
+ {
+  "id": "club-de-nuit-urban-man-elixir-armaf",
+  "n": 104,
+  "nombre": "Club de Nuit Urban Man Elixir",
+  "casa": "Armaf",
+  "perfil": "C1",
+  "insp": "Por confirmar",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Ámbar",
+    "v": 100,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Aromático",
+    "v": 82,
+    "c": "#37a089"
+   },
+   {
+    "n": "Cítrico",
+    "v": 74,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 73,
+    "c": "#83C928"
+   },
+   {
+    "n": "Almizclado",
+    "v": 67,
+    "c": "#E7D8EA"
+   },
+   {
+    "n": "Amaderado",
+    "v": 66,
+    "c": "#774414"
+   },
+   {
+    "n": "Lavanda",
+    "v": 58,
+    "c": "#9B7DB8"
+   },
+   {
+    "n": "Especiado suave",
+    "v": 54,
+    "c": "#E27752"
+   },
+   {
+    "n": "Especiado cálido",
+    "v": 46,
+    "c": "#CC3300"
+   },
+   {
+    "n": "Herbal",
+    "v": 45,
+    "c": "#6CA47F"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#bc4d10",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Armaf/Club-De-Nuit-Urban-Elixir-77860.html",
+  "piramide": {
+   "salida": [
+    "Bergamota",
+    "Pimienta rosa",
+    "Azahar",
+    "Jazmín"
+   ],
+   "corazon": [
+    "Lavanda",
+    "Elemí",
+    "Geranio",
+    "Vetiver",
+    "Azafrán",
+    "Caléndula"
+   ],
+   "fondo": [
+    "Ambroxan",
+    "Ámbar",
+    "Cedro",
+    "Pachulí",
+    "Láudano"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.77860.jpg",
+  "colorFrasco": "#3b3b3b",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": 8,
+  "favorito": false,
+  "opinion": "En mi resumen de la primera cata, de los que más me gustaron.",
+  "usaria": true,
+  "recomienda": true,
+  "compraria": null,
+  "resenas": {
+   "Diego": {
+    "nota": 8,
+    "usaria": true,
+    "recomienda": true,
+    "destacado": false
+   }
+  }
+ },
+ {
+  "id": "club-de-nuit-blue-iconic-armaf",
+  "n": 105,
+  "nombre": "Club de Nuit Blue Iconic",
+  "casa": "Armaf",
+  "perfil": "C1",
+  "insp": "Bleu de Chanel, Chanel",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Cítrico",
+    "v": 100,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Amaderado",
+    "v": 95,
+    "c": "#774414"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 72,
+    "c": "#83C928"
+   },
+   {
+    "n": "Ámbar",
+    "v": 67,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Aromático",
+    "v": 65,
+    "c": "#37a089"
+   },
+   {
+    "n": "Fresco",
+    "v": 51,
+    "c": "#9be5ed"
+   },
+   {
+    "n": "Especiado cálido",
+    "v": 49,
+    "c": "#CC3300"
+   },
+   {
+    "n": "Balsámico",
+    "v": 47,
+    "c": "#ad8359"
+   },
+   {
+    "n": "Ahumado",
+    "v": 46,
+    "c": "#827487"
+   },
+   {
+    "n": "Verde",
+    "v": 46,
+    "c": "#0E8C1D"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#F9FF52",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Armaf/Club-de-Nuit-Blue-Iconic-78475.html",
+  "piramide": {
+   "salida": [
+    "Pomelo",
+    "Limón",
+    "Menta",
+    "Pimienta rosa",
+    "Cilantro"
+   ],
+   "corazon": [
+    "Jengibre",
+    "Melón",
+    "Jazmín",
+    "Nuez moscada"
+   ],
+   "fondo": [
+    "Notas amaderadas",
+    "Incienso",
+    "Sándalo",
+    "Ámbar",
+    "Cedro",
+    "Pachulí",
+    "Láudano"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.78475.jpg",
+  "colorFrasco": "#2f5fae",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": 8,
+  "favorito": false,
+  "opinion": "En mi resumen de la primera cata, de los que más me gustaron.",
+  "usaria": true,
+  "recomienda": true,
+  "compraria": null,
+  "resenas": {
+   "Diego": {
+    "nota": 7,
+    "usaria": false,
+    "recomienda": false,
+    "destacado": false
+   }
+  }
+ },
+ {
+  "id": "hawas-kobra-rasasi",
+  "n": 106,
+  "nombre": "Hawas Kobra",
+  "casa": "Rasasi",
+  "perfil": "C1",
+  "insp": "Por confirmar",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Cítrico",
+    "v": 100,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 86,
+    "c": "#83C928"
+   },
+   {
+    "n": "Fresco",
+    "v": 68,
+    "c": "#9be5ed"
+   },
+   {
+    "n": "Verde",
+    "v": 61,
+    "c": "#0E8C1D"
+   },
+   {
+    "n": "Almizclado",
+    "v": 54,
+    "c": "#E7D8EA"
+   },
+   {
+    "n": "Amaderado",
+    "v": 47,
+    "c": "#774414"
+   },
+   {
+    "n": "Atalcado",
+    "v": 47,
+    "c": "#EEDDCC"
+   },
+   {
+    "n": "Floral blanco",
+    "v": 44,
+    "c": "#edf2fb"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#F9FF52",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Rasasi/Hawas-Kobra-112706.html",
+  "piramide": {
+   "salida": [
+    "Jengibre",
+    "Bergamota",
+    "Mandarina"
+   ],
+   "corazon": [
+    "Té verde",
+    "Neroli",
+    "Canela"
+   ],
+   "fondo": [
+    "Almizcle",
+    "Notas amaderadas",
+    "Ámbar"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.112706.jpg",
+  "colorFrasco": "#262626",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": 6,
+  "favorito": false,
+  "opinion": "En mi resumen de la primera cata, de los que menos me gustaron.",
+  "usaria": false,
+  "recomienda": true,
+  "compraria": null,
+  "resenas": {
+   "Diego": {
+    "nota": 8,
+    "usaria": true,
+    "recomienda": true,
+    "destacado": false
+   }
+  }
+ },
+ {
+  "id": "turathi-blue-afnan",
+  "n": 107,
+  "nombre": "Turathi Blue",
+  "casa": "Afnan",
+  "perfil": "C1",
+  "insp": "Por confirmar",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Cítrico",
+    "v": 100,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Almizclado",
+    "v": 72,
+    "c": "#E7D8EA"
+   },
+   {
+    "n": "Amaderado",
+    "v": 66,
+    "c": "#774414"
+   },
+   {
+    "n": "Fresco",
+    "v": 65,
+    "c": "#9be5ed"
+   },
+   {
+    "n": "Ámbar",
+    "v": 55,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Atalcado",
+    "v": 55,
+    "c": "#EEDDCC"
+   },
+   {
+    "n": "Especiado cálido",
+    "v": 52,
+    "c": "#CC3300"
+   },
+   {
+    "n": "Pachulí",
+    "v": 47,
+    "c": "#63652e"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 44,
+    "c": "#83C928"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#F9FF52",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Afnan/Turathi-Blue-70839.html",
+  "piramide": {
+   "salida": [
+    "Cítricos"
+   ],
+   "corazon": [
+    "Notas amaderadas",
+    "Ámbar"
+   ],
+   "fondo": [
+    "Almizcle",
+    "Especias",
+    "Pachulí"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.70839.jpg",
+  "colorFrasco": "#3d3f8f",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": 7,
+  "favorito": false,
+  "opinion": "En mi resumen de la primera cata, de los que más me gustaron.",
+  "usaria": true,
+  "recomienda": true,
+  "compraria": null,
+  "resenas": {
+   "Diego": {
+    "nota": 8,
+    "usaria": true,
+    "recomienda": true,
+    "destacado": false
+   }
+  }
+ },
+ {
+  "id": "island-dreams-khadlaj",
+  "n": 108,
+  "nombre": "Island Dreams",
+  "casa": "Khadlaj",
+  "perfil": "C1",
+  "insp": "Por confirmar",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Cítrico",
+    "v": 100,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 75,
+    "c": "#83C928"
+   },
+   {
+    "n": "Almizclado",
+    "v": 67,
+    "c": "#E7D8EA"
+   },
+   {
+    "n": "Ámbar",
+    "v": 48,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Atalcado",
+    "v": 45,
+    "c": "#EEDDCC"
+   },
+   {
+    "n": "Aromático",
+    "v": 45,
+    "c": "#37a089"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#F9FF52",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Khadlaj-Perfumes/Island-Dreams-113593.html",
+  "piramide": {
+   "salida": [
+    "Jengibre",
+    "Bergamota"
+   ],
+   "corazon": [
+    "Pomelo"
+   ],
+   "fondo": [
+    "Almizcle",
+    "Ambroxan"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.113593.jpg",
+  "colorFrasco": "#2a6f6a",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": 7,
+  "favorito": false,
+  "opinion": "En mi resumen de la primera cata, de los que menos me gustaron.",
+  "usaria": true,
+  "recomienda": false,
+  "compraria": null,
+  "resenas": {
+   "Diego": {
+    "nota": 6,
+    "usaria": false,
+    "recomienda": false,
+    "destacado": false
+   }
+  }
+ },
+ {
+  "id": "urban-man-paradise-fragrance-world",
+  "n": 109,
+  "nombre": "Urban Man Paradise",
+  "casa": "Fragrance World",
+  "perfil": "C1",
+  "insp": "Por confirmar",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Coco",
+    "v": 100,
+    "c": "#f1e8d4"
+   },
+   {
+    "n": "Dulce",
+    "v": 83,
+    "c": "#ee363b"
+   },
+   {
+    "n": "Vainilla",
+    "v": 76,
+    "c": "#FFFEC0"
+   },
+   {
+    "n": "Amaderado",
+    "v": 61,
+    "c": "#774414"
+   },
+   {
+    "n": "Lactónico",
+    "v": 55,
+    "c": "#fbf9f2"
+   },
+   {
+    "n": "Aromático",
+    "v": 52,
+    "c": "#37a089"
+   },
+   {
+    "n": "Tropical",
+    "v": 51,
+    "c": "#f6af09"
+   },
+   {
+    "n": "Frutal",
+    "v": 51,
+    "c": "#FC4B29"
+   },
+   {
+    "n": "Ámbar",
+    "v": 48,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Especiado cálido",
+    "v": 46,
+    "c": "#CC3300"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#f1e8d4",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Fragrance-World/Urban-Man-Paradise-129650.html",
+  "piramide": {
+   "salida": [
+    "Bergamota",
+    "Naranja"
+   ],
+   "corazon": [
+    "Coco",
+    "Higo",
+    "Lavanda"
+   ],
+   "fondo": [
+    "Haba tonka",
+    "Sándalo"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.129650.jpg",
+  "colorFrasco": "#1f7a3a",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": 6,
+  "favorito": false,
+  "opinion": "En mi resumen de la primera cata, más o menos.",
+  "usaria": false,
+  "recomienda": false,
+  "compraria": null,
+  "resenas": {
+   "Diego": {
+    "nota": 8,
+    "usaria": true,
+    "recomienda": true,
+    "destacado": false
+   }
+  }
+ },
+ {
+  "id": "mandarin-sky-armaf",
+  "n": 110,
+  "nombre": "Mandarin Sky",
+  "casa": "Armaf",
+  "perfil": "C1",
+  "insp": "Scandal Pour Homme, Jean Paul Gaultier",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Cítrico",
+    "v": 100,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Caramelo",
+    "v": 74,
+    "c": "#DDA356"
+   },
+   {
+    "n": "Dulce",
+    "v": 72,
+    "c": "#ee363b"
+   },
+   {
+    "n": "Ámbar",
+    "v": 57,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Aromático",
+    "v": 53,
+    "c": "#37a089"
+   },
+   {
+    "n": "Vainilla",
+    "v": 48,
+    "c": "#FFFEC0"
+   },
+   {
+    "n": "Amaderado",
+    "v": 46,
+    "c": "#774414"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#F9FF52",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Armaf/Odyssey-Mandarin-Sky-83132.html",
+  "piramide": {
+   "salida": [
+    "Mandarina",
+    "Naranja",
+    "Azafrán",
+    "Salvia"
+   ],
+   "corazon": [
+    "Caramelo",
+    "Haba tonka",
+    "Caléndula"
+   ],
+   "fondo": [
+    "Ambroxan",
+    "Cedro",
+    "Vetiver"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.83132.jpg",
+  "colorFrasco": "#3fb6d6",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": 6,
+  "favorito": false,
+  "opinion": "En mi resumen de la primera cata, más o menos.",
+  "usaria": false,
+  "recomienda": true,
+  "compraria": null,
+  "resenas": {}
+ },
+ {
+  "id": "musamam-black-lattafa",
+  "n": 111,
+  "nombre": "Musamam Black",
+  "casa": "Lattafa",
+  "perfil": "C1",
+  "insp": "Por confirmar",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Especiado fresco",
+    "v": 100,
+    "c": "#83C928"
+   },
+   {
+    "n": "Amaderado",
+    "v": 98,
+    "c": "#774414"
+   },
+   {
+    "n": "Aromático",
+    "v": 95,
+    "c": "#37a089"
+   },
+   {
+    "n": "Lavanda",
+    "v": 71,
+    "c": "#9B7DB8"
+   },
+   {
+    "n": "Floral",
+    "v": 61,
+    "c": "#FF5F8D"
+   },
+   {
+    "n": "Vainilla",
+    "v": 60,
+    "c": "#FFFEC0"
+   },
+   {
+    "n": "Herbal",
+    "v": 60,
+    "c": "#6CA47F"
+   },
+   {
+    "n": "Dulce",
+    "v": 57,
+    "c": "#ee363b"
+   },
+   {
+    "n": "Especiado cálido",
+    "v": 52,
+    "c": "#CC3300"
+   },
+   {
+    "n": "Ámbar",
+    "v": 52,
+    "c": "#bc4d10"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#83C928",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Lattafa-Perfumes/Musamam-Black-Intense-119987.html",
+  "piramide": {
+   "salida": [
+    "Lavanda",
+    "Nuez moscada",
+    "Salvia",
+    "Bergamota"
+   ],
+   "corazon": [
+    "Cedro",
+    "Geranio",
+    "Rosyfolia",
+    "Mahonial"
+   ],
+   "fondo": [
+    "Cacao",
+    "Haba tonka",
+    "Arce",
+    "Pachulí",
+    "Ambrofix"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.119987.jpg",
+  "colorFrasco": "#252525",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "En mi resumen de la primera cata, más o menos.",
+  "usaria": null,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {}
+ },
+ {
+  "id": "shk-ii-armaf",
+  "n": 112,
+  "nombre": "SHK II",
+  "casa": "Armaf",
+  "perfil": "C1",
+  "insp": "Por confirmar",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Rosa",
+    "v": 100,
+    "c": "#FE016B"
+   },
+   {
+    "n": "Dulce",
+    "v": 86,
+    "c": "#ee363b"
+   },
+   {
+    "n": "Cuero",
+    "v": 84,
+    "c": "#78483A"
+   },
+   {
+    "n": "Frutal",
+    "v": 83,
+    "c": "#FC4B29"
+   },
+   {
+    "n": "Vainilla",
+    "v": 79,
+    "c": "#FFFEC0"
+   },
+   {
+    "n": "Caramelo",
+    "v": 79,
+    "c": "#DDA356"
+   },
+   {
+    "n": "Atalcado",
+    "v": 76,
+    "c": "#EEDDCC"
+   },
+   {
+    "n": "Ámbar",
+    "v": 74,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Almizclado",
+    "v": 71,
+    "c": "#E7D8EA"
+   },
+   {
+    "n": "Especiado cálido",
+    "v": 71,
+    "c": "#CC3300"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#FE016B",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Armaf/SHK-II-98724.html",
+  "piramide": {
+   "salida": [
+    "Durazno",
+    "Rosa",
+    "Bergamota"
+   ],
+   "corazon": [
+    "Caramelo",
+    "Oud",
+    "Jazmín",
+    "Azafrán"
+   ],
+   "fondo": [
+    "Cuero",
+    "Vainilla",
+    "Almizcle",
+    "Benjuí",
+    "Notas amaderadas",
+    "Láudano",
+    "Pachulí"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.98724.jpg",
+  "colorFrasco": "#2e2238",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "En mi resumen de la primera cata, más o menos.",
+  "usaria": null,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {}
+ },
+ {
+  "id": "hawas-for-him-rasasi",
+  "n": 113,
+  "nombre": "Hawas for Him",
+  "casa": "Rasasi",
+  "perfil": "C2",
+  "insp": "Invictus EDT, Rabanne",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Frutal",
+    "v": 100,
+    "c": "#FC4B29"
+   },
+   {
+    "n": "Cítrico",
+    "v": 97,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Acuático",
+    "v": 86,
+    "c": "#63cce2"
+   },
+   {
+    "n": "Fresco",
+    "v": 80,
+    "c": "#9be5ed"
+   },
+   {
+    "n": "Especiado cálido",
+    "v": 64,
+    "c": "#CC3300"
+   },
+   {
+    "n": "Dulce",
+    "v": 58,
+    "c": "#ee363b"
+   },
+   {
+    "n": "Ámbar",
+    "v": 57,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Almizclado",
+    "v": 55,
+    "c": "#E7D8EA"
+   },
+   {
+    "n": "Aromático",
+    "v": 55,
+    "c": "#37a089"
+   },
+   {
+    "n": "Animálico",
+    "v": 53,
+    "c": "#8E4B13"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#FC4B29",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Rasasi/Hawas-for-Him-46890.html",
+  "piramide": {
+   "salida": [
+    "Manzana",
+    "Bergamota",
+    "Limón",
+    "Canela"
+   ],
+   "corazon": [
+    "Notas acuosas",
+    "Ciruela",
+    "Azahar",
+    "Cardamomo"
+   ],
+   "fondo": [
+    "Ámbar gris",
+    "Almizcle",
+    "Pachulí",
+    "Madera flotante"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.46890.jpg",
+  "colorFrasco": "#a9b0cf",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": 7,
+  "favorito": true,
+  "opinion": "Me gustó y lo usaría. Marcado con estrella en mi tabla.",
+  "usaria": true,
+  "recomienda": true,
+  "compraria": null,
+  "resenas": {
+   "Diego": {
+    "nota": 7,
+    "usaria": true,
+    "recomienda": true,
+    "destacado": false
+   }
+  }
+ },
+ {
+  "id": "jean-lowe-vibe-maison-alhambra",
+  "n": 114,
+  "nombre": "Jean Lowe Vibe",
+  "casa": "Maison Alhambra",
+  "perfil": "C2",
+  "insp": "Pacific Chill, Louis Vuitton",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Cítrico",
+    "v": 100,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Aromático",
+    "v": 79,
+    "c": "#37a089"
+   },
+   {
+    "n": "Verde",
+    "v": 74,
+    "c": "#0E8C1D"
+   },
+   {
+    "n": "Frutal",
+    "v": 71,
+    "c": "#FC4B29"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 67,
+    "c": "#83C928"
+   },
+   {
+    "n": "Dulce",
+    "v": 55,
+    "c": "#ee363b"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#F9FF52",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Maison-Alhambra/Jean-Lowe-Vibe-103352.html",
+  "piramide": {
+   "salida": [
+    "Menta",
+    "Cidra",
+    "Limón",
+    "Naranja",
+    "Grosella negra",
+    "Cilantro"
+   ],
+   "corazon": [
+    "Damasco",
+    "Albahaca",
+    "Rosa de mayo",
+    "Semilla de zanahoria"
+   ],
+   "fondo": [
+    "Higo",
+    "Ambreta",
+    "Dátiles"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.103352.jpg",
+  "colorFrasco": "#6ab36a",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": 6,
+  "favorito": false,
+  "opinion": "Lo recomiendo, pero no lo usaría.",
+  "usaria": false,
+  "recomienda": true,
+  "compraria": null,
+  "resenas": {
+   "Diego": {
+    "nota": 4,
+    "usaria": false,
+    "recomienda": false,
+    "destacado": false
+   }
+  }
+ },
+ {
+  "id": "victorioso-maison-alhambra",
+  "n": 115,
+  "nombre": "Victorioso",
+  "casa": "Maison Alhambra",
+  "perfil": "C2",
+  "insp": "Invictus EDT, Rabanne",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Marino",
+    "v": 100,
+    "c": "#0E529B"
+   },
+   {
+    "n": "Aromático",
+    "v": 97,
+    "c": "#37a089"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 83,
+    "c": "#83C928"
+   },
+   {
+    "n": "Amaderado",
+    "v": 79,
+    "c": "#774414"
+   },
+   {
+    "n": "Ámbar",
+    "v": 77,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Cítrico",
+    "v": 71,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Musgoso",
+    "v": 63,
+    "c": "#5B6B32"
+   },
+   {
+    "n": "Terroso",
+    "v": 62,
+    "c": "#544838"
+   },
+   {
+    "n": "Salado",
+    "v": 62,
+    "c": "#e9fff9"
+   },
+   {
+    "n": "Animálico",
+    "v": 59,
+    "c": "#8E4B13"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#0E529B",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Maison-Alhambra/Victorioso-92617.html",
+  "piramide": {
+   "salida": [
+    "Notas marinas",
+    "Bergamota"
+   ],
+   "corazon": [
+    "Laurel",
+    "Jazmín"
+   ],
+   "fondo": [
+    "Ámbar gris",
+    "Musgo de roble",
+    "Pachulí",
+    "Guayaco"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.92617.jpg",
+  "colorFrasco": "#c9ccd0",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": 7,
+  "favorito": true,
+  "opinion": "Me gustó, lo usaría y lo recomendaría. Marcado con estrella.",
+  "usaria": true,
+  "recomienda": true,
+  "compraria": null,
+  "resenas": {
+   "Diego": {
+    "nota": 8,
+    "usaria": true,
+    "recomienda": true,
+    "destacado": false
+   }
+  }
+ },
+ {
+  "id": "victorioso-heroic-maison-alhambra",
+  "n": 116,
+  "nombre": "Victorioso Heroic",
+  "casa": "Maison Alhambra",
+  "perfil": "C2",
+  "insp": "CH Men Birds of Paradise, Carolina Herrera",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [],
+  "acordesAprox": false,
+  "color": "#cfcac1",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "",
+  "piramide": null,
+  "notasPlano": null,
+  "fuente": "Documento",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": 5,
+  "favorito": false,
+  "opinion": "No lo usaría ni lo recomendaría.",
+  "usaria": false,
+  "recomienda": false,
+  "compraria": null,
+  "resenas": {
+   "Diego": {
+    "nota": 5,
+    "usaria": false,
+    "recomienda": false,
+    "destacado": false
+   }
+  }
+ },
+ {
+  "id": "tropical-vibe-rayhaan",
+  "n": 117,
+  "nombre": "Tropical Vibe",
+  "casa": "Rayhaan",
+  "perfil": "C2",
+  "insp": "Summer Hammer, Lorenzo Pazzaglia",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Tropical",
+    "v": 100,
+    "c": "#f6af09"
+   },
+   {
+    "n": "Dulce",
+    "v": 97,
+    "c": "#ee363b"
+   },
+   {
+    "n": "Frutal",
+    "v": 93,
+    "c": "#FC4B29"
+   },
+   {
+    "n": "Coco",
+    "v": 64,
+    "c": "#f1e8d4"
+   },
+   {
+    "n": "Amaderado",
+    "v": 60,
+    "c": "#774414"
+   },
+   {
+    "n": "Atalcado",
+    "v": 56,
+    "c": "#EEDDCC"
+   },
+   {
+    "n": "Almizclado",
+    "v": 56,
+    "c": "#E7D8EA"
+   },
+   {
+    "n": "Cítrico",
+    "v": 49,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Ámbar",
+    "v": 49,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Aromático",
+    "v": 45,
+    "c": "#37a089"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#f6af09",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Rayhaan/Tropical-Vibe-118507.html",
+  "piramide": {
+   "salida": [
+    "Mango",
+    "Ananá",
+    "Bergamota",
+    "Ron"
+   ],
+   "corazon": [
+    "Coco",
+    "Flores blancas",
+    "Notas marinas"
+   ],
+   "fondo": [
+    "Almizcle",
+    "Ámbar",
+    "Sándalo",
+    "Vetiver"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.118507.jpg",
+  "colorFrasco": "#e8743a",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": 8,
+  "favorito": false,
+  "opinion": "Me gustó y lo usaría.",
+  "usaria": true,
+  "recomienda": true,
+  "compraria": null,
+  "resenas": {
+   "Diego": {
+    "nota": 7,
+    "usaria": true,
+    "recomienda": true,
+    "destacado": false
+   }
+  }
+ },
+ {
+  "id": "atlas-glacial-valley-lattafa",
+  "n": 118,
+  "nombre": "Atlas Glacial Valley",
+  "casa": "Lattafa",
+  "perfil": "C2",
+  "insp": "Summer Hammer, según mi lista",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Frutal",
+    "v": 100,
+    "c": "#FC4B29"
+   },
+   {
+    "n": "Dulce",
+    "v": 89,
+    "c": "#ee363b"
+   },
+   {
+    "n": "Floral blanco",
+    "v": 82,
+    "c": "#edf2fb"
+   },
+   {
+    "n": "Verde",
+    "v": 82,
+    "c": "#0E8C1D"
+   },
+   {
+    "n": "Aromático",
+    "v": 67,
+    "c": "#37a089"
+   },
+   {
+    "n": "Almizclado",
+    "v": 60,
+    "c": "#E7D8EA"
+   },
+   {
+    "n": "Ámbar",
+    "v": 57,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 56,
+    "c": "#83C928"
+   },
+   {
+    "n": "Salado",
+    "v": 54,
+    "c": "#e9fff9"
+   },
+   {
+    "n": "Atalcado",
+    "v": 53,
+    "c": "#EEDDCC"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#FC4B29",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Lattafa-Perfumes/Atlas-Glacial-Valley-143900.html",
+  "piramide": {
+   "salida": [
+    "Menta",
+    "Ananá",
+    "Higo"
+   ],
+   "corazon": [
+    "Jazmín",
+    "Sal marina",
+    "Pachulí"
+   ],
+   "fondo": [
+    "Almizcle",
+    "Ámbar",
+    "Vainilla",
+    "Musgo"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.143900.jpg",
+  "colorFrasco": "#cfe4ea",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": 5,
+  "favorito": false,
+  "opinion": "No me convenció: no lo usaría ni lo recomendaría.",
+  "usaria": false,
+  "recomienda": false,
+  "compraria": null,
+  "resenas": {
+   "Diego": {
+    "nota": 4,
+    "usaria": false,
+    "recomienda": false,
+    "destacado": false
+   }
+  }
+ },
+ {
+  "id": "odyssey-aqua-armaf",
+  "n": 119,
+  "nombre": "Odyssey Aqua",
+  "casa": "Armaf",
+  "perfil": "C2",
+  "insp": "Invictus Platinum, Rabanne",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Aromático",
+    "v": 100,
+    "c": "#37a089"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 88,
+    "c": "#83C928"
+   },
+   {
+    "n": "Cítrico",
+    "v": 88,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Verde",
+    "v": 74,
+    "c": "#0E8C1D"
+   },
+   {
+    "n": "Amaderado",
+    "v": 61,
+    "c": "#774414"
+   },
+   {
+    "n": "Ámbar",
+    "v": 58,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Herbal",
+    "v": 53,
+    "c": "#6CA47F"
+   },
+   {
+    "n": "Lavanda",
+    "v": 51,
+    "c": "#9B7DB8"
+   },
+   {
+    "n": "Pachulí",
+    "v": 48,
+    "c": "#63652e"
+   },
+   {
+    "n": "Almizclado",
+    "v": 47,
+    "c": "#E7D8EA"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#37a089",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Armaf/Odyssey-Aqua-Edition-83134.html",
+  "piramide": {
+   "salida": [
+    "Naranja",
+    "Pomelo",
+    "Artemisa"
+   ],
+   "corazon": [
+    "Menta",
+    "Lavanda"
+   ],
+   "fondo": [
+    "Ambroxan",
+    "Ciprés",
+    "Pachulí"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.83134.jpg",
+  "colorFrasco": "#3a9a5b",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": 7,
+  "favorito": false,
+  "opinion": "Me gustó; lo usaría y lo recomendaría.",
+  "usaria": true,
+  "recomienda": true,
+  "compraria": null,
+  "resenas": {
+   "Diego": {
+    "nota": 7,
+    "usaria": false,
+    "recomienda": true,
+    "destacado": false
+   }
+  }
+ },
+ {
+  "id": "perseus-maison-alhambra",
+  "n": 120,
+  "nombre": "Perseus",
+  "casa": "Maison Alhambra",
+  "perfil": "C2",
+  "insp": "Pegasus, Parfums de Marly",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Vainilla",
+    "v": 100,
+    "c": "#FFFEC0"
+   },
+   {
+    "n": "Almendra",
+    "v": 99,
+    "c": "#f1e3c5"
+   },
+   {
+    "n": "Atalcado",
+    "v": 85,
+    "c": "#EEDDCC"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 63,
+    "c": "#83C928"
+   },
+   {
+    "n": "Frutos secos",
+    "v": 63,
+    "c": "#b4955f"
+   },
+   {
+    "n": "Lavanda",
+    "v": 61,
+    "c": "#9B7DB8"
+   },
+   {
+    "n": "Dulce",
+    "v": 60,
+    "c": "#ee363b"
+   },
+   {
+    "n": "Floral",
+    "v": 59,
+    "c": "#FF5F8D"
+   },
+   {
+    "n": "Frutal",
+    "v": 57,
+    "c": "#FC4B29"
+   },
+   {
+    "n": "Amaderado",
+    "v": 54,
+    "c": "#774414"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#FFFEC0",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Maison-Alhambra/Perseus-88603.html",
+  "piramide": {
+   "salida": [
+    "Heliotropo",
+    "Comino",
+    "Bergamota"
+   ],
+   "corazon": [
+    "Almendra",
+    "Lavanda",
+    "Jazmín"
+   ],
+   "fondo": [
+    "Vainilla",
+    "Ámbar",
+    "Sándalo"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.88603.jpg",
+  "colorFrasco": "#c4c4c4",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": 7,
+  "favorito": false,
+  "opinion": "Lo fui redescubriendo y ahora lo compraría. Le siento avellana algo dulce. Duración y proyección impresionantes: seguía sintiéndolo a distancia a las 5–6 horas.",
+  "usaria": true,
+  "recomienda": true,
+  "compraria": true,
+  "resenas": {
+   "Diego": {
+    "nota": 7,
+    "usaria": false,
+    "recomienda": true,
+    "destacado": false
+   }
+  }
+ },
+ {
+  "id": "encode-mountain-maison-alhambra",
+  "n": 121,
+  "nombre": "Encode Mountain",
+  "casa": "Maison Alhambra",
+  "perfil": "C2",
+  "insp": "Explorer Platinum, Montblanc",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [],
+  "acordesAprox": false,
+  "color": "#cfcac1",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "",
+  "piramide": null,
+  "notasPlano": null,
+  "fuente": "Documento",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": 8,
+  "favorito": false,
+  "opinion": "Me gustó y lo usaría. Luego también me gustó mucho Explorer Platinum.",
+  "usaria": true,
+  "recomienda": true,
+  "compraria": null,
+  "resenas": {
+   "Diego": {
+    "nota": 6,
+    "usaria": false,
+    "recomienda": true,
+    "destacado": false
+   }
+  }
+ },
+ {
+  "id": "9pm-night-out-afnan",
+  "n": 122,
+  "nombre": "9PM Night Out",
+  "casa": "Afnan",
+  "perfil": "C2",
+  "insp": "The Most Wanted Elixir, Azzaro",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Amaderado",
+    "v": 100,
+    "c": "#774414"
+   },
+   {
+    "n": "Frutal",
+    "v": 93,
+    "c": "#FC4B29"
+   },
+   {
+    "n": "Especiado cálido",
+    "v": 89,
+    "c": "#CC3300"
+   },
+   {
+    "n": "Dulce",
+    "v": 88,
+    "c": "#ee363b"
+   },
+   {
+    "n": "Tropical",
+    "v": 78,
+    "c": "#f6af09"
+   },
+   {
+    "n": "Aromático",
+    "v": 72,
+    "c": "#37a089"
+   },
+   {
+    "n": "Lavanda",
+    "v": 62,
+    "c": "#9B7DB8"
+   },
+   {
+    "n": "Floral",
+    "v": 60,
+    "c": "#FF5F8D"
+   },
+   {
+    "n": "Vainilla",
+    "v": 55,
+    "c": "#FFFEC0"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 52,
+    "c": "#83C928"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#774414",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Afnan/9-PM-Night-Out-123313.html",
+  "piramide": {
+   "salida": [
+    "Pitahaya",
+    "Coñac",
+    "Lavanda",
+    "Manzana",
+    "Bergamota"
+   ],
+   "corazon": [
+    "Toffee",
+    "Gamuza",
+    "Cardamomo",
+    "Cedro",
+    "Mahonial"
+   ],
+   "fondo": [
+    "Haba tonka",
+    "Akigalawood",
+    "Ambrofix",
+    "Pachulí"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.123313.jpg",
+  "colorFrasco": "#2a2a2a",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": 8.5,
+  "favorito": false,
+  "opinion": "Muy buena valoración en mi primera tabla: lo usaría y lo recomendaría.",
+  "usaria": true,
+  "recomienda": true,
+  "compraria": null,
+  "resenas": {
+   "Diego": {
+    "nota": 9,
+    "usaria": true,
+    "recomienda": true,
+    "destacado": false
+   }
+  }
+ },
+ {
+  "id": "lion-club-elixir-casa-por-confirmar",
+  "n": 123,
+  "nombre": "Lion Club Elixir",
+  "casa": "Casa por confirmar",
+  "perfil": "C2",
+  "insp": "Le Male Elixir, Jean Paul Gaultier",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [],
+  "acordesAprox": false,
+  "color": "#cfcac1",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "",
+  "piramide": null,
+  "notasPlano": null,
+  "fuente": "Documento",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": 8,
+  "favorito": false,
+  "opinion": "Me gustó; lo usaría y lo recomendaría. Nombre anotado tal como apareció en mi tabla.",
+  "usaria": true,
+  "recomienda": true,
+  "compraria": null,
+  "resenas": {
+   "Diego": {
+    "nota": 9,
+    "usaria": true,
+    "recomienda": true,
+    "destacado": false
+   }
+  }
+ },
+ {
+  "id": "wolf-rayhaan",
+  "n": 124,
+  "nombre": "Wolf",
+  "casa": "Rayhaan",
+  "perfil": "C2",
+  "insp": "The Most Wanted, Azzaro",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Especiado cálido",
+    "v": 100,
+    "c": "#CC3300"
+   },
+   {
+    "n": "Dulce",
+    "v": 84,
+    "c": "#ee363b"
+   },
+   {
+    "n": "Ámbar",
+    "v": 81,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Amaderado",
+    "v": 71,
+    "c": "#774414"
+   },
+   {
+    "n": "Aromático",
+    "v": 57,
+    "c": "#37a089"
+   },
+   {
+    "n": "Caramelo",
+    "v": 57,
+    "c": "#DDA356"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#CC3300",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Rayhaan/Wolf-130798.html",
+  "piramide": {
+   "salida": [
+    "Cardamomo"
+   ],
+   "corazon": [
+    "Toffee"
+   ],
+   "fondo": [
+    "Madera ambarada"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.130798.jpg",
+  "colorFrasco": "#222222",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": 9,
+  "favorito": true,
+  "opinion": "Uno de los destacados de mi primera tabla. Marcado con estrella.",
+  "usaria": true,
+  "recomienda": true,
+  "compraria": null,
+  "resenas": {
+   "Diego": {
+    "nota": 7,
+    "usaria": false,
+    "recomienda": false,
+    "destacado": false
+   }
+  }
+ },
+ {
+  "id": "obsidian-rayhaan",
+  "n": 125,
+  "nombre": "Obsidian",
+  "casa": "Rayhaan",
+  "perfil": "C2",
+  "insp": "Dior Homme Parfum, Dior",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Amaderado",
+    "v": 100,
+    "c": "#774414"
+   },
+   {
+    "n": "Iris",
+    "v": 98,
+    "c": "#b7a7d7"
+   },
+   {
+    "n": "Atalcado",
+    "v": 91,
+    "c": "#EEDDCC"
+   },
+   {
+    "n": "Cuero",
+    "v": 64,
+    "c": "#78483A"
+   },
+   {
+    "n": "Violeta",
+    "v": 64,
+    "c": "#9c1dff"
+   },
+   {
+    "n": "Terroso",
+    "v": 57,
+    "c": "#544838"
+   },
+   {
+    "n": "Floral",
+    "v": 52,
+    "c": "#FF5F8D"
+   },
+   {
+    "n": "Almizclado",
+    "v": 51,
+    "c": "#E7D8EA"
+   },
+   {
+    "n": "Cítrico",
+    "v": 51,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Animálico",
+    "v": 47,
+    "c": "#8E4B13"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#774414",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Rayhaan/Obsidian-121721.html",
+  "piramide": {
+   "salida": [
+    "Iris",
+    "Cítricos"
+   ],
+   "corazon": [
+    "Cuero"
+   ],
+   "fondo": [
+    "Sándalo",
+    "Ambreta",
+    "Cedro",
+    "Oud"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.121721.jpg",
+  "colorFrasco": "#1e1e1e",
+  "estado": "frasco",
+  "tier": "",
+  "puntaje": 9.5,
+  "favorito": true,
+  "opinion": "Me encanta: para mí imita casi a la perfección a Dior Homme Parfum. Compré el frasco. Lo prefiero para invierno, noche y salidas; no para todos los días.",
+  "usaria": true,
+  "recomienda": true,
+  "compraria": null,
+  "resenas": {
+   "Diego": {
+    "nota": 9,
+    "usaria": false,
+    "recomienda": true,
+    "destacado": false
+   }
+  }
+ },
+ {
+  "id": "corium-rayhaan",
+  "n": 126,
+  "nombre": "Corium",
+  "casa": "Rayhaan",
+  "perfil": "C2",
+  "insp": "Stronger With You, Emporio Armani",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Vainilla",
+    "v": 100,
+    "c": "#FFFEC0"
+   },
+   {
+    "n": "Cuero",
+    "v": 90,
+    "c": "#78483A"
+   },
+   {
+    "n": "Especiado cálido",
+    "v": 74,
+    "c": "#CC3300"
+   },
+   {
+    "n": "Balsámico",
+    "v": 73,
+    "c": "#ad8359"
+   },
+   {
+    "n": "Aromático",
+    "v": 64,
+    "c": "#37a089"
+   },
+   {
+    "n": "Frutos secos",
+    "v": 60,
+    "c": "#b4955f"
+   },
+   {
+    "n": "Animálico",
+    "v": 60,
+    "c": "#8E4B13"
+   },
+   {
+    "n": "Atalcado",
+    "v": 51,
+    "c": "#EEDDCC"
+   },
+   {
+    "n": "Oud",
+    "v": 49,
+    "c": "#544136"
+   },
+   {
+    "n": "Ahumado",
+    "v": 48,
+    "c": "#827487"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#FFFEC0",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Rayhaan/Corium-97118.html",
+  "piramide": {
+   "salida": [
+    "Castaña",
+    "Especias",
+    "Elemí"
+   ],
+   "corazon": [
+    "Salvia"
+   ],
+   "fondo": [
+    "Vainilla",
+    "Cuero",
+    "Oud"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.97118.jpg",
+  "colorFrasco": "#8a4a2a",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": 8.5,
+  "favorito": false,
+  "opinion": "Rectifico mi opinión inicial: 8,5 como dupe, pero no lo usaría. No me gusta ese estilo fuerte que me recuerda a whisky o cognac. Lo recomendaría a quien disfrute ese perfil.",
+  "usaria": false,
+  "recomienda": true,
+  "compraria": null,
+  "resenas": {
+   "Diego": {
+    "nota": 8,
+    "usaria": false,
+    "recomienda": true,
+    "destacado": false
+   }
+  }
+ },
+ {
+  "id": "aether-french-avenue",
+  "n": 127,
+  "nombre": "Aether",
+  "casa": "French Avenue",
+  "perfil": "C2",
+  "insp": "Greenley, Parfums de Marly",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Amaderado",
+    "v": 100,
+    "c": "#774414"
+   },
+   {
+    "n": "Cítrico",
+    "v": 92,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Frutal",
+    "v": 77,
+    "c": "#FC4B29"
+   },
+   {
+    "n": "Atalcado",
+    "v": 67,
+    "c": "#EEDDCC"
+   },
+   {
+    "n": "Verde",
+    "v": 66,
+    "c": "#0E8C1D"
+   },
+   {
+    "n": "Almizclado",
+    "v": 66,
+    "c": "#E7D8EA"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 60,
+    "c": "#83C928"
+   },
+   {
+    "n": "Fresco",
+    "v": 59,
+    "c": "#9be5ed"
+   },
+   {
+    "n": "Musgoso",
+    "v": 58,
+    "c": "#5B6B32"
+   },
+   {
+    "n": "Aromático",
+    "v": 53,
+    "c": "#37a089"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#774414",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/French-Avenue/Aether-94702.html",
+  "piramide": {
+   "salida": [
+    "Manzana verde",
+    "Bergamota",
+    "Mandarina"
+   ],
+   "corazon": [
+    "Cedro",
+    "Petitgrain",
+    "Cashmeran",
+    "Violeta"
+   ],
+   "fondo": [
+    "Musgo de roble",
+    "Almizcle",
+    "Madera ambarada"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.94702.jpg",
+  "colorFrasco": "#8ab8a8",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": 8,
+  "favorito": false,
+  "opinion": "Me gustó; lo usaría y lo recomendaría.",
+  "usaria": true,
+  "recomienda": true,
+  "compraria": null,
+  "resenas": {
+   "Diego": {
+    "nota": 6,
+    "usaria": false,
+    "recomienda": false,
+    "destacado": false
+   }
+  }
+ },
+ {
+  "id": "nocturno-homme-rayhaan",
+  "n": 128,
+  "nombre": "Nocturno Homme",
+  "casa": "Rayhaan",
+  "perfil": "C2",
+  "insp": "Sauvage, Dior; versión sin precisar",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Especiado fresco",
+    "v": 100,
+    "c": "#83C928"
+   },
+   {
+    "n": "Aromático",
+    "v": 77,
+    "c": "#37a089"
+   },
+   {
+    "n": "Amaderado",
+    "v": 64,
+    "c": "#774414"
+   },
+   {
+    "n": "Lavanda",
+    "v": 56,
+    "c": "#9B7DB8"
+   },
+   {
+    "n": "Cítrico",
+    "v": 56,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Especiado cálido",
+    "v": 49,
+    "c": "#CC3300"
+   },
+   {
+    "n": "Verde",
+    "v": 49,
+    "c": "#0E8C1D"
+   },
+   {
+    "n": "Especiado suave",
+    "v": 46,
+    "c": "#E27752"
+   },
+   {
+    "n": "Ámbar",
+    "v": 45,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Herbal",
+    "v": 44,
+    "c": "#6CA47F"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#83C928",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Rayhaan/Nocturno-116731.html",
+  "piramide": {
+   "salida": [
+    "Bergamota",
+    "Pimienta",
+    "Menta"
+   ],
+   "corazon": [
+    "Lavanda",
+    "Pimienta rosa",
+    "Geranio"
+   ],
+   "fondo": [
+    "Cedro",
+    "Madera ambarada"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.116731.jpg",
+  "colorFrasco": "#1f2d4a",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": 9,
+  "favorito": false,
+  "opinion": "El 9 es porque me parece buen perfume. Personalmente no me lo pondría.",
+  "usaria": false,
+  "recomienda": true,
+  "compraria": null,
+  "resenas": {
+   "Diego": {
+    "nota": 9,
+    "usaria": true,
+    "recomienda": true,
+    "destacado": true
+   }
+  }
+ },
+ {
+  "id": "liquid-brun-french-avenue",
+  "n": 129,
+  "nombre": "Liquid Brun",
+  "casa": "French Avenue",
+  "perfil": "C2",
+  "insp": "Sin referencia asentada",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Dulce",
+    "v": 100,
+    "c": "#ee363b"
+   },
+   {
+    "n": "Especiado cálido",
+    "v": 99,
+    "c": "#CC3300"
+   },
+   {
+    "n": "Vainilla",
+    "v": 97,
+    "c": "#FFFEC0"
+   },
+   {
+    "n": "Canela",
+    "v": 80,
+    "c": "#D2691E"
+   },
+   {
+    "n": "Floral blanco",
+    "v": 61,
+    "c": "#edf2fb"
+   },
+   {
+    "n": "Atalcado",
+    "v": 61,
+    "c": "#EEDDCC"
+   },
+   {
+    "n": "Aromático",
+    "v": 58,
+    "c": "#37a089"
+   },
+   {
+    "n": "Cítrico",
+    "v": 57,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Almizclado",
+    "v": 57,
+    "c": "#E7D8EA"
+   },
+   {
+    "n": "Ámbar",
+    "v": 52,
+    "c": "#bc4d10"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#ee363b",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/French-Avenue/Liquid-Brun-94713.html",
+  "piramide": {
+   "salida": [
+    "Canela",
+    "Azahar",
+    "Cardamomo",
+    "Bergamota"
+   ],
+   "corazon": [
+    "Vainilla Bourbon",
+    "Elemí"
+   ],
+   "fondo": [
+    "Praliné",
+    "Ambroxan",
+    "Almizcle",
+    "Guayaco"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.94713.jpg",
+  "colorFrasco": "#7a3a22",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": 9,
+  "favorito": true,
+  "opinion": "Lo usaría. Lo prefiero a los Khamrah: para mí tiene mejor estela y proyección y no me resulta tan excesivo como ellos.",
+  "usaria": true,
+  "recomienda": true,
+  "compraria": null,
+  "resenas": {
+   "Diego": {
+    "nota": 9.5,
+    "usaria": true,
+    "recomienda": true,
+    "destacado": true
+   }
+  }
+ },
+ {
+  "id": "fakhar-black-lattafa",
+  "n": 130,
+  "nombre": "Fakhar Black",
+  "casa": "Lattafa",
+  "perfil": "C2",
+  "insp": "Y, Yves Saint Laurent",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Aromático",
+    "v": 100,
+    "c": "#37a089"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 97,
+    "c": "#83C928"
+   },
+   {
+    "n": "Amaderado",
+    "v": 78,
+    "c": "#774414"
+   },
+   {
+    "n": "Frutal",
+    "v": 73,
+    "c": "#FC4B29"
+   },
+   {
+    "n": "Fresco",
+    "v": 65,
+    "c": "#9be5ed"
+   },
+   {
+    "n": "Cítrico",
+    "v": 64,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Lavanda",
+    "v": 62,
+    "c": "#9B7DB8"
+   },
+   {
+    "n": "Verde",
+    "v": 57,
+    "c": "#0E8C1D"
+   },
+   {
+    "n": "Herbal",
+    "v": 55,
+    "c": "#6CA47F"
+   },
+   {
+    "n": "Ámbar",
+    "v": 54,
+    "c": "#bc4d10"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#37a089",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Lattafa-Perfumes/Fakhar-Black-70465.html",
+  "piramide": {
+   "salida": [
+    "Manzana",
+    "Bergamota",
+    "Jengibre"
+   ],
+   "corazon": [
+    "Lavanda",
+    "Salvia",
+    "Bayas de enebro",
+    "Geranio"
+   ],
+   "fondo": [
+    "Haba tonka",
+    "Cedro",
+    "Madera ambarada",
+    "Vetiver"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.70465.jpg",
+  "colorFrasco": "#2a2a2a",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": 9,
+  "favorito": true,
+  "opinion": "Fue la revelación: no esperaba que me gustara tanto. Al probar Y me pareció prácticamente idéntico en aroma. A ambos los siento bastante planos y con poca duración.",
+  "usaria": true,
+  "recomienda": true,
+  "compraria": null,
+  "resenas": {
+   "Diego": {
+    "nota": 8,
+    "usaria": true,
+    "recomienda": true,
+    "destacado": false
+   }
+  }
+ },
+ {
+  "id": "atlantis-casa-por-confirmar",
+  "n": 131,
+  "nombre": "Atlantis",
+  "casa": "Casa por confirmar",
+  "perfil": "C2",
+  "insp": "Sin referencia asentada",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [],
+  "acordesAprox": false,
+  "color": "#cfcac1",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "",
+  "piramide": null,
+  "notasPlano": null,
+  "fuente": "Documento",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": 8,
+  "favorito": false,
+  "opinion": "Me gustó y lo usaría. Mantengo el nombre de mi primera tabla sin equipararlo a otros Atlantis.",
+  "usaria": true,
+  "recomienda": true,
+  "compraria": null,
+  "resenas": {
+   "Diego": {
+    "nota": 7,
+    "usaria": false,
+    "recomienda": true,
+    "destacado": false
+   }
+  }
+ },
+ {
+  "id": "nocturno-elixir-rayhaan",
+  "n": 132,
+  "nombre": "Nocturno Elixir",
+  "casa": "Rayhaan",
+  "perfil": "C2",
+  "insp": "Sin referencia asentada",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Cítrico",
+    "v": 100,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Aromático",
+    "v": 95,
+    "c": "#37a089"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 92,
+    "c": "#83C928"
+   },
+   {
+    "n": "Amaderado",
+    "v": 79,
+    "c": "#774414"
+   },
+   {
+    "n": "Herbal",
+    "v": 61,
+    "c": "#6CA47F"
+   },
+   {
+    "n": "Lavanda",
+    "v": 58,
+    "c": "#9B7DB8"
+   },
+   {
+    "n": "Atalcado",
+    "v": 56,
+    "c": "#EEDDCC"
+   },
+   {
+    "n": "Especiado cálido",
+    "v": 54,
+    "c": "#CC3300"
+   },
+   {
+    "n": "Verde",
+    "v": 53,
+    "c": "#0E8C1D"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#F9FF52",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Rayhaan/Nocturno-Elixir-132522.html",
+  "piramide": {
+   "salida": [
+    "Cáscara de limón",
+    "Bergamota",
+    "Menta",
+    "Artemisa"
+   ],
+   "corazon": [
+    "Lavanda",
+    "Geranio",
+    "Ananá"
+   ],
+   "fondo": [
+    "Sándalo"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.132522.jpg",
+  "colorFrasco": "#24365a",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": 7,
+  "favorito": false,
+  "opinion": "Lo recomendaría, pero yo no lo usaría.",
+  "usaria": false,
+  "recomienda": true,
+  "compraria": null,
+  "resenas": {
+   "Diego": {
+    "nota": 7,
+    "usaria": false,
+    "recomienda": false,
+    "destacado": false
+   }
+  }
+ },
+ {
+  "id": "asad-zanzibar-lattafa",
+  "n": 133,
+  "nombre": "Asad Zanzibar",
+  "casa": "Lattafa",
+  "perfil": "C2",
+  "insp": "Sin referencia asentada",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Vainilla",
+    "v": 100,
+    "c": "#FFFEC0"
+   },
+   {
+    "n": "Iris",
+    "v": 85,
+    "c": "#b7a7d7"
+   },
+   {
+    "n": "Atalcado",
+    "v": 84,
+    "c": "#EEDDCC"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 79,
+    "c": "#83C928"
+   },
+   {
+    "n": "Lavanda",
+    "v": 77,
+    "c": "#9B7DB8"
+   },
+   {
+    "n": "Salado",
+    "v": 62,
+    "c": "#e9fff9"
+   },
+   {
+    "n": "Violeta",
+    "v": 58,
+    "c": "#9c1dff"
+   },
+   {
+    "n": "Especiado cálido",
+    "v": 55,
+    "c": "#CC3300"
+   },
+   {
+    "n": "Ámbar",
+    "v": 55,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Balsámico",
+    "v": 55,
+    "c": "#ad8359"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#FFFEC0",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Lattafa-Perfumes/Asad-Zanzibar-90713.html",
+  "piramide": {
+   "salida": [
+    "Lavanda",
+    "Pimienta negra"
+   ],
+   "corazon": [
+    "Agua de coco",
+    "Iris",
+    "Sal"
+   ],
+   "fondo": [
+    "Vainilla",
+    "Incienso"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.90713.jpg",
+  "colorFrasco": "#2d58b0",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": 6,
+  "favorito": false,
+  "opinion": "Lo usaría, aunque no lo recomendaría: así quedó en mi tabla.",
+  "usaria": true,
+  "recomienda": false,
+  "compraria": null,
+  "resenas": {
+   "Diego": {
+    "nota": 6,
+    "usaria": false,
+    "recomienda": false,
+    "destacado": false
+   }
+  }
+ },
+ {
+  "id": "hawas-black-rasasi",
+  "n": 134,
+  "nombre": "Hawas Black",
+  "casa": "Rasasi",
+  "perfil": "C2",
+  "insp": "Sin referencia asentada",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Amaderado",
+    "v": 100,
+    "c": "#774414"
+   },
+   {
+    "n": "Cítrico",
+    "v": 82,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Musgoso",
+    "v": 71,
+    "c": "#5B6B32"
+   },
+   {
+    "n": "Terroso",
+    "v": 66,
+    "c": "#544838"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 51,
+    "c": "#83C928"
+   },
+   {
+    "n": "Frutal",
+    "v": 51,
+    "c": "#FC4B29"
+   },
+   {
+    "n": "Pachulí",
+    "v": 50,
+    "c": "#63652e"
+   },
+   {
+    "n": "Dulce",
+    "v": 48,
+    "c": "#ee363b"
+   },
+   {
+    "n": "Aromático",
+    "v": 45,
+    "c": "#37a089"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#774414",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Rasasi/Hawas-Black-96817.html",
+  "piramide": {
+   "salida": [
+    "Bergamota",
+    "Ananá",
+    "Pomelo"
+   ],
+   "corazon": [
+    "Pachulí",
+    "Cedro",
+    "Jazmín"
+   ],
+   "fondo": [
+    "Musgo de roble",
+    "Notas amaderadas",
+    "Ámbar"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.96817.jpg",
+  "colorFrasco": "#1f1f1f",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": 4,
+  "favorito": false,
+  "opinion": "De los que menos me gustaron. No lo usaría ni lo recomendaría.",
+  "usaria": false,
+  "recomienda": false,
+  "compraria": null,
+  "resenas": {
+   "Diego": {
+    "nota": 5,
+    "usaria": false,
+    "recomienda": false,
+    "destacado": false
+   }
+  }
+ },
+ {
+  "id": "vintage-radio-lattafa",
+  "n": 135,
+  "nombre": "Vintage Radio",
+  "casa": "Lattafa",
+  "perfil": "C2",
+  "insp": "Sin referencia asentada",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Amaderado",
+    "v": 100,
+    "c": "#774414"
+   },
+   {
+    "n": "Frutal",
+    "v": 90,
+    "c": "#FC4B29"
+   },
+   {
+    "n": "Aromático",
+    "v": 84,
+    "c": "#37a089"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 65,
+    "c": "#83C928"
+   },
+   {
+    "n": "Lavanda",
+    "v": 64,
+    "c": "#9B7DB8"
+   },
+   {
+    "n": "Cítrico",
+    "v": 64,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Dulce",
+    "v": 62,
+    "c": "#ee363b"
+   },
+   {
+    "n": "Herbal",
+    "v": 53,
+    "c": "#6CA47F"
+   },
+   {
+    "n": "Especiado cálido",
+    "v": 50,
+    "c": "#CC3300"
+   },
+   {
+    "n": "Atalcado",
+    "v": 49,
+    "c": "#EEDDCC"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#774414",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Lattafa-Perfumes/Vintage-Radio-89454.html",
+  "piramide": {
+   "salida": [
+    "Lavanda",
+    "Salvia",
+    "Bergamota"
+   ],
+   "corazon": [
+    "Ciruela",
+    "Palo santo",
+    "Pimienta negra"
+   ],
+   "fondo": [
+    "Sándalo",
+    "Oud"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.89454.jpg",
+  "colorFrasco": "#b4523a",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": 6.5,
+  "favorito": false,
+  "opinion": "Lo recomiendo, pero no lo usaría.",
+  "usaria": false,
+  "recomienda": true,
+  "compraria": null,
+  "resenas": {
+   "Diego": {
+    "nota": 8,
+    "usaria": true,
+    "recomienda": true,
+    "destacado": true
+   }
+  }
+ },
+ {
+  "id": "opulence-leather-maison-alhambra",
+  "n": 136,
+  "nombre": "Opulence Leather",
+  "casa": "Maison Alhambra",
+  "perfil": "C2",
+  "insp": "Sin referencia asentada",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Cuero",
+    "v": 100,
+    "c": "#78483A"
+   },
+   {
+    "n": "Animálico",
+    "v": 70,
+    "c": "#8E4B13"
+   },
+   {
+    "n": "Ámbar",
+    "v": 53,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Musgoso",
+    "v": 52,
+    "c": "#5B6B32"
+   },
+   {
+    "n": "Terroso",
+    "v": 52,
+    "c": "#544838"
+   },
+   {
+    "n": "Ahumado",
+    "v": 51,
+    "c": "#827487"
+   },
+   {
+    "n": "Especiado cálido",
+    "v": 51,
+    "c": "#CC3300"
+   },
+   {
+    "n": "Amaderado",
+    "v": 46,
+    "c": "#774414"
+   },
+   {
+    "n": "Pachulí",
+    "v": 46,
+    "c": "#63652e"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#78483A",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Maison-Alhambra/Opulence-Leather-143071.html",
+  "piramide": {
+   "salida": [
+    "Cardamomo"
+   ],
+   "corazon": [
+    "Cuero",
+    "Jazmín sambac"
+   ],
+   "fondo": [
+    "Ámbar",
+    "Musgo",
+    "Pachulí"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.143071.jpg",
+  "colorFrasco": "#222222",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": 7.5,
+  "favorito": false,
+  "opinion": "Me gustó; lo usaría y lo recomendaría.",
+  "usaria": true,
+  "recomienda": true,
+  "compraria": null,
+  "resenas": {
+   "Diego": {
+    "nota": 7.5,
+    "usaria": true,
+    "recomienda": true,
+    "destacado": false
+   }
+  }
+ },
+ {
+  "id": "dark-leather-rayhaan",
+  "n": 137,
+  "nombre": "Dark Leather",
+  "casa": "Rayhaan",
+  "perfil": "C2",
+  "insp": "Sin referencia asentada",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Cuero",
+    "v": 100,
+    "c": "#78483A"
+   },
+   {
+    "n": "Aromático",
+    "v": 96,
+    "c": "#37a089"
+   },
+   {
+    "n": "Ahumado",
+    "v": 73,
+    "c": "#827487"
+   },
+   {
+    "n": "Ámbar",
+    "v": 72,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Especiado suave",
+    "v": 67,
+    "c": "#E27752"
+   },
+   {
+    "n": "Amaderado",
+    "v": 66,
+    "c": "#774414"
+   },
+   {
+    "n": "Iris",
+    "v": 61,
+    "c": "#b7a7d7"
+   },
+   {
+    "n": "Vainilla",
+    "v": 54,
+    "c": "#FFFEC0"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 52,
+    "c": "#83C928"
+   },
+   {
+    "n": "Atalcado",
+    "v": 52,
+    "c": "#EEDDCC"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#78483A",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Rayhaan/Dark-Leather-97122.html",
+  "piramide": {
+   "salida": [
+    "Salvia esclarea",
+    "Pimienta rosa",
+    "Enebro"
+   ],
+   "corazon": [
+    "Raíz de iris",
+    "Yerba mate"
+   ],
+   "fondo": [
+    "Abedul",
+    "Haba tonka",
+    "Ámbar",
+    "Cuero"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.97122.jpg",
+  "colorFrasco": "#262b38",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": 7.5,
+  "favorito": false,
+  "opinion": "Me gustó; lo usaría y lo recomendaría.",
+  "usaria": true,
+  "recomienda": true,
+  "compraria": null,
+  "resenas": {
+   "Diego": {
+    "nota": 8,
+    "usaria": true,
+    "recomienda": true,
+    "destacado": true
+   }
+  }
+ },
+ {
+  "id": "eternal-touch-maison-alhambra",
+  "n": 138,
+  "nombre": "Eternal Touch",
+  "casa": "Maison Alhambra",
+  "perfil": "C2",
+  "insp": "Sin referencia asentada",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Vainilla",
+    "v": 100,
+    "c": "#FFFEC0"
+   },
+   {
+    "n": "Dulce",
+    "v": 99,
+    "c": "#ee363b"
+   },
+   {
+    "n": "Tabaco",
+    "v": 93,
+    "c": "#ad7727"
+   },
+   {
+    "n": "Especiado cálido",
+    "v": 91,
+    "c": "#CC3300"
+   },
+   {
+    "n": "Amaderado",
+    "v": 60,
+    "c": "#774414"
+   },
+   {
+    "n": "Frutal",
+    "v": 59,
+    "c": "#FC4B29"
+   },
+   {
+    "n": "Cacao",
+    "v": 53,
+    "c": "#9a3a0d"
+   },
+   {
+    "n": "Floral blanco",
+    "v": 48,
+    "c": "#edf2fb"
+   },
+   {
+    "n": "Atalcado",
+    "v": 48,
+    "c": "#EEDDCC"
+   },
+   {
+    "n": "Ámbar",
+    "v": 44,
+    "c": "#bc4d10"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#FFFEC0",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Maison-Alhambra/Eternal-Touch-100485.html",
+  "piramide": {
+   "salida": [
+    "Hoja de tabaco",
+    "Notas especiadas"
+   ],
+   "corazon": [
+    "Vainilla",
+    "Haba tonka",
+    "Cacao",
+    "Flor de tabaco"
+   ],
+   "fondo": [
+    "Frutos secos",
+    "Notas amaderadas"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.100485.jpg",
+  "colorFrasco": "#9a7a3a",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": 8,
+  "favorito": false,
+  "opinion": "Me parece recomendable, pero no lo usaría.",
+  "usaria": false,
+  "recomienda": true,
+  "compraria": null,
+  "resenas": {
+   "Diego": {
+    "nota": 5,
+    "usaria": false,
+    "recomienda": false,
+    "destacado": false
+   }
+  }
+ },
+ {
+  "id": "shaheen-silver-lattafa",
+  "n": 139,
+  "nombre": "Shaheen Silver",
+  "casa": "Lattafa",
+  "perfil": "C2",
+  "insp": "Sin referencia asentada",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Terroso",
+    "v": 100,
+    "c": "#544838"
+   },
+   {
+    "n": "Musgoso",
+    "v": 95,
+    "c": "#5B6B32"
+   },
+   {
+    "n": "Amaderado",
+    "v": 89,
+    "c": "#774414"
+   },
+   {
+    "n": "Cítrico",
+    "v": 79,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Pachulí",
+    "v": 71,
+    "c": "#63652e"
+   },
+   {
+    "n": "Aromático",
+    "v": 69,
+    "c": "#37a089"
+   },
+   {
+    "n": "Almizclado",
+    "v": 61,
+    "c": "#E7D8EA"
+   },
+   {
+    "n": "Verde",
+    "v": 55,
+    "c": "#0E8C1D"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 54,
+    "c": "#83C928"
+   },
+   {
+    "n": "Atalcado",
+    "v": 53,
+    "c": "#EEDDCC"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#544838",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Lattafa-Perfumes/Shaheen-Silver-82815.html",
+  "piramide": {
+   "salida": [
+    "Bergamota",
+    "Grosella negra"
+   ],
+   "corazon": [
+    "Pachulí",
+    "Rosa"
+   ],
+   "fondo": [
+    "Musgo de roble",
+    "Almizcle",
+    "Ámbar"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.82815.jpg",
+  "colorFrasco": "#2a2a2a",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": 7.5,
+  "favorito": true,
+  "opinion": "Me gustó y lo usaría. Marcado con estrella en mi tabla.",
+  "usaria": true,
+  "recomienda": true,
+  "compraria": null,
+  "resenas": {
+   "Diego": {
+    "nota": 7,
+    "usaria": true,
+    "recomienda": true,
+    "destacado": false
+   }
+  }
+ },
+ {
+  "id": "laventure-al-haramain",
+  "n": 140,
+  "nombre": "L’Aventure",
+  "casa": "Al Haramain",
+  "perfil": "C3",
+  "insp": "Aventus, Creed",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Cítrico",
+    "v": 100,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Aromático",
+    "v": 65,
+    "c": "#37a089"
+   },
+   {
+    "n": "Amaderado",
+    "v": 65,
+    "c": "#774414"
+   },
+   {
+    "n": "Almizclado",
+    "v": 52,
+    "c": "#E7D8EA"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 50,
+    "c": "#83C928"
+   },
+   {
+    "n": "Atalcado",
+    "v": 46,
+    "c": "#EEDDCC"
+   },
+   {
+    "n": "Floral blanco",
+    "v": 46,
+    "c": "#edf2fb"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#F9FF52",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Al-Haramain-Perfumes/L-Aventure-40405.html",
+  "piramide": {
+   "salida": [
+    "Limón",
+    "Bergamota",
+    "Elemí"
+   ],
+   "corazon": [
+    "Notas amaderadas",
+    "Jazmín",
+    "Muguet"
+   ],
+   "fondo": [
+    "Almizcle",
+    "Pachulí",
+    "Ámbar"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.40405.jpg",
+  "colorFrasco": "#9a9a9a",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": 7,
+  "favorito": false,
+  "opinion": "",
+  "usaria": false,
+  "recomienda": true,
+  "compraria": null,
+  "resenas": {
+   "Diego": {
+    "nota": 7,
+    "usaria": false,
+    "recomienda": false,
+    "destacado": false
+   },
+   "Marce": {
+    "nota": 7,
+    "usaria": false,
+    "recomienda": false,
+    "destacado": false
+   },
+   "Belu": {
+    "nota": 6,
+    "usaria": false,
+    "recomienda": false,
+    "destacado": false
+   },
+   "Franco": {
+    "nota": 5,
+    "usaria": false,
+    "recomienda": false,
+    "destacado": false
+   },
+   "Romi": {
+    "nota": 6,
+    "usaria": false,
+    "recomienda": false,
+    "destacado": false
+   }
+  }
+ },
+ {
+  "id": "laventure-knight-al-haramain",
+  "n": 141,
+  "nombre": "L’Aventure Knight",
+  "casa": "Al Haramain",
+  "perfil": "C3",
+  "insp": "Green Irish Tweed, Creed",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Atalcado",
+    "v": 100,
+    "c": "#EEDDCC"
+   },
+   {
+    "n": "Cítrico",
+    "v": 74,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Ozónico",
+    "v": 59,
+    "c": "#C9FDFB"
+   },
+   {
+    "n": "Amaderado",
+    "v": 56,
+    "c": "#774414"
+   },
+   {
+    "n": "Iris",
+    "v": 56,
+    "c": "#b7a7d7"
+   },
+   {
+    "n": "Ámbar",
+    "v": 53,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Verde",
+    "v": 53,
+    "c": "#0E8C1D"
+   },
+   {
+    "n": "Almizclado",
+    "v": 51,
+    "c": "#E7D8EA"
+   },
+   {
+    "n": "Acuático",
+    "v": 49,
+    "c": "#63cce2"
+   },
+   {
+    "n": "Animálico",
+    "v": 47,
+    "c": "#8E4B13"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#EEDDCC",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Al-Haramain-Perfumes/L-Aventure-Knight-51824.html",
+  "piramide": {
+   "salida": [
+    "Cedrón",
+    "Bergamota",
+    "Té"
+   ],
+   "corazon": [
+    "Hoja de violeta",
+    "Iris"
+   ],
+   "fondo": [
+    "Notas atalcadas",
+    "Ámbar gris",
+    "Almizcle",
+    "Sándalo"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.51824.jpg",
+  "colorFrasco": "#d6d6d6",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": 5,
+  "favorito": false,
+  "opinion": "",
+  "usaria": false,
+  "recomienda": false,
+  "compraria": null,
+  "resenas": {
+   "Diego": {
+    "nota": 7,
+    "usaria": false,
+    "recomienda": false,
+    "destacado": false
+   },
+   "Marce": {
+    "nota": 3,
+    "usaria": false,
+    "recomienda": false,
+    "destacado": false
+   }
+  }
+ },
+ {
+  "id": "azul-rayhaan",
+  "n": 142,
+  "nombre": "Azul",
+  "casa": "Rayhaan",
+  "perfil": "C3",
+  "insp": "Dior Homme Cologne, Dior",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Cítrico",
+    "v": 100,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Fresco",
+    "v": 52,
+    "c": "#9be5ed"
+   },
+   {
+    "n": "Aromático",
+    "v": 49,
+    "c": "#37a089"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 44,
+    "c": "#83C928"
+   },
+   {
+    "n": "Floral blanco",
+    "v": 42,
+    "c": "#edf2fb"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#F9FF52",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Rayhaan/Azul-135602.html",
+  "piramide": {
+   "salida": [
+    "Limón",
+    "Bergamota"
+   ],
+   "corazon": [
+    "Flor de pomelo"
+   ],
+   "fondo": [
+    "Calone",
+    "Sándalo"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.135602.jpg",
+  "colorFrasco": "#5fb0b8",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": 8,
+  "favorito": false,
+  "opinion": "Me gustó mucho y me lo compraría.",
+  "usaria": true,
+  "recomienda": true,
+  "compraria": true,
+  "resenas": {
+   "Diego": {
+    "nota": 8,
+    "usaria": false,
+    "recomienda": true,
+    "destacado": false
+   },
+   "Marce": {
+    "nota": 8,
+    "usaria": true,
+    "recomienda": true,
+    "destacado": false
+   },
+   "Belu": {
+    "nota": 4,
+    "usaria": false,
+    "recomienda": false,
+    "destacado": false
+   },
+   "Franco": {
+    "nota": 2,
+    "usaria": false,
+    "recomienda": false,
+    "destacado": false
+   },
+   "Romi": {
+    "nota": 4,
+    "usaria": false,
+    "recomienda": false,
+    "destacado": false
+   }
+  }
+ },
+ {
+  "id": "hawas-chrome-rasasi",
+  "n": 143,
+  "nombre": "Hawas Chrome",
+  "casa": "Rasasi",
+  "perfil": "C3",
+  "insp": "Comparado con Erba Gold, Xerjoff; referencia no confirmada",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Frutal",
+    "v": 100,
+    "c": "#FC4B29"
+   },
+   {
+    "n": "Dulce",
+    "v": 80,
+    "c": "#ee363b"
+   },
+   {
+    "n": "Tropical",
+    "v": 67,
+    "c": "#f6af09"
+   },
+   {
+    "n": "Almizclado",
+    "v": 53,
+    "c": "#E7D8EA"
+   },
+   {
+    "n": "Atalcado",
+    "v": 50,
+    "c": "#EEDDCC"
+   },
+   {
+    "n": "Ámbar",
+    "v": 50,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Fresco",
+    "v": 48,
+    "c": "#9be5ed"
+   },
+   {
+    "n": "Acuático",
+    "v": 46,
+    "c": "#63cce2"
+   },
+   {
+    "n": "Cítrico",
+    "v": 45,
+    "c": "#F9FF52"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#FC4B29",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Rasasi/Hawas-Chrome-136922.html",
+  "piramide": {
+   "salida": [
+    "Durazno",
+    "Frutas amarillas",
+    "Naranja dulce"
+   ],
+   "corazon": [
+    "Frutas",
+    "Maracuyá",
+    "Mango",
+    "Agua"
+   ],
+   "fondo": [
+    "Almizcle",
+    "Ámbar",
+    "Vainilla"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.136922.jpg",
+  "colorFrasco": "#c4c4c4",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": 8.5,
+  "favorito": true,
+  "opinion": "",
+  "usaria": true,
+  "recomienda": true,
+  "compraria": null,
+  "resenas": {
+   "Diego": {
+    "nota": 9,
+    "usaria": true,
+    "recomienda": true,
+    "destacado": true
+   },
+   "Marce": {
+    "nota": 8,
+    "usaria": true,
+    "recomienda": true,
+    "destacado": false
+   },
+   "Belu": {
+    "nota": 7,
+    "usaria": true,
+    "recomienda": true,
+    "destacado": false
+   },
+   "Franco": {
+    "nota": 5,
+    "usaria": true,
+    "recomienda": true,
+    "destacado": false
+   },
+   "Romi": {
+    "nota": 8,
+    "usaria": true,
+    "recomienda": true,
+    "destacado": false
+   }
+  }
+ },
+ {
+  "id": "victorioso-legacy-maison-alhambra",
+  "n": 144,
+  "nombre": "Victorioso Legacy",
+  "casa": "Maison Alhambra",
+  "perfil": "C3",
+  "insp": "Invictus Parfum, Rabanne",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Amaderado",
+    "v": 100,
+    "c": "#774414"
+   },
+   {
+    "n": "Floral blanco",
+    "v": 83,
+    "c": "#edf2fb"
+   },
+   {
+    "n": "Lavanda",
+    "v": 83,
+    "c": "#9B7DB8"
+   },
+   {
+    "n": "Ámbar",
+    "v": 80,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Aromático",
+    "v": 75,
+    "c": "#37a089"
+   },
+   {
+    "n": "Especiado suave",
+    "v": 72,
+    "c": "#E27752"
+   },
+   {
+    "n": "Almizclado",
+    "v": 72,
+    "c": "#E7D8EA"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 72,
+    "c": "#83C928"
+   },
+   {
+    "n": "Atalcado",
+    "v": 70,
+    "c": "#EEDDCC"
+   },
+   {
+    "n": "Violeta",
+    "v": 56,
+    "c": "#9c1dff"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#774414",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Maison-Alhambra/Victorioso-Legacy-139940.html",
+  "piramide": {
+   "salida": [
+    "Pimienta rosa",
+    "Lavanda",
+    "Incienso"
+   ],
+   "corazon": [
+    "Jazmín",
+    "Geranio",
+    "Violeta"
+   ],
+   "fondo": [
+    "Madera de cachemira",
+    "Ámbar",
+    "Sándalo"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.139940.jpg",
+  "colorFrasco": "#2c3e6b",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": 4,
+  "favorito": false,
+  "opinion": "",
+  "usaria": false,
+  "recomienda": false,
+  "compraria": null,
+  "resenas": {
+   "Diego": {
+    "nota": 1,
+    "usaria": false,
+    "recomienda": false,
+    "destacado": false
+   },
+   "Marce": {
+    "nota": 1,
+    "usaria": false,
+    "recomienda": false,
+    "destacado": false
+   },
+   "Belu": {
+    "nota": 1,
+    "usaria": false,
+    "recomienda": false,
+    "destacado": false
+   },
+   "Franco": {
+    "nota": 1,
+    "usaria": false,
+    "recomienda": false,
+    "destacado": false
+   },
+   "Romi": {
+    "nota": 1,
+    "usaria": false,
+    "recomienda": false,
+    "destacado": false
+   }
+  }
+ },
+ {
+  "id": "nitro-black-dumont",
+  "n": 145,
+  "nombre": "Nitro Black",
+  "casa": "Dumont",
+  "perfil": "C3",
+  "insp": "Estilo Aventus, Creed",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Frutal",
+    "v": 100,
+    "c": "#FC4B29"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 78,
+    "c": "#83C928"
+   },
+   {
+    "n": "Cuero",
+    "v": 69,
+    "c": "#78483A"
+   },
+   {
+    "n": "Amaderado",
+    "v": 68,
+    "c": "#774414"
+   },
+   {
+    "n": "Dulce",
+    "v": 66,
+    "c": "#ee363b"
+   },
+   {
+    "n": "Cítrico",
+    "v": 62,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Ahumado",
+    "v": 62,
+    "c": "#827487"
+   },
+   {
+    "n": "Aromático",
+    "v": 53,
+    "c": "#37a089"
+   },
+   {
+    "n": "Almizclado",
+    "v": 50,
+    "c": "#E7D8EA"
+   },
+   {
+    "n": "Tropical",
+    "v": 50,
+    "c": "#f6af09"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#FC4B29",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Dumont/Nitro-Black-73022.html",
+  "piramide": {
+   "salida": [
+    "Ananá",
+    "Bergamota",
+    "Grosella negra",
+    "Manzana"
+   ],
+   "corazon": [
+    "Abedul",
+    "Pimienta",
+    "Pachulí",
+    "Lavanda",
+    "Jazmín",
+    "Rosa"
+   ],
+   "fondo": [
+    "Almizcle",
+    "Ámbar",
+    "Vainilla"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.73022.jpg",
+  "colorFrasco": "#4a5248",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": 7,
+  "favorito": false,
+  "opinion": "",
+  "usaria": false,
+  "recomienda": true,
+  "compraria": null,
+  "resenas": {
+   "Diego": {
+    "nota": 8,
+    "usaria": true,
+    "recomienda": true,
+    "destacado": false
+   },
+   "Marce": {
+    "nota": 7,
+    "usaria": true,
+    "recomienda": false,
+    "destacado": false
+   },
+   "Belu": {
+    "nota": 5,
+    "usaria": false,
+    "recomienda": false,
+    "destacado": false
+   }
+  }
+ },
+ {
+  "id": "nitro-blue-dumont",
+  "n": 146,
+  "nombre": "Nitro Blue",
+  "casa": "Dumont",
+  "perfil": "C3",
+  "insp": "Pegasus, Parfums de Marly",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Dulce",
+    "v": 100,
+    "c": "#ee363b"
+   },
+   {
+    "n": "Especiado cálido",
+    "v": 87,
+    "c": "#CC3300"
+   },
+   {
+    "n": "Amaderado",
+    "v": 70,
+    "c": "#774414"
+   },
+   {
+    "n": "Ámbar",
+    "v": 69,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Aromático",
+    "v": 59,
+    "c": "#37a089"
+   },
+   {
+    "n": "Cítrico",
+    "v": 57,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Balsámico",
+    "v": 53,
+    "c": "#ad8359"
+   },
+   {
+    "n": "Floral blanco",
+    "v": 52,
+    "c": "#edf2fb"
+   },
+   {
+    "n": "Canela",
+    "v": 52,
+    "c": "#D2691E"
+   },
+   {
+    "n": "Atalcado",
+    "v": 47,
+    "c": "#EEDDCC"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#ee363b",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Dumont/Nitro-Blue-73021.html",
+  "piramide": {
+   "salida": [
+    "Azahar",
+    "Canela",
+    "Limón",
+    "Salvia",
+    "Albahaca"
+   ],
+   "corazon": [
+    "Praliné",
+    "Bálsamo de Tolú",
+    "Notas amaderadas",
+    "Cardamomo negro"
+   ],
+   "fondo": [
+    "Notas dulces",
+    "Pachulí",
+    "Palo de rosa",
+    "Ámbar negro"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.73021.jpg",
+  "colorFrasco": "#2a5aa8",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": 7,
+  "favorito": false,
+  "opinion": "",
+  "usaria": true,
+  "recomienda": true,
+  "compraria": null,
+  "resenas": {
+   "Diego": {
+    "nota": 8.5,
+    "usaria": true,
+    "recomienda": true,
+    "destacado": false
+   },
+   "Marce": {
+    "nota": 7,
+    "usaria": false,
+    "recomienda": true,
+    "destacado": false
+   },
+   "Belu": {
+    "nota": 8,
+    "usaria": true,
+    "recomienda": true,
+    "destacado": false
+   }
+  }
+ },
+ {
+  "id": "nitro-white-dumont",
+  "n": 147,
+  "nombre": "Nitro White",
+  "casa": "Dumont",
+  "perfil": "C3",
+  "insp": "Sin equivalencia única confirmada",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Ámbar",
+    "v": 100,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Miel",
+    "v": 98,
+    "c": "#FAA907"
+   },
+   {
+    "n": "Atalcado",
+    "v": 96,
+    "c": "#EEDDCC"
+   },
+   {
+    "n": "Vainilla",
+    "v": 94,
+    "c": "#FFFEC0"
+   },
+   {
+    "n": "Aromático",
+    "v": 91,
+    "c": "#37a089"
+   },
+   {
+    "n": "Dulce",
+    "v": 89,
+    "c": "#ee363b"
+   },
+   {
+    "n": "Amaderado",
+    "v": 86,
+    "c": "#774414"
+   },
+   {
+    "n": "Almizclado",
+    "v": 68,
+    "c": "#E7D8EA"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 67,
+    "c": "#83C928"
+   },
+   {
+    "n": "Animálico",
+    "v": 62,
+    "c": "#8E4B13"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#bc4d10",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Dumont/Nitro-White-95995.html",
+  "piramide": {
+   "salida": [
+    "Bayas de enebro",
+    "Iris",
+    "Ciprés"
+   ],
+   "corazon": [
+    "Mirra",
+    "Pachulí"
+   ],
+   "fondo": [
+    "Miel",
+    "Vainilla",
+    "Ámbar",
+    "Almizcle",
+    "Cuero"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.95995.jpg",
+  "colorFrasco": "#e6e2da",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": 9,
+  "favorito": true,
+  "opinion": "",
+  "usaria": true,
+  "recomienda": true,
+  "compraria": null,
+  "resenas": {
+   "Diego": {
+    "nota": 8,
+    "usaria": true,
+    "recomienda": true,
+    "destacado": false
+   },
+   "Marce": {
+    "nota": 8.5,
+    "usaria": true,
+    "recomienda": true,
+    "destacado": false
+   },
+   "Belu": {
+    "nota": 9,
+    "usaria": true,
+    "recomienda": true,
+    "destacado": false
+   },
+   "Franco": {
+    "nota": 6.5,
+    "usaria": true,
+    "recomienda": true,
+    "destacado": false
+   }
+  }
+ },
+ {
+  "id": "nitro-pour-homme-dumont",
+  "n": 148,
+  "nombre": "Nitro Pour Homme",
+  "casa": "Dumont",
+  "perfil": "C3",
+  "insp": "Comparado con Lafayette Street, Bond No. 9; no confirmado",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Cítrico",
+    "v": 100,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Floral blanco",
+    "v": 78,
+    "c": "#edf2fb"
+   },
+   {
+    "n": "Amaderado",
+    "v": 78,
+    "c": "#774414"
+   },
+   {
+    "n": "Especiado cálido",
+    "v": 57,
+    "c": "#CC3300"
+   },
+   {
+    "n": "Aromático",
+    "v": 57,
+    "c": "#37a089"
+   },
+   {
+    "n": "Atalcado",
+    "v": 56,
+    "c": "#EEDDCC"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 52,
+    "c": "#83C928"
+   },
+   {
+    "n": "Almizclado",
+    "v": 50,
+    "c": "#E7D8EA"
+   },
+   {
+    "n": "Dulce",
+    "v": 48,
+    "c": "#ee363b"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#F9FF52",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Dumont/Nitro-Pour-Homme-73020.html",
+  "piramide": {
+   "salida": [
+    "Mandarina",
+    "Cardamomo",
+    "Pomelo",
+    "Bergamota",
+    "Nuez moscada",
+    "Limón"
+   ],
+   "corazon": [
+    "Azahar",
+    "Jazmín",
+    "Cedro"
+   ],
+   "fondo": [
+    "Almizcle",
+    "Cedro",
+    "Sándalo",
+    "Haba tonka",
+    "Guayaco"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.73020.jpg",
+  "colorFrasco": "#a86a2a",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": 7.5,
+  "favorito": false,
+  "opinion": "",
+  "usaria": true,
+  "recomienda": true,
+  "compraria": null,
+  "resenas": {
+   "Diego": {
+    "nota": 8.5,
+    "usaria": true,
+    "recomienda": true,
+    "destacado": false
+   },
+   "Marce": {
+    "nota": 8,
+    "usaria": true,
+    "recomienda": true,
+    "destacado": false
+   },
+   "Belu": {
+    "nota": 6,
+    "usaria": false,
+    "recomienda": true,
+    "destacado": false
+   },
+   "Franco": {
+    "nota": 6.5,
+    "usaria": false,
+    "recomienda": false,
+    "destacado": false
+   },
+   "Romi": {
+    "nota": 6.5,
+    "usaria": false,
+    "recomienda": false,
+    "destacado": false
+   }
+  }
+ },
+ {
+  "id": "nitro-pour-homme-intense-dumont",
+  "n": 149,
+  "nombre": "Nitro Pour Homme Intense",
+  "casa": "Dumont",
+  "perfil": "C3",
+  "insp": "Absolu Aventus, Creed",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Frutal",
+    "v": 100,
+    "c": "#FC4B29"
+   },
+   {
+    "n": "Dulce",
+    "v": 78,
+    "c": "#ee363b"
+   },
+   {
+    "n": "Amaderado",
+    "v": 78,
+    "c": "#774414"
+   },
+   {
+    "n": "Especiado cálido",
+    "v": 63,
+    "c": "#CC3300"
+   },
+   {
+    "n": "Ámbar",
+    "v": 63,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Cuero",
+    "v": 58,
+    "c": "#78483A"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 56,
+    "c": "#83C928"
+   },
+   {
+    "n": "Atalcado",
+    "v": 54,
+    "c": "#EEDDCC"
+   },
+   {
+    "n": "Aromático",
+    "v": 53,
+    "c": "#37a089"
+   },
+   {
+    "n": "Ahumado",
+    "v": 52,
+    "c": "#827487"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#FC4B29",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Dumont/Nitro-Intense-93955.html",
+  "piramide": {
+   "salida": [
+    "Ananá",
+    "Grosella negra",
+    "Bergamota",
+    "Ciruela",
+    "Coñac",
+    "Canela"
+   ],
+   "corazon": [
+    "Abedul",
+    "Lavanda",
+    "Pachulí",
+    "Mirra",
+    "Pimienta",
+    "Jazmín",
+    "Iris",
+    "Rosa"
+   ],
+   "fondo": [
+    "Ámbar",
+    "Almizcle",
+    "Vainilla",
+    "Sándalo",
+    "Haba tonka"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.93955.jpg",
+  "colorFrasco": "#222222",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": 7,
+  "favorito": false,
+  "opinion": "",
+  "usaria": false,
+  "recomienda": true,
+  "compraria": null,
+  "resenas": {
+   "Diego": {
+    "nota": 9,
+    "usaria": true,
+    "recomienda": true,
+    "destacado": false
+   },
+   "Marce": {
+    "nota": 8,
+    "usaria": true,
+    "recomienda": true,
+    "destacado": false
+   },
+   "Belu": {
+    "nota": 4,
+    "usaria": false,
+    "recomienda": false,
+    "destacado": false
+   },
+   "Franco": {
+    "nota": 3,
+    "usaria": false,
+    "recomienda": false,
+    "destacado": false
+   },
+   "Romi": {
+    "nota": 4,
+    "usaria": false,
+    "recomienda": false,
+    "destacado": false
+   }
+  }
+ },
+ {
+  "id": "atlas-lattafa",
+  "n": 150,
+  "nombre": "Atlas",
+  "casa": "Lattafa",
+  "perfil": "C3",
+  "insp": "Megamare, Orto Parisi",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Marino",
+    "v": 100,
+    "c": "#0E529B"
+   },
+   {
+    "n": "Salado",
+    "v": 91,
+    "c": "#e9fff9"
+   },
+   {
+    "n": "Aromático",
+    "v": 73,
+    "c": "#37a089"
+   },
+   {
+    "n": "Ámbar",
+    "v": 64,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Musgoso",
+    "v": 52,
+    "c": "#5B6B32"
+   },
+   {
+    "n": "Amaderado",
+    "v": 51,
+    "c": "#774414"
+   },
+   {
+    "n": "Animálico",
+    "v": 51,
+    "c": "#8E4B13"
+   },
+   {
+    "n": "Terroso",
+    "v": 49,
+    "c": "#544838"
+   },
+   {
+    "n": "Balsámico",
+    "v": 48,
+    "c": "#ad8359"
+   },
+   {
+    "n": "Cítrico",
+    "v": 47,
+    "c": "#F9FF52"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#0E529B",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Lattafa-Perfumes/Atlas-89765.html",
+  "piramide": {
+   "salida": [
+    "Notas marinas",
+    "Sal",
+    "Limón"
+   ],
+   "corazon": [
+    "Davana",
+    "Iris"
+   ],
+   "fondo": [
+    "Ámbar gris",
+    "Musgo de roble",
+    "Sándalo"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.89765.jpg",
+  "colorFrasco": "#cfd3d4",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": 7,
+  "favorito": false,
+  "opinion": "Me gustó y le sentí lo salado. Es muy fuerte y creo que me lo pondría, pero me faltaba probarlo en mi piel.",
+  "usaria": false,
+  "recomienda": true,
+  "compraria": null,
+  "resenas": {}
+ },
+ {
+  "id": "tommy-now-tommy-hilfiger",
+  "n": 151,
+  "nombre": "Tommy Now",
+  "casa": "Tommy Hilfiger",
+  "perfil": "C3",
+  "insp": "Original",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Especiado fresco",
+    "v": 100,
+    "c": "#83C928"
+   },
+   {
+    "n": "Cítrico",
+    "v": 98,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Especiado cálido",
+    "v": 69,
+    "c": "#CC3300"
+   },
+   {
+    "n": "Aromático",
+    "v": 67,
+    "c": "#37a089"
+   },
+   {
+    "n": "Musgoso",
+    "v": 67,
+    "c": "#5B6B32"
+   },
+   {
+    "n": "Amaderado",
+    "v": 60,
+    "c": "#774414"
+   },
+   {
+    "n": "Terroso",
+    "v": 56,
+    "c": "#544838"
+   },
+   {
+    "n": "Fresco",
+    "v": 54,
+    "c": "#9be5ed"
+   },
+   {
+    "n": "Ámbar",
+    "v": 50,
+    "c": "#bc4d10"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#83C928",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Tommy-Hilfiger/Tommy-Now-51929.html",
+  "piramide": {
+   "salida": [
+    "Bergamota",
+    "Mandarina"
+   ],
+   "corazon": [
+    "Jengibre",
+    "Cardamomo",
+    "Geranio"
+   ],
+   "fondo": [
+    "Musgo",
+    "Madera ambarada"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.51929.jpg",
+  "colorFrasco": "#2a3560",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": 9,
+  "favorito": true,
+  "opinion": "Me gustó y me dieron ganas de comprarlo como una opción segura, después de Tommy EDT.",
+  "usaria": true,
+  "recomienda": null,
+  "compraria": true,
+  "resenas": {
+   "Diego": {
+    "nota": 8,
+    "usaria": null,
+    "recomienda": null,
+    "destacado": false
+   },
+   "Marce": {
+    "nota": 7,
+    "usaria": null,
+    "recomienda": null,
+    "destacado": false
+   }
+  }
+ },
+ {
+  "id": "tommy-tommy-hilfiger",
+  "n": 152,
+  "nombre": "Tommy",
+  "casa": "Tommy Hilfiger",
+  "perfil": "C3",
+  "insp": "Original",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Verde",
+    "v": 100,
+    "c": "#0E8C1D"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 92,
+    "c": "#83C928"
+   },
+   {
+    "n": "Cítrico",
+    "v": 90,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Aromático",
+    "v": 80,
+    "c": "#37a089"
+   },
+   {
+    "n": "Frutal",
+    "v": 79,
+    "c": "#FC4B29"
+   },
+   {
+    "n": "Lavanda",
+    "v": 54,
+    "c": "#9B7DB8"
+   },
+   {
+    "n": "Fresco",
+    "v": 53,
+    "c": "#9be5ed"
+   },
+   {
+    "n": "Atalcado",
+    "v": 51,
+    "c": "#EEDDCC"
+   },
+   {
+    "n": "Floral",
+    "v": 48,
+    "c": "#FF5F8D"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#0E8C1D",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Tommy-Hilfiger/Tommy-6314.html",
+  "piramide": {
+   "salida": [
+    "Menta",
+    "Bergamota",
+    "Pomelo",
+    "Lavanda"
+   ],
+   "corazon": [
+    "Manzana verde",
+    "Arándano rojo",
+    "Rosa"
+   ],
+   "fondo": [
+    "Flor de algodón",
+    "Cactus",
+    "Ámbar"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.6314.jpg",
+  "colorFrasco": "#e4e4e0",
+  "estado": "frasco",
+  "tier": "",
+  "puntaje": 9,
+  "favorito": true,
+  "opinion": "Fue de lo que más me gustó. Lo compré y lo uso todos los días: me da frescura y a la vez una sensación de olor a hombre.",
+  "usaria": true,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {
+   "Diego": {
+    "nota": 7,
+    "usaria": null,
+    "recomienda": null,
+    "destacado": false
+   },
+   "Marce": {
+    "nota": 7,
+    "usaria": null,
+    "recomienda": null,
+    "destacado": false
+   }
+  }
+ },
+ {
+  "id": "starwalker-montblanc",
+  "n": 153,
+  "nombre": "Starwalker",
+  "casa": "Montblanc",
+  "perfil": "C3",
+  "insp": "Original",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Amaderado",
+    "v": 100,
+    "c": "#774414"
+   },
+   {
+    "n": "Cítrico",
+    "v": 80,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 72,
+    "c": "#83C928"
+   },
+   {
+    "n": "Atalcado",
+    "v": 56,
+    "c": "#EEDDCC"
+   },
+   {
+    "n": "Almizclado",
+    "v": 49,
+    "c": "#E7D8EA"
+   },
+   {
+    "n": "Aromático",
+    "v": 48,
+    "c": "#37a089"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#774414",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Montblanc/Starwalker-4023.html",
+  "piramide": {
+   "salida": [
+    "Bambú",
+    "Bergamota",
+    "Mandarina"
+   ],
+   "corazon": [
+    "Almizcle blanco",
+    "Sándalo",
+    "Cedro"
+   ],
+   "fondo": [
+    "Jengibre",
+    "Resina de abeto",
+    "Nuez moscada",
+    "Ámbar"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.4023.jpg",
+  "colorFrasco": "#cfd3d6",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": 7,
+  "favorito": false,
+  "opinion": "Me gustó y lo compraría. Entre las opciones seguras quedó detrás de Tommy EDT y Tommy Now.",
+  "usaria": true,
+  "recomienda": null,
+  "compraria": true,
+  "resenas": {
+   "Diego": {
+    "nota": 6,
+    "usaria": null,
+    "recomienda": null,
+    "destacado": false
+   },
+   "Marce": {
+    "nota": 7,
+    "usaria": null,
+    "recomienda": null,
+    "destacado": false
+   }
+  }
+ },
+ {
+  "id": "invade-mykonos",
+  "n": 154,
+  "nombre": "Invade",
+  "casa": "Mykonos",
+  "perfil": "C3",
+  "insp": "Sin inspiración confirmada",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Amaderado",
+    "v": 100,
+    "c": "#774414"
+   },
+   {
+    "n": "Aromático",
+    "v": 94,
+    "c": "#37a089"
+   },
+   {
+    "n": "Cítrico",
+    "v": 85,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Frutal",
+    "v": 69,
+    "c": "#FC4B29"
+   },
+   {
+    "n": "Rosa",
+    "v": 67,
+    "c": "#FE016B"
+   },
+   {
+    "n": "Dulce",
+    "v": 64,
+    "c": "#ee363b"
+   },
+   {
+    "n": "Ozónico",
+    "v": 59,
+    "c": "#C9FDFB"
+   },
+   {
+    "n": "Herbal",
+    "v": 57,
+    "c": "#6CA47F"
+   },
+   {
+    "n": "Atalcado",
+    "v": 52,
+    "c": "#EEDDCC"
+   },
+   {
+    "n": "Tropical",
+    "v": 51,
+    "c": "#f6af09"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#774414",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Mykonos/Invade-121109.html",
+  "piramide": {
+   "salida": [
+    "Ananá",
+    "Pomelo",
+    "Bergamota"
+   ],
+   "corazon": [
+    "Rosa de Taif",
+    "Salvia",
+    "Hoja de violeta"
+   ],
+   "fondo": [
+    "Cedro",
+    "Vetiver",
+    "Sándalo",
+    "Pachulí"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.121109.jpg",
+  "colorFrasco": "#e0a23a",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": 7,
+  "favorito": false,
+  "opinion": "",
+  "usaria": null,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {
+   "Diego": {
+    "nota": 7,
+    "usaria": null,
+    "recomienda": null,
+    "destacado": false
+   },
+   "Marce": {
+    "nota": 7,
+    "usaria": null,
+    "recomienda": null,
+    "destacado": false
+   }
+  }
+ },
+ {
+  "id": "glitch-mykonos",
+  "n": 155,
+  "nombre": "Glitch",
+  "casa": "Mykonos",
+  "perfil": "C3",
+  "insp": "Estilo Aventus / Absolu Aventus, Creed",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Amaderado",
+    "v": 100,
+    "c": "#774414"
+   },
+   {
+    "n": "Fresco",
+    "v": 68,
+    "c": "#9be5ed"
+   },
+   {
+    "n": "Ozónico",
+    "v": 56,
+    "c": "#C9FDFB"
+   },
+   {
+    "n": "Atalcado",
+    "v": 55,
+    "c": "#EEDDCC"
+   },
+   {
+    "n": "Almizclado",
+    "v": 55,
+    "c": "#E7D8EA"
+   },
+   {
+    "n": "Floral blanco",
+    "v": 50,
+    "c": "#edf2fb"
+   },
+   {
+    "n": "Vainilla",
+    "v": 50,
+    "c": "#FFFEC0"
+   },
+   {
+    "n": "Acuático",
+    "v": 50,
+    "c": "#63cce2"
+   },
+   {
+    "n": "Especiado cálido",
+    "v": 49,
+    "c": "#CC3300"
+   },
+   {
+    "n": "Floral amarillo",
+    "v": 45,
+    "c": "#FFDC10"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#774414",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Mykonos/Glitch-121106.html",
+  "piramide": {
+   "salida": [
+    "Notas ozónicas",
+    "Pimienta roja",
+    "Notas acuosas",
+    "Jengibre"
+   ],
+   "corazon": [
+    "Cedro",
+    "Muguet",
+    "Ylang-ylang"
+   ],
+   "fondo": [
+    "Notas amaderadas",
+    "Almizcle",
+    "Vainilla"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.121106.jpg",
+  "colorFrasco": "#5ac0c8",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": 8,
+  "favorito": true,
+  "opinion": "",
+  "usaria": null,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {
+   "Diego": {
+    "nota": 8.5,
+    "usaria": null,
+    "recomienda": null,
+    "destacado": false
+   },
+   "Marce": {
+    "nota": 8,
+    "usaria": null,
+    "recomienda": null,
+    "destacado": false
+   },
+   "Belu": {
+    "nota": 7.5,
+    "usaria": null,
+    "recomienda": null,
+    "destacado": false
+   },
+   "Franco": {
+    "nota": 8,
+    "usaria": null,
+    "recomienda": null,
+    "destacado": false
+   },
+   "Romi": {
+    "nota": 7,
+    "usaria": null,
+    "recomienda": null,
+    "destacado": false
+   }
+  }
+ },
+ {
+  "id": "game-of-spades-king-jo-milano-paris",
+  "n": 156,
+  "nombre": "Game of Spades King",
+  "casa": "Jo Milano Paris",
+  "perfil": "C3",
+  "insp": "Erba Pura, Xerjoff",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Cítrico",
+    "v": 100,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Vainilla",
+    "v": 82,
+    "c": "#FFFEC0"
+   },
+   {
+    "n": "Frutal",
+    "v": 74,
+    "c": "#FC4B29"
+   },
+   {
+    "n": "Dulce",
+    "v": 74,
+    "c": "#ee363b"
+   },
+   {
+    "n": "Ámbar",
+    "v": 73,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Atalcado",
+    "v": 70,
+    "c": "#EEDDCC"
+   },
+   {
+    "n": "Almizclado",
+    "v": 63,
+    "c": "#E7D8EA"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 46,
+    "c": "#83C928"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#F9FF52",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Jo-Milano-Paris/Game-of-Spades-King-74103.html",
+  "piramide": {
+   "salida": [
+    "Naranja",
+    "Limón",
+    "Bergamota"
+   ],
+   "corazon": [
+    "Frutas"
+   ],
+   "fondo": [
+    "Vainilla de Madagascar",
+    "Ámbar",
+    "Almizcle blanco"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.74103.jpg",
+  "colorFrasco": "#b99a4a",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": 8,
+  "favorito": true,
+  "opinion": "",
+  "usaria": null,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {
+   "Diego": {
+    "nota": 7.5,
+    "usaria": null,
+    "recomienda": null,
+    "destacado": false
+   },
+   "Marce": {
+    "nota": 8,
+    "usaria": null,
+    "recomienda": null,
+    "destacado": false
+   }
+  }
+ },
+ {
+  "id": "aquatica-rayhaan",
+  "n": 157,
+  "nombre": "Aquatica",
+  "casa": "Rayhaan",
+  "perfil": "DV",
+  "insp": "Por confirmar",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Cítrico",
+    "v": 100,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Dulce",
+    "v": 73,
+    "c": "#ee363b"
+   },
+   {
+    "n": "Coco",
+    "v": 63,
+    "c": "#f1e8d4"
+   },
+   {
+    "n": "Vainilla",
+    "v": 52,
+    "c": "#FFFEC0"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 46,
+    "c": "#83C928"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#F9FF52",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Rayhaan/Aquatica-120605.html",
+  "piramide": {
+   "salida": [
+    "Lima",
+    "Leche de coco",
+    "Bergamota",
+    "Mandarina"
+   ],
+   "corazon": [
+    "Caña de azúcar",
+    "Jazmín",
+    "Hibisco",
+    "Gardenia"
+   ],
+   "fondo": [
+    "Almizcle",
+    "Ron",
+    "Haba tonka",
+    "Pachulí"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.120605.jpg",
+  "colorFrasco": "#6cc6d8",
+  "estado": "frasco",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "Compré el frasco. La lima de salida me resulta demasiado aguda; baja a los 20–30 minutos y casi desaparece hacia la hora y media. Después me encanta: coco, dulzor, playa y frescura cremosa.",
+  "usaria": true,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {}
+ },
+ {
+  "id": "carbon-edition-al-haramain",
+  "n": 158,
+  "nombre": "Carbon Edition",
+  "casa": "Al Haramain",
+  "perfil": "DV",
+  "insp": "Por confirmar",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Aromático",
+    "v": 100,
+    "c": "#37a089"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 70,
+    "c": "#83C928"
+   },
+   {
+    "n": "Amaderado",
+    "v": 59,
+    "c": "#774414"
+   },
+   {
+    "n": "Marino",
+    "v": 53,
+    "c": "#0E529B"
+   },
+   {
+    "n": "Cítrico",
+    "v": 53,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Herbal",
+    "v": 49,
+    "c": "#6CA47F"
+   },
+   {
+    "n": "Lavanda",
+    "v": 48,
+    "c": "#9B7DB8"
+   },
+   {
+    "n": "Terroso",
+    "v": 44,
+    "c": "#544838"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#37a089",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Al-Haramain-Perfumes/Amber-Oud-Carbon-Edition-73207.html",
+  "piramide": {
+   "salida": [
+    "Bergamota",
+    "Lavanda",
+    "Romero"
+   ],
+   "corazon": [
+    "Notas marinas",
+    "Geranio",
+    "Salvia"
+   ],
+   "fondo": [
+    "Musgo",
+    "Vetiver",
+    "Ámbar",
+    "Cedro"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.73207.jpg",
+  "colorFrasco": "#6b6b6b",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "Me encantó. Es el tipo de perfume fresco que me dio ganas de buscar otros de esa onda.",
+  "usaria": null,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {}
+ },
+ {
+  "id": "fresh-wave-rayhaan",
+  "n": 159,
+  "nombre": "Fresh Wave",
+  "casa": "Rayhaan",
+  "perfil": "DV",
+  "insp": "Cool Water, comparación personal",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Almizclado",
+    "v": 100,
+    "c": "#E7D8EA"
+   },
+   {
+    "n": "Amaderado",
+    "v": 96,
+    "c": "#774414"
+   },
+   {
+    "n": "Aromático",
+    "v": 94,
+    "c": "#37a089"
+   },
+   {
+    "n": "Verde",
+    "v": 89,
+    "c": "#0E8C1D"
+   },
+   {
+    "n": "Atalcado",
+    "v": 89,
+    "c": "#EEDDCC"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 82,
+    "c": "#83C928"
+   },
+   {
+    "n": "Cítrico",
+    "v": 77,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Especiado cálido",
+    "v": 52,
+    "c": "#CC3300"
+   },
+   {
+    "n": "Balsámico",
+    "v": 52,
+    "c": "#ad8359"
+   },
+   {
+    "n": "Terroso",
+    "v": 51,
+    "c": "#544838"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#E7D8EA",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Rayhaan/Fresh-Wave-133275.html",
+  "piramide": {
+   "salida": [
+    "Bergamota",
+    "Menta",
+    "Manzana",
+    "Elemí"
+   ],
+   "corazon": [
+    "Sándalo",
+    "Pachulí",
+    "Jazmín",
+    "Rosa"
+   ],
+   "fondo": [
+    "Almizcle",
+    "Musgo de roble",
+    "Cedro de Virginia",
+    "Ámbar"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.133275.jpg",
+  "colorFrasco": "#2f78c4",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "Lo siento muy similar a Cool Water: agua fresca y notas marinas. Me gusta lo fresco, pero no me voló la cabeza.",
+  "usaria": null,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {}
+ },
+ {
+  "id": "lion-rayhaan",
+  "n": 160,
+  "nombre": "Lion",
+  "casa": "Rayhaan",
+  "perfil": "DV",
+  "insp": "Ultra Male, Jean Paul Gaultier",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Aromático",
+    "v": 100,
+    "c": "#37a089"
+   },
+   {
+    "n": "Vainilla",
+    "v": 99,
+    "c": "#FFFEC0"
+   },
+   {
+    "n": "Lavanda",
+    "v": 87,
+    "c": "#9B7DB8"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 84,
+    "c": "#83C928"
+   },
+   {
+    "n": "Dulce",
+    "v": 73,
+    "c": "#ee363b"
+   },
+   {
+    "n": "Verde",
+    "v": 71,
+    "c": "#0E8C1D"
+   },
+   {
+    "n": "Frutal",
+    "v": 70,
+    "c": "#FC4B29"
+   },
+   {
+    "n": "Canela",
+    "v": 68,
+    "c": "#D2691E"
+   },
+   {
+    "n": "Especiado cálido",
+    "v": 67,
+    "c": "#CC3300"
+   },
+   {
+    "n": "Ámbar",
+    "v": 64,
+    "c": "#bc4d10"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#37a089",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Rayhaan/Lion-105031.html",
+  "piramide": {
+   "salida": [
+    "Lavanda",
+    "Pera",
+    "Menta",
+    "Bergamota"
+   ],
+   "corazon": [
+    "Canela",
+    "Salvia esclarea",
+    "Comino"
+   ],
+   "fondo": [
+    "Vainilla",
+    "Ámbar",
+    "Cedro",
+    "Pachulí"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.105031.jpg",
+  "colorFrasco": "#2a2620",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "Fue un descubrimiento y me encantó. Está entre los cinco favoritos de ese pedido; lo compraría.",
+  "usaria": true,
+  "recomienda": null,
+  "compraria": true,
+  "resenas": {}
+ },
+ {
+  "id": "check-mate-king-casa-por-confirmar",
+  "n": 161,
+  "nombre": "Check Mate / King",
+  "casa": "Casa por confirmar",
+  "perfil": "DV",
+  "insp": "Scandal, Jean Paul Gaultier",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [],
+  "acordesAprox": false,
+  "color": "#cfcac1",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "",
+  "piramide": null,
+  "notasPlano": null,
+  "fuente": "Documento",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "Lo compró un amigo y lo probé. Me encantó: rico, fresco y fácil de gustar. Lo compraría aunque no soy tan fan de Scandal. La casa y versión exactas quedan por confirmar.",
+  "usaria": true,
+  "recomienda": null,
+  "compraria": true,
+  "resenas": {}
+ },
+ {
+  "id": "vulcan-feu-french-avenue",
+  "n": 162,
+  "nombre": "Vulcan Feu",
+  "casa": "French Avenue",
+  "perfil": "DV",
+  "insp": "Por confirmar",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Tropical",
+    "v": 100,
+    "c": "#f6af09"
+   },
+   {
+    "n": "Frutal",
+    "v": 98,
+    "c": "#FC4B29"
+   },
+   {
+    "n": "Dulce",
+    "v": 92,
+    "c": "#ee363b"
+   },
+   {
+    "n": "Cítrico",
+    "v": 73,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Fresco",
+    "v": 56,
+    "c": "#9be5ed"
+   },
+   {
+    "n": "Amaderado",
+    "v": 55,
+    "c": "#774414"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 55,
+    "c": "#83C928"
+   },
+   {
+    "n": "Aromático",
+    "v": 54,
+    "c": "#37a089"
+   },
+   {
+    "n": "Terpénico",
+    "v": 53,
+    "c": "#d89f00"
+   },
+   {
+    "n": "Ámbar",
+    "v": 50,
+    "c": "#bc4d10"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#f6af09",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/French-Avenue/Vulcan-Feu-105520.html",
+  "piramide": {
+   "salida": [
+    "Mango",
+    "Limón",
+    "Jengibre",
+    "Ruibarbo"
+   ],
+   "corazon": [
+    "Pimienta rosa",
+    "Jazmín",
+    "Violeta",
+    "Praliné"
+   ],
+   "fondo": [
+    "Haba tonka",
+    "Cedro",
+    "Ámbar gris",
+    "Musgo"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.105520.jpg",
+  "colorFrasco": "#3ab8c0",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "Lo compró un amigo y lo probé. Fresco y con mango: lo usaría en verano.",
+  "usaria": true,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {}
+ },
+ {
+  "id": "cedrus-blanc-rayhaan",
+  "n": 163,
+  "nombre": "Cedrus Blanc",
+  "casa": "Rayhaan",
+  "perfil": "DV",
+  "insp": "Por confirmar",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Aldehídico",
+    "v": 100,
+    "c": "#d8e9f6"
+   },
+   {
+    "n": "Amaderado",
+    "v": 83,
+    "c": "#774414"
+   },
+   {
+    "n": "Cítrico",
+    "v": 73,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Fresco",
+    "v": 71,
+    "c": "#9be5ed"
+   },
+   {
+    "n": "Jabonoso",
+    "v": 50,
+    "c": "#E3F6FC"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 45,
+    "c": "#83C928"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#d8e9f6",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Rayhaan/Cedrus-Blanc-138575.html",
+  "piramide": {
+   "salida": [
+    "Aldehídos",
+    "Bergamota"
+   ],
+   "corazon": [
+    "Naranja"
+   ],
+   "fondo": [
+    "Cedro"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.138575.jpg",
+  "colorFrasco": "#e0d6c0",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "Peculiar y llamativo. Lo probé en piel por curiosidad, pero no lo usaría.",
+  "usaria": false,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {}
+ },
+ {
+  "id": "explorer-platinum-montblanc",
+  "n": 164,
+  "nombre": "Explorer Platinum",
+  "casa": "Montblanc",
+  "perfil": "DV",
+  "insp": "Original",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Amaderado",
+    "v": 100,
+    "c": "#774414"
+   },
+   {
+    "n": "Aromático",
+    "v": 94,
+    "c": "#37a089"
+   },
+   {
+    "n": "Ozónico",
+    "v": 82,
+    "c": "#C9FDFB"
+   },
+   {
+    "n": "Acuático",
+    "v": 68,
+    "c": "#63cce2"
+   },
+   {
+    "n": "Especiado suave",
+    "v": 68,
+    "c": "#E27752"
+   },
+   {
+    "n": "Verde",
+    "v": 46,
+    "c": "#0E8C1D"
+   },
+   {
+    "n": "Atalcado",
+    "v": 44,
+    "c": "#EEDDCC"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#774414",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Montblanc/Explorer-Platinum-81392.html",
+  "piramide": {
+   "salida": [
+    "Hoja de violeta"
+   ],
+   "corazon": [
+    "Salvia esclarea"
+   ],
+   "fondo": [
+    "Cedro"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.81392.jpg",
+  "colorFrasco": "#bfc2c4",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "Raro, diferente y llamativo; lo compraría. Duración y estela espectaculares. No lo siento quemado y creo que no le gustaría a todo el mundo.",
+  "usaria": true,
+  "recomienda": null,
+  "compraria": true,
+  "resenas": {}
+ },
+ {
+  "id": "hawas-verde-rasasi",
+  "n": 165,
+  "nombre": "Hawas Verde",
+  "casa": "Rasasi",
+  "perfil": "DV",
+  "insp": "Por confirmar",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Cítrico",
+    "v": 100,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Aromático",
+    "v": 86,
+    "c": "#37a089"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 85,
+    "c": "#83C928"
+   },
+   {
+    "n": "Amaderado",
+    "v": 76,
+    "c": "#774414"
+   },
+   {
+    "n": "Frutal",
+    "v": 59,
+    "c": "#FC4B29"
+   },
+   {
+    "n": "Verde",
+    "v": 58,
+    "c": "#0E8C1D"
+   },
+   {
+    "n": "Pachulí",
+    "v": 55,
+    "c": "#63652e"
+   },
+   {
+    "n": "Conífera",
+    "v": 51,
+    "c": "#1b422f"
+   },
+   {
+    "n": "Fresco",
+    "v": 48,
+    "c": "#9be5ed"
+   },
+   {
+    "n": "Ámbar",
+    "v": 47,
+    "c": "#bc4d10"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#F9FF52",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Rasasi/Hawas-Verde-117625.html",
+  "piramide": null,
+  "notasPlano": [
+   "Lima",
+   "Romero",
+   "Manzana verde",
+   "Pachulí",
+   "Ámbar"
+  ],
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.117625.jpg",
+  "colorFrasco": "#b8cc6a",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "Una decepción. Lo siento como hierbas o pasto cortado, sin dulzor; me da una impresión de olor a viejo. No coincido con el entusiasmo de las redes.",
+  "usaria": null,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {}
+ },
+ {
+  "id": "connoisseur-armaf",
+  "n": 166,
+  "nombre": "Connoisseur",
+  "casa": "Armaf",
+  "perfil": "DV",
+  "insp": "Yves Saint Laurent, referencia sin precisar",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Especiado fresco",
+    "v": 100,
+    "c": "#83C928"
+   },
+   {
+    "n": "Fresco",
+    "v": 87,
+    "c": "#9be5ed"
+   },
+   {
+    "n": "Cítrico",
+    "v": 77,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Frutal",
+    "v": 72,
+    "c": "#FC4B29"
+   },
+   {
+    "n": "Aldehídico",
+    "v": 60,
+    "c": "#d8e9f6"
+   },
+   {
+    "n": "Ámbar",
+    "v": 56,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Aromático",
+    "v": 54,
+    "c": "#37a089"
+   },
+   {
+    "n": "Amaderado",
+    "v": 52,
+    "c": "#774414"
+   },
+   {
+    "n": "Especiado cálido",
+    "v": 48,
+    "c": "#CC3300"
+   },
+   {
+    "n": "Verde",
+    "v": 48,
+    "c": "#0E8C1D"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#83C928",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Armaf/Connoisseur-Man-98721.html",
+  "piramide": {
+   "salida": [
+    "Manzana verde",
+    "Pomelo",
+    "Jengibre",
+    "Aldehídos"
+   ],
+   "corazon": [
+    "Geranio",
+    "Lavanda",
+    "Salvia"
+   ],
+   "fondo": [
+    "Haba tonka",
+    "Olíbano",
+    "Pachulí",
+    "Cedro"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.98721.jpg",
+  "colorFrasco": "#2b2b2b",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "Me volvió loco y lo compraría. Me gustan esa frescura jabonosa y los matices marinos o azules. Entre mis cinco favoritos del pedido.",
+  "usaria": true,
+  "recomienda": null,
+  "compraria": true,
+  "resenas": {}
+ },
+ {
+  "id": "urban-man-le-parfum-fragrance-world",
+  "n": 167,
+  "nombre": "Urban Man Le Parfum",
+  "casa": "Fragrance World",
+  "perfil": "DV",
+  "insp": "Le Male Le Parfum, Jean Paul Gaultier",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Especiado cálido",
+    "v": 100,
+    "c": "#CC3300"
+   },
+   {
+    "n": "Lavanda",
+    "v": 76,
+    "c": "#9B7DB8"
+   },
+   {
+    "n": "Aromático",
+    "v": 70,
+    "c": "#37a089"
+   },
+   {
+    "n": "Vainilla",
+    "v": 67,
+    "c": "#FFFEC0"
+   },
+   {
+    "n": "Iris",
+    "v": 60,
+    "c": "#b7a7d7"
+   },
+   {
+    "n": "Atalcado",
+    "v": 59,
+    "c": "#EEDDCC"
+   },
+   {
+    "n": "Ámbar",
+    "v": 55,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Amaderado",
+    "v": 51,
+    "c": "#774414"
+   },
+   {
+    "n": "Violeta",
+    "v": 45,
+    "c": "#9c1dff"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#CC3300",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Fragrance-World/Urban-Man-Le-Parfum-127889.html",
+  "piramide": {
+   "salida": [
+    "Cardamomo"
+   ],
+   "corazon": [
+    "Lavanda",
+    "Iris"
+   ],
+   "fondo": [
+    "Vainilla",
+    "Notas orientales",
+    "Notas amaderadas"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.127889.jpg",
+  "colorFrasco": "#222222",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "Me gustaron el aroma y cómo proyectaba. Compraría el dupe y probablemente el original, aunque el original todavía no lo había probado en piel.",
+  "usaria": true,
+  "recomienda": null,
+  "compraria": true,
+  "resenas": {}
+ },
+ {
+  "id": "nitro-platinum-dumont",
+  "n": 168,
+  "nombre": "Nitro Platinum",
+  "casa": "Dumont",
+  "perfil": "DV",
+  "insp": "Por confirmar",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Amaderado",
+    "v": 100,
+    "c": "#774414"
+   },
+   {
+    "n": "Frutal",
+    "v": 80,
+    "c": "#FC4B29"
+   },
+   {
+    "n": "Dulce",
+    "v": 71,
+    "c": "#ee363b"
+   },
+   {
+    "n": "Vainilla",
+    "v": 71,
+    "c": "#FFFEC0"
+   },
+   {
+    "n": "Cítrico",
+    "v": 69,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Atalcado",
+    "v": 58,
+    "c": "#EEDDCC"
+   },
+   {
+    "n": "Especiado suave",
+    "v": 53,
+    "c": "#E27752"
+   },
+   {
+    "n": "Ámbar",
+    "v": 53,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 49,
+    "c": "#83C928"
+   },
+   {
+    "n": "Aromático",
+    "v": 49,
+    "c": "#37a089"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#774414",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Dumont/Nitro-Platinum-101991.html",
+  "piramide": {
+   "salida": [
+    "Grosella negra",
+    "Naranja",
+    "Manzana",
+    "Bergamota",
+    "Cardamomo",
+    "Pimienta rosa"
+   ],
+   "corazon": [
+    "Vainilla",
+    "Azúcar",
+    "Ámbar",
+    "Madera seca",
+    "Azafrán",
+    "Muguet"
+   ],
+   "fondo": [
+    "Vainilla",
+    "Cedro",
+    "Ámbar",
+    "Guayaco",
+    "Almizcle",
+    "Musgo"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.101991.jpg",
+  "colorFrasco": "#3a3a3a",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "Me gustó bastante y me pareció buen perfume, pero una nota tipo cereza o algo potente no me terminó de convencer como para comprarlo.",
+  "usaria": null,
+  "recomienda": null,
+  "compraria": false,
+  "resenas": {}
+ },
+ {
+  "id": "fakhar-platin-lattafa",
+  "n": 169,
+  "nombre": "Fakhar Platin",
+  "casa": "Lattafa",
+  "perfil": "DV",
+  "insp": "Yves Saint Laurent, según mi comparación",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Especiado fresco",
+    "v": 100,
+    "c": "#83C928"
+   },
+   {
+    "n": "Amaderado",
+    "v": 99,
+    "c": "#774414"
+   },
+   {
+    "n": "Cítrico",
+    "v": 93,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Aromático",
+    "v": 92,
+    "c": "#37a089"
+   },
+   {
+    "n": "Lavanda",
+    "v": 90,
+    "c": "#9B7DB8"
+   },
+   {
+    "n": "Frutal",
+    "v": 87,
+    "c": "#FC4B29"
+   },
+   {
+    "n": "Especiado cálido",
+    "v": 83,
+    "c": "#CC3300"
+   },
+   {
+    "n": "Tropical",
+    "v": 74,
+    "c": "#f6af09"
+   },
+   {
+    "n": "Fresco",
+    "v": 72,
+    "c": "#9be5ed"
+   },
+   {
+    "n": "Ámbar",
+    "v": 71,
+    "c": "#bc4d10"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#83C928",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Lattafa-Perfumes/Fakhar-Platin-107363.html",
+  "piramide": {
+   "salida": [
+    "Bergamota",
+    "Pimienta rosa",
+    "Cardamomo"
+   ],
+   "corazon": [
+    "Guayaba",
+    "Lavanda",
+    "Jengibre"
+   ],
+   "fondo": [
+    "Incienso",
+    "Palo santo",
+    "Sándalo"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.107363.jpg",
+  "colorFrasco": "#d9d9d6",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "No me gustó la interpretación ni el giro de Lattafa. Me pareció menos parecido al original que Connoisseur.",
+  "usaria": null,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {}
+ },
+ {
+  "id": "amber-oud-private-edition-al-haramain",
+  "n": 170,
+  "nombre": "Amber Oud Private Edition",
+  "casa": "Al Haramain",
+  "perfil": "DV",
+  "insp": "Por confirmar",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Ámbar",
+    "v": 100,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Dulce",
+    "v": 91,
+    "c": "#ee363b"
+   },
+   {
+    "n": "Amaderado",
+    "v": 74,
+    "c": "#774414"
+   },
+   {
+    "n": "Atalcado",
+    "v": 56,
+    "c": "#EEDDCC"
+   },
+   {
+    "n": "Balsámico",
+    "v": 56,
+    "c": "#ad8359"
+   },
+   {
+    "n": "Frutal",
+    "v": 55,
+    "c": "#FC4B29"
+   },
+   {
+    "n": "Vainilla",
+    "v": 54,
+    "c": "#FFFEC0"
+   },
+   {
+    "n": "Almizclado",
+    "v": 54,
+    "c": "#E7D8EA"
+   },
+   {
+    "n": "Ozónico",
+    "v": 52,
+    "c": "#C9FDFB"
+   },
+   {
+    "n": "Acuático",
+    "v": 49,
+    "c": "#63cce2"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#bc4d10",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Al-Haramain-Perfumes/Amber-Oud-Private-Edition-83046.html",
+  "piramide": {
+   "salida": [
+    "Bergamota",
+    "Notas verdes"
+   ],
+   "corazon": [
+    "Melón",
+    "Notas dulces",
+    "Ámbar",
+    "Ananá",
+    "Cedro"
+   ],
+   "fondo": [
+    "Mirra",
+    "Resinas",
+    "Almizcle",
+    "Vainilla",
+    "Notas amaderadas"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.83046.jpg",
+  "colorFrasco": "#262626",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "No me gustó casi nada.",
+  "usaria": null,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {}
+ },
+ {
+  "id": "amber-oud-dubai-night-al-haramain",
+  "n": 171,
+  "nombre": "Amber Oud Dubai Night",
+  "casa": "Al Haramain",
+  "perfil": "DV",
+  "insp": "Por confirmar",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Ámbar",
+    "v": 100,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Especiado cálido",
+    "v": 88,
+    "c": "#CC3300"
+   },
+   {
+    "n": "Rosa",
+    "v": 85,
+    "c": "#FE016B"
+   },
+   {
+    "n": "Oud",
+    "v": 83,
+    "c": "#544136"
+   },
+   {
+    "n": "Aromático",
+    "v": 74,
+    "c": "#37a089"
+   },
+   {
+    "n": "Cítrico",
+    "v": 70,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Vainilla",
+    "v": 67,
+    "c": "#FFFEC0"
+   },
+   {
+    "n": "Almizclado",
+    "v": 65,
+    "c": "#E7D8EA"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 63,
+    "c": "#83C928"
+   },
+   {
+    "n": "Metálico",
+    "v": 58,
+    "c": "#97B0B7"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#bc4d10",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Al-Haramain-Perfumes/Amber-Oud-Dubai-Night-96481.html",
+  "piramide": {
+   "salida": [
+    "Azafrán",
+    "Bergamota",
+    "Elemí"
+   ],
+   "corazon": [
+    "Rosa búlgara",
+    "Agar (oud)",
+    "Muguet"
+   ],
+   "fondo": [
+    "Haba tonka",
+    "Ámbar",
+    "Almizcle blanco",
+    "Musgo de roble"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.96481.jpg",
+  "colorFrasco": "#2a3f9a",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "No me gustó casi nada. Es el Dubai Night del pedido, distinto de Dubai Nights Midnight de mi lista a probar.",
+  "usaria": null,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {}
+ },
+ {
+  "id": "oudh-musk-al-haramain",
+  "n": 172,
+  "nombre": "Oudh Musk",
+  "casa": "Al Haramain",
+  "perfil": "DV",
+  "insp": "Por confirmar",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Amaderado",
+    "v": 100,
+    "c": "#774414"
+   },
+   {
+    "n": "Almizclado",
+    "v": 71,
+    "c": "#E7D8EA"
+   },
+   {
+    "n": "Especiado cálido",
+    "v": 65,
+    "c": "#CC3300"
+   },
+   {
+    "n": "Aromático",
+    "v": 64,
+    "c": "#37a089"
+   },
+   {
+    "n": "Atalcado",
+    "v": 58,
+    "c": "#EEDDCC"
+   },
+   {
+    "n": "Ámbar",
+    "v": 58,
+    "c": "#bc4d10"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#774414",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Al-Haramain-Perfumes/Oudh-Musk-97996.html",
+  "piramide": {
+   "salida": [
+    "Cardamomo",
+    "Pimienta negra"
+   ],
+   "corazon": [
+    "Madera seca",
+    "Cedro",
+    "Vetiver"
+   ],
+   "fondo": [
+    "Almizcle",
+    "Haba tonka",
+    "Ámbar"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.97996.jpg",
+  "colorFrasco": "#6a3a2a",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "No me gustó casi nada.",
+  "usaria": null,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {}
+ },
+ {
+  "id": "pacific-aura-rayhaan",
+  "n": 173,
+  "nombre": "Pacific Aura",
+  "casa": "Rayhaan",
+  "perfil": "DV",
+  "insp": "Pacific Chill, Louis Vuitton",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Cítrico",
+    "v": 100,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Verde",
+    "v": 67,
+    "c": "#0E8C1D"
+   },
+   {
+    "n": "Aromático",
+    "v": 65,
+    "c": "#37a089"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 63,
+    "c": "#83C928"
+   },
+   {
+    "n": "Frutal",
+    "v": 58,
+    "c": "#FC4B29"
+   },
+   {
+    "n": "Ámbar",
+    "v": 45,
+    "c": "#bc4d10"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#F9FF52",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Rayhaan/Pacific-Aura-109709.html",
+  "piramide": {
+   "salida": [
+    "Mandarina",
+    "Menta",
+    "Cidra",
+    "Bergamota",
+    "Grosella negra",
+    "Cilantro"
+   ],
+   "corazon": [
+    "Albahaca",
+    "Zanahoria",
+    "Rosa"
+   ],
+   "fondo": [
+    "Higo",
+    "Ambroxan",
+    "Ámbar"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.109709.jpg",
+  "colorFrasco": "#3fa6c8",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "Me gusta la idea, pero no me vuelve loco: siento una ensalada de frutas muy intensa y demasiado cítrica.",
+  "usaria": null,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {}
+ },
+ {
+  "id": "pacific-aloha-rayhaan",
+  "n": 174,
+  "nombre": "Pacific Aloha",
+  "casa": "Rayhaan",
+  "perfil": "DV",
+  "insp": "Por confirmar",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Acuático",
+    "v": 100,
+    "c": "#63cce2"
+   },
+   {
+    "n": "Ozónico",
+    "v": 99,
+    "c": "#C9FDFB"
+   },
+   {
+    "n": "Cítrico",
+    "v": 67,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Coco",
+    "v": 66,
+    "c": "#f1e8d4"
+   },
+   {
+    "n": "Marino",
+    "v": 59,
+    "c": "#0E529B"
+   },
+   {
+    "n": "Dulce",
+    "v": 52,
+    "c": "#ee363b"
+   },
+   {
+    "n": "Aromático",
+    "v": 52,
+    "c": "#37a089"
+   },
+   {
+    "n": "Frutal",
+    "v": 51,
+    "c": "#FC4B29"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#63cce2",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Rayhaan/Pacific-Aloha-135601.html",
+  "piramide": {
+   "salida": [
+    "Naranja sanguina",
+    "Melón",
+    "Limón"
+   ],
+   "corazon": [
+    "Sandía",
+    "Coco"
+   ],
+   "fondo": [
+    "Notas marinas",
+    "Madera ambarada",
+    "Cacao"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.135601.jpg",
+  "colorFrasco": "#4aa0d0",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "Lo sentí frutal con un fondo cremoso. Ese fondo es parte de lo que busco.",
+  "usaria": null,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {}
+ },
+ {
+  "id": "cordova-rayhaan",
+  "n": 175,
+  "nombre": "Cordova",
+  "casa": "Rayhaan",
+  "perfil": "DV",
+  "insp": "Gucci Guilty Absolute Pour Homme",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Amaderado",
+    "v": 100,
+    "c": "#774414"
+   },
+   {
+    "n": "Cuero",
+    "v": 64,
+    "c": "#78483A"
+   },
+   {
+    "n": "Aromático",
+    "v": 58,
+    "c": "#37a089"
+   },
+   {
+    "n": "Pachulí",
+    "v": 56,
+    "c": "#63652e"
+   },
+   {
+    "n": "Ámbar",
+    "v": 55,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Animálico",
+    "v": 52,
+    "c": "#8E4B13"
+   },
+   {
+    "n": "Terroso",
+    "v": 51,
+    "c": "#544838"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#774414",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Rayhaan/Cordova-97120.html",
+  "piramide": {
+   "salida": [
+    "Cuero"
+   ],
+   "corazon": [
+    "Pachulí",
+    "Ciprés"
+   ],
+   "fondo": [
+    "Ámbar",
+    "Notas amaderadas",
+    "Vetiver"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.97120.jpg",
+  "colorFrasco": "#6a2a2e",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "No me gustó.",
+  "usaria": null,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {}
+ },
+ {
+  "id": "supremacy-incense-afnan",
+  "n": 176,
+  "nombre": "Supremacy Incense",
+  "casa": "Afnan",
+  "perfil": "DV",
+  "insp": "Interlude Man, Amouage",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Ámbar",
+    "v": 100,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Ahumado",
+    "v": 90,
+    "c": "#827487"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 69,
+    "c": "#83C928"
+   },
+   {
+    "n": "Amaderado",
+    "v": 64,
+    "c": "#774414"
+   },
+   {
+    "n": "Especiado cálido",
+    "v": 62,
+    "c": "#CC3300"
+   },
+   {
+    "n": "Oud",
+    "v": 59,
+    "c": "#544136"
+   },
+   {
+    "n": "Balsámico",
+    "v": 57,
+    "c": "#ad8359"
+   },
+   {
+    "n": "Aromático",
+    "v": 55,
+    "c": "#37a089"
+   },
+   {
+    "n": "Cuero",
+    "v": 51,
+    "c": "#78483A"
+   },
+   {
+    "n": "Pachulí",
+    "v": 47,
+    "c": "#63652e"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#bc4d10",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Afnan/Supremacy-Incense-64372.html",
+  "piramide": {
+   "salida": [
+    "Orégano",
+    "Especias",
+    "Notas herbales",
+    "Bergamota"
+   ],
+   "corazon": [
+    "Opopónaco",
+    "Ámbar",
+    "Láudano"
+   ],
+   "fondo": [
+    "Humo",
+    "Oud",
+    "Cuero",
+    "Pachulí"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.64372.jpg",
+  "colorFrasco": "#2f5a66",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "No me gustó.",
+  "usaria": null,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {}
+ },
+ {
+  "id": "dreamscape-mykonos",
+  "n": 177,
+  "nombre": "Dreamscape",
+  "casa": "Mykonos",
+  "perfil": "DV",
+  "insp": "Por confirmar",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Frutal",
+    "v": 100,
+    "c": "#FC4B29"
+   },
+   {
+    "n": "Tropical",
+    "v": 98,
+    "c": "#f6af09"
+   },
+   {
+    "n": "Dulce",
+    "v": 86,
+    "c": "#ee363b"
+   },
+   {
+    "n": "Cítrico",
+    "v": 71,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Fresco",
+    "v": 57,
+    "c": "#9be5ed"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 56,
+    "c": "#83C928"
+   },
+   {
+    "n": "Amaderado",
+    "v": 55,
+    "c": "#774414"
+   },
+   {
+    "n": "Aromático",
+    "v": 54,
+    "c": "#37a089"
+   },
+   {
+    "n": "Terpénico",
+    "v": 52,
+    "c": "#d89f00"
+   },
+   {
+    "n": "Ámbar",
+    "v": 51,
+    "c": "#bc4d10"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#FC4B29",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Mykonos/Dreamscape-121104.html",
+  "piramide": {
+   "salida": [
+    "Mango",
+    "Limón italiano",
+    "Ruibarbo"
+   ],
+   "corazon": [
+    "Jengibre",
+    "Violeta",
+    "Pimienta rosa",
+    "Jazmín",
+    "Praliné"
+   ],
+   "fondo": [
+    "Ámbar",
+    "Cedro",
+    "Musgo",
+    "Haba tonka"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.121104.jpg",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "Me huele a té. No dejé una valoración definitiva ni una decisión de compra.",
+  "usaria": null,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {}
+ },
+ {
+  "id": "penthouse-mykonos",
+  "n": 178,
+  "nombre": "Penthouse",
+  "casa": "Mykonos",
+  "perfil": "DV",
+  "insp": "Por confirmar",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Frutal",
+    "v": 100,
+    "c": "#FC4B29"
+   },
+   {
+    "n": "Amaderado",
+    "v": 100,
+    "c": "#774414"
+   },
+   {
+    "n": "Dulce",
+    "v": 73,
+    "c": "#ee363b"
+   },
+   {
+    "n": "Atalcado",
+    "v": 71,
+    "c": "#EEDDCC"
+   },
+   {
+    "n": "Cítrico",
+    "v": 69,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Rosa",
+    "v": 63,
+    "c": "#FE016B"
+   },
+   {
+    "n": "Almizclado",
+    "v": 63,
+    "c": "#E7D8EA"
+   },
+   {
+    "n": "Floral blanco",
+    "v": 60,
+    "c": "#edf2fb"
+   },
+   {
+    "n": "Especiado cálido",
+    "v": 53,
+    "c": "#CC3300"
+   },
+   {
+    "n": "Pachulí",
+    "v": 50,
+    "c": "#63652e"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#FC4B29",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Mykonos/Penthouse-121121.html",
+  "piramide": {
+   "salida": [
+    "Notas frutales",
+    "Bergamota",
+    "Limón",
+    "Mandarina",
+    "Naranja"
+   ],
+   "corazon": [
+    "Jazmín",
+    "Rosa",
+    "Frambuesa",
+    "Damasco"
+   ],
+   "fondo": [
+    "Sándalo",
+    "Almizcle",
+    "Pachulí",
+    "Cedro",
+    "Ámbar",
+    "Vetiver"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.121121.jpg",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "No me gustó: demasiado dulce para mí.",
+  "usaria": null,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {}
+ },
+ {
+  "id": "game-of-spades-wildcard-jo-milano-paris",
+  "n": 179,
+  "nombre": "Game of Spades Wildcard",
+  "casa": "Jo Milano Paris",
+  "perfil": "DV",
+  "insp": "Por confirmar",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Ámbar",
+    "v": 100,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Vainilla",
+    "v": 82,
+    "c": "#FFFEC0"
+   },
+   {
+    "n": "Floral",
+    "v": 76,
+    "c": "#FF5F8D"
+   },
+   {
+    "n": "Frutal",
+    "v": 60,
+    "c": "#FC4B29"
+   },
+   {
+    "n": "Amaderado",
+    "v": 59,
+    "c": "#774414"
+   },
+   {
+    "n": "Aromático",
+    "v": 57,
+    "c": "#37a089"
+   },
+   {
+    "n": "Cítrico",
+    "v": 57,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Almizclado",
+    "v": 53,
+    "c": "#E7D8EA"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 49,
+    "c": "#83C928"
+   },
+   {
+    "n": "Fresco",
+    "v": 49,
+    "c": "#9be5ed"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#bc4d10",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Jo-Milano-Paris/Game-of-Spades-Wildcard-103910.html",
+  "piramide": {
+   "salida": [
+    "Flores",
+    "Bergamota",
+    "Cilantro"
+   ],
+   "corazon": [
+    "Ambroxan",
+    "Manzana",
+    "Vainilla"
+   ],
+   "fondo": [
+    "Notas amaderadas",
+    "Haba tonka",
+    "Ámbar gris"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.103910.jpg",
+  "colorFrasco": "#2a2620",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "Me gustó mucho y me lo compraría.",
+  "usaria": true,
+  "recomienda": null,
+  "compraria": true,
+  "resenas": {}
+ },
+ {
+  "id": "santorini-matin-martin",
+  "n": 180,
+  "nombre": "Santorini",
+  "casa": "Matin Martin",
+  "perfil": "DV",
+  "insp": "Por confirmar",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Floral",
+    "v": 100,
+    "c": "#FF5F8D"
+   },
+   {
+    "n": "Cítrico",
+    "v": 75,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Ozónico",
+    "v": 74,
+    "c": "#C9FDFB"
+   },
+   {
+    "n": "Almizclado",
+    "v": 65,
+    "c": "#E7D8EA"
+   },
+   {
+    "n": "Ámbar",
+    "v": 59,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Musgoso",
+    "v": 56,
+    "c": "#5B6B32"
+   },
+   {
+    "n": "Animálico",
+    "v": 53,
+    "c": "#8E4B13"
+   },
+   {
+    "n": "Fresco",
+    "v": 53,
+    "c": "#9be5ed"
+   },
+   {
+    "n": "Terroso",
+    "v": 49,
+    "c": "#544838"
+   },
+   {
+    "n": "Atalcado",
+    "v": 47,
+    "c": "#EEDDCC"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#FF5F8D",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Matin-Martin/SANTORINI-EAU-DE-PARFUM-84692.html",
+  "piramide": {
+   "salida": [
+    "Cítricos",
+    "Notas ozónicas"
+   ],
+   "corazon": [
+    "Fresia",
+    "Notas florales"
+   ],
+   "fondo": [
+    "Almizcle",
+    "Musgo",
+    "Ámbar gris"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.84692.jpg",
+  "colorFrasco": "#3a6aa0",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "Me encantó y me lo puse. A veces el aroma se me hace fuerte y me da un poquito de náuseas. Me pregunté si sería el ámbar gris, pero la causa no está identificada.",
+  "usaria": true,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {}
+ },
+ {
+  "id": "jungle-vibe-rayhaan",
+  "n": 181,
+  "nombre": "Jungle Vibe",
+  "casa": "Rayhaan",
+  "perfil": "PR",
+  "insp": "Por confirmar",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Verde",
+    "v": 100,
+    "c": "#0E8C1D"
+   },
+   {
+    "n": "Cítrico",
+    "v": 95,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Amaderado",
+    "v": 85,
+    "c": "#774414"
+   },
+   {
+    "n": "Frutal",
+    "v": 72,
+    "c": "#FC4B29"
+   },
+   {
+    "n": "Aromático",
+    "v": 68,
+    "c": "#37a089"
+   },
+   {
+    "n": "Marino",
+    "v": 61,
+    "c": "#0E529B"
+   },
+   {
+    "n": "Dulce",
+    "v": 56,
+    "c": "#ee363b"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 56,
+    "c": "#83C928"
+   },
+   {
+    "n": "Atalcado",
+    "v": 51,
+    "c": "#EEDDCC"
+   },
+   {
+    "n": "Especiado cálido",
+    "v": 44,
+    "c": "#CC3300"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#0E8C1D",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Rayhaan/Jungle-Vibe-123211.html",
+  "piramide": {
+   "salida": [
+    "Higo",
+    "Pomelo",
+    "Bergamota"
+   ],
+   "corazon": [
+    "Notas verdes",
+    "Notas acuáticas"
+   ],
+   "fondo": [
+    "Sándalo"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.123211.jpg",
+  "colorFrasco": "#3a8a3a",
+  "estado": "frasco",
+  "tier": "",
+  "puntaje": 9,
+  "favorito": false,
+  "opinion": "Me gusta esa sensación de selva tropical lluviosa. En mi ropa queda durante semanas. En mi resumen de la primera cata, de los que más me gustaron.",
+  "usaria": true,
+  "recomienda": true,
+  "compraria": null,
+  "resenas": {
+   "Diego": {
+    "nota": 8,
+    "usaria": true,
+    "recomienda": true,
+    "destacado": false
+   }
+  }
+ },
+ {
+  "id": "smooth-pace-adidas",
+  "n": 182,
+  "nombre": "Smooth Pace",
+  "casa": "Adidas",
+  "perfil": "PR",
+  "insp": "Original",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Ámbar",
+    "v": 100,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Salado",
+    "v": 76,
+    "c": "#e9fff9"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 71,
+    "c": "#83C928"
+   },
+   {
+    "n": "Amaderado",
+    "v": 62,
+    "c": "#774414"
+   },
+   {
+    "n": "Cítrico",
+    "v": 61,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Marino",
+    "v": 53,
+    "c": "#0E529B"
+   },
+   {
+    "n": "Ahumado",
+    "v": 51,
+    "c": "#827487"
+   },
+   {
+    "n": "Animálico",
+    "v": 49,
+    "c": "#8E4B13"
+   },
+   {
+    "n": "Atalcado",
+    "v": 47,
+    "c": "#EEDDCC"
+   },
+   {
+    "n": "Almizclado",
+    "v": 47,
+    "c": "#E7D8EA"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#bc4d10",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Adidas/Smooth-Pace-120996.html",
+  "piramide": null,
+  "notasPlano": [
+   "Sal",
+   "Ámbar gris",
+   "Bergamota",
+   "Olíbano",
+   "Cashmeran",
+   "Humo",
+   "Fenogreco",
+   "Siempreviva"
+  ],
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.120996.jpg",
+  "colorFrasco": "#b9d4e8",
+  "estado": "frasco",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "Me encanta la madera fresca, suave, liviana y algo picante, especialmente en el secado. La identifiqué como madera de cachemira / cashmeran.",
+  "usaria": true,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {}
+ },
+ {
+  "id": "man-silver-zara",
+  "n": 183,
+  "nombre": "Man Silver",
+  "casa": "Zara",
+  "perfil": "PR",
+  "insp": "Original",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Floral blanco",
+    "v": 100,
+    "c": "#edf2fb"
+   },
+   {
+    "n": "Pachulí",
+    "v": 100,
+    "c": "#63652e"
+   },
+   {
+    "n": "Cítrico",
+    "v": 100,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Amaderado",
+    "v": 72,
+    "c": "#774414"
+   },
+   {
+    "n": "Especiado cálido",
+    "v": 65,
+    "c": "#CC3300"
+   },
+   {
+    "n": "Terroso",
+    "v": 58,
+    "c": "#544838"
+   },
+   {
+    "n": "Fresco",
+    "v": 51,
+    "c": "#9be5ed"
+   },
+   {
+    "n": "Balsámico",
+    "v": 51,
+    "c": "#ad8359"
+   },
+   {
+    "n": "Aromático",
+    "v": 51,
+    "c": "#37a089"
+   },
+   {
+    "n": "Floral",
+    "v": 44,
+    "c": "#FF5F8D"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#edf2fb",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Zara/Man-Silver-136724.html",
+  "piramide": {
+   "salida": [
+    "Limón"
+   ],
+   "corazon": [
+    "Jazmín"
+   ],
+   "fondo": [
+    "Pachulí"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.136724.jpg",
+  "colorFrasco": "#6f7a6a",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "Me encanta su olor, aunque le notaba poca proyección y poca estela. Ya lo tuve.",
+  "usaria": true,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {}
+ },
+ {
+  "id": "1-million-lucky-rabanne",
+  "n": 184,
+  "nombre": "1 Million Lucky",
+  "casa": "Rabanne",
+  "perfil": "PR",
+  "insp": "Original",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Amaderado",
+    "v": 100,
+    "c": "#774414"
+   },
+   {
+    "n": "Dulce",
+    "v": 77,
+    "c": "#ee363b"
+   },
+   {
+    "n": "Frutos secos",
+    "v": 70,
+    "c": "#b4955f"
+   },
+   {
+    "n": "Miel",
+    "v": 68,
+    "c": "#FAA907"
+   },
+   {
+    "n": "Frutal",
+    "v": 64,
+    "c": "#FC4B29"
+   },
+   {
+    "n": "Cítrico",
+    "v": 55,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Ámbar",
+    "v": 49,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Ozónico",
+    "v": 49,
+    "c": "#C9FDFB"
+   },
+   {
+    "n": "Floral blanco",
+    "v": 44,
+    "c": "#edf2fb"
+   },
+   {
+    "n": "Floral",
+    "v": 44,
+    "c": "#FF5F8D"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#774414",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Rabanne/1-Million-Lucky-48903.html",
+  "piramide": {
+   "salida": [
+    "Ciruela",
+    "Notas ozónicas",
+    "Pomelo",
+    "Bergamota"
+   ],
+   "corazon": [
+    "Avellana",
+    "Miel",
+    "Cedro",
+    "Madera de cachemira",
+    "Azahar",
+    "Jazmín"
+   ],
+   "fondo": [
+    "Madera ambarada",
+    "Pachulí",
+    "Vetiver",
+    "Musgo de roble"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.48903.jpg",
+  "estado": "frasco",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "Me encanta, especialmente ese perfil con avellana.",
+  "usaria": true,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {}
+ },
+ {
+  "id": "island-khadlaj",
+  "n": 185,
+  "nombre": "Island",
+  "casa": "Khadlaj",
+  "perfil": "PR",
+  "insp": "Por confirmar",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Dulce",
+    "v": 100,
+    "c": "#ee363b"
+   },
+   {
+    "n": "Amaderado",
+    "v": 92,
+    "c": "#774414"
+   },
+   {
+    "n": "Coco",
+    "v": 89,
+    "c": "#f1e8d4"
+   },
+   {
+    "n": "Ámbar",
+    "v": 73,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Frutal",
+    "v": 71,
+    "c": "#FC4B29"
+   },
+   {
+    "n": "Vainilla",
+    "v": 69,
+    "c": "#FFFEC0"
+   },
+   {
+    "n": "Tropical",
+    "v": 69,
+    "c": "#f6af09"
+   },
+   {
+    "n": "Atalcado",
+    "v": 56,
+    "c": "#EEDDCC"
+   },
+   {
+    "n": "Iris",
+    "v": 52,
+    "c": "#b7a7d7"
+   },
+   {
+    "n": "Fresco",
+    "v": 51,
+    "c": "#9be5ed"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#ee363b",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Khadlaj-Perfumes/Island-102362.html",
+  "piramide": {
+   "salida": [
+    "Ananá",
+    "Iris",
+    "Jengibre",
+    "Ciprés"
+   ],
+   "corazon": [
+    "Coco",
+    "Notas amaderadas"
+   ],
+   "fondo": [
+    "Haba tonka",
+    "Sándalo",
+    "Ámbar",
+    "Ámbar gris"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.102362.jpg",
+  "colorFrasco": "#2f8a86",
+  "estado": "frasco",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "Ya lo tengo y me gusta su perfil de coco y playa. El perfume a coco que olí en la calle era diferente.",
+  "usaria": true,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {}
+ },
+ {
+  "id": "le-beau-paradise-garden-jean-paul-gaultier",
+  "n": 186,
+  "nombre": "Le Beau Paradise Garden",
+  "casa": "Jean Paul Gaultier",
+  "perfil": "PR",
+  "insp": "Original",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Verde",
+    "v": 100,
+    "c": "#0E8C1D"
+   },
+   {
+    "n": "Coco",
+    "v": 84,
+    "c": "#f1e8d4"
+   },
+   {
+    "n": "Dulce",
+    "v": 77,
+    "c": "#ee363b"
+   },
+   {
+    "n": "Vainilla",
+    "v": 63,
+    "c": "#FFFEC0"
+   },
+   {
+    "n": "Amaderado",
+    "v": 61,
+    "c": "#774414"
+   },
+   {
+    "n": "Acuático",
+    "v": 59,
+    "c": "#63cce2"
+   },
+   {
+    "n": "Aromático",
+    "v": 57,
+    "c": "#37a089"
+   },
+   {
+    "n": "Frutal",
+    "v": 57,
+    "c": "#FC4B29"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 51,
+    "c": "#83C928"
+   },
+   {
+    "n": "Fresco",
+    "v": 50,
+    "c": "#9be5ed"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#0E8C1D",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Jean-Paul-Gaultier/Le-Beau-Paradise-Garden-88836.html",
+  "piramide": {
+   "salida": [
+    "Notas verdes",
+    "Notas acuosas",
+    "Menta",
+    "Jengibre"
+   ],
+   "corazon": [
+    "Coco",
+    "Higo",
+    "Sal"
+   ],
+   "fondo": [
+    "Haba tonka",
+    "Sándalo"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.88836.jpg",
+  "colorFrasco": "#4a9a5a",
+  "estado": "frasco",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "Me encanta. Lo encontré en una camisa después de más de una semana. Los clones que probé se distinguen con facilidad; para mí no lo reemplazan.",
+  "usaria": true,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {}
+ },
+ {
+  "id": "born-in-roma-purple-melancholia-valentino",
+  "n": 187,
+  "nombre": "Born in Roma Purple Melancholia",
+  "casa": "Valentino",
+  "perfil": "PR",
+  "insp": "Original",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Coco",
+    "v": 100,
+    "c": "#f1e8d4"
+   },
+   {
+    "n": "Lavanda",
+    "v": 77,
+    "c": "#9B7DB8"
+   },
+   {
+    "n": "Especiado cálido",
+    "v": 71,
+    "c": "#CC3300"
+   },
+   {
+    "n": "Aromático",
+    "v": 66,
+    "c": "#37a089"
+   },
+   {
+    "n": "Dulce",
+    "v": 60,
+    "c": "#ee363b"
+   },
+   {
+    "n": "Ámbar",
+    "v": 56,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Lactónico",
+    "v": 54,
+    "c": "#fbf9f2"
+   },
+   {
+    "n": "Vainilla",
+    "v": 51,
+    "c": "#FFFEC0"
+   },
+   {
+    "n": "Tropical",
+    "v": 51,
+    "c": "#f6af09"
+   },
+   {
+    "n": "Amaderado",
+    "v": 51,
+    "c": "#774414"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#f1e8d4",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Valentino/Valentino-Uomo-Born-in-Roma-Purple-Melancholia-120986.html",
+  "piramide": {
+   "salida": [
+    "Cardamomo"
+   ],
+   "corazon": [
+    "Coco",
+    "Lavanda"
+   ],
+   "fondo": [
+    "Madera ambarada"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.120986.jpg",
+  "colorFrasco": "#6a4a9a",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "Me encantó, como la línea Born in Roma en general. Le siento un fondo cremoso que también me sirve para verano.",
+  "usaria": true,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {}
+ },
+ {
+  "id": "y-yves-saint-laurent",
+  "n": 188,
+  "nombre": "Y",
+  "casa": "Yves Saint Laurent",
+  "perfil": "PR",
+  "insp": "Original; versión no precisada",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [],
+  "acordesAprox": false,
+  "color": "#cfcac1",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "",
+  "piramide": null,
+  "notasPlano": null,
+  "fuente": "Documento",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "En aroma me pareció prácticamente idéntico a Fakhar Black. Bastante plano, con poca evolución. A ambos les noté poca duración; quizá Y aguante algo más en el secado.",
+  "usaria": null,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {}
+ },
+ {
+  "id": "le-male-le-parfum-jean-paul-gaultier",
+  "n": 189,
+  "nombre": "Le Male Le Parfum",
+  "casa": "Jean Paul Gaultier",
+  "perfil": "PR",
+  "insp": "Original",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Especiado cálido",
+    "v": 100,
+    "c": "#CC3300"
+   },
+   {
+    "n": "Vainilla",
+    "v": 80,
+    "c": "#FFFEC0"
+   },
+   {
+    "n": "Lavanda",
+    "v": 67,
+    "c": "#9B7DB8"
+   },
+   {
+    "n": "Aromático",
+    "v": 66,
+    "c": "#37a089"
+   },
+   {
+    "n": "Atalcado",
+    "v": 65,
+    "c": "#EEDDCC"
+   },
+   {
+    "n": "Iris",
+    "v": 64,
+    "c": "#b7a7d7"
+   },
+   {
+    "n": "Amaderado",
+    "v": 59,
+    "c": "#774414"
+   },
+   {
+    "n": "Ámbar",
+    "v": 55,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Violeta",
+    "v": 47,
+    "c": "#9c1dff"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#CC3300",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Jean-Paul-Gaultier/Le-Male-Le-Parfum-61856.html",
+  "piramide": {
+   "salida": [
+    "Cardamomo"
+   ],
+   "corazon": [
+    "Lavanda",
+    "Iris"
+   ],
+   "fondo": [
+    "Vainilla",
+    "Notas orientales",
+    "Notas amaderadas"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.61856.jpg",
+  "colorFrasco": "#2a2f4a",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "Le encontré similitudes con Dior Homme Parfum por el iris, pero me gustó menos de lo que esperaba. La prueba del original que comenté no fue en piel.",
+  "usaria": null,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {}
+ },
+ {
+  "id": "dior-homme-parfum-dior",
+  "n": 190,
+  "nombre": "Dior Homme Parfum",
+  "casa": "Dior",
+  "perfil": "PR",
+  "insp": "Original",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Iris",
+    "v": 100,
+    "c": "#b7a7d7"
+   },
+   {
+    "n": "Amaderado",
+    "v": 96,
+    "c": "#774414"
+   },
+   {
+    "n": "Atalcado",
+    "v": 93,
+    "c": "#EEDDCC"
+   },
+   {
+    "n": "Cuero",
+    "v": 92,
+    "c": "#78483A"
+   },
+   {
+    "n": "Violeta",
+    "v": 65,
+    "c": "#9c1dff"
+   },
+   {
+    "n": "Floral",
+    "v": 62,
+    "c": "#FF5F8D"
+   },
+   {
+    "n": "Animálico",
+    "v": 61,
+    "c": "#8E4B13"
+   },
+   {
+    "n": "Terroso",
+    "v": 58,
+    "c": "#544838"
+   },
+   {
+    "n": "Rosa",
+    "v": 55,
+    "c": "#FE016B"
+   },
+   {
+    "n": "Oud",
+    "v": 55,
+    "c": "#544136"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#b7a7d7",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Dior/Dior-Homme-Parfum-27417.html",
+  "piramide": {
+   "salida": [
+    "Iris toscano",
+    "Naranja italiana"
+   ],
+   "corazon": [
+    "Cuero",
+    "Rosa"
+   ],
+   "fondo": [
+    "Sándalo",
+    "Ambreta",
+    "Oud",
+    "Cedro"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.27417.jpg",
+  "colorFrasco": "#3a2a1e",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "Me encanta su perfil; para mí Obsidian lo imita casi a la perfección.",
+  "usaria": true,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {}
+ },
+ {
+  "id": "khamrah-lattafa",
+  "n": 191,
+  "nombre": "Khamrah",
+  "casa": "Lattafa",
+  "perfil": "PR",
+  "insp": "Versiones sin precisar",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Dulce",
+    "v": 100,
+    "c": "#ee363b"
+   },
+   {
+    "n": "Especiado cálido",
+    "v": 82,
+    "c": "#CC3300"
+   },
+   {
+    "n": "Vainilla",
+    "v": 81,
+    "c": "#FFFEC0"
+   },
+   {
+    "n": "Ámbar",
+    "v": 76,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Canela",
+    "v": 69,
+    "c": "#D2691E"
+   },
+   {
+    "n": "Amaderado",
+    "v": 49,
+    "c": "#774414"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 48,
+    "c": "#83C928"
+   },
+   {
+    "n": "Frutal",
+    "v": 44,
+    "c": "#FC4B29"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#ee363b",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Lattafa-Perfumes/Khamrah-75805.html",
+  "piramide": {
+   "salida": [
+    "Canela",
+    "Nuez moscada",
+    "Bergamota"
+   ],
+   "corazon": [
+    "Dátiles",
+    "Praliné",
+    "Nardo",
+    "Mahonial"
+   ],
+   "fondo": [
+    "Vainilla",
+    "Haba tonka",
+    "Madera ambarada",
+    "Mirra",
+    "Benjuí",
+    "Akigalawood"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.75805.jpg",
+  "colorFrasco": "#c9873f",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "No me gustó ninguno de los que probé. Los siento demasiado dulces y fuertes, incluso más que Liquid Brun.",
+  "usaria": false,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {}
+ },
+ {
+  "id": "stronger-with-you-intensely-emporio-armani",
+  "n": 192,
+  "nombre": "Stronger With You Intensely",
+  "casa": "Emporio Armani",
+  "perfil": "PR",
+  "insp": "Original",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Vainilla",
+    "v": 100,
+    "c": "#FFFEC0"
+   },
+   {
+    "n": "Dulce",
+    "v": 92,
+    "c": "#ee363b"
+   },
+   {
+    "n": "Ámbar",
+    "v": 72,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Canela",
+    "v": 70,
+    "c": "#D2691E"
+   },
+   {
+    "n": "Especiado cálido",
+    "v": 67,
+    "c": "#CC3300"
+   },
+   {
+    "n": "Atalcado",
+    "v": 59,
+    "c": "#EEDDCC"
+   },
+   {
+    "n": "Aromático",
+    "v": 56,
+    "c": "#37a089"
+   },
+   {
+    "n": "Especiado suave",
+    "v": 55,
+    "c": "#E27752"
+   },
+   {
+    "n": "Caramelo",
+    "v": 48,
+    "c": "#DDA356"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#FFFEC0",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Giorgio-Armani/Emporio-Armani-Stronger-With-You-Intensely-52802.html",
+  "piramide": {
+   "salida": [
+    "Pimienta rosa",
+    "Enebro",
+    "Violeta"
+   ],
+   "corazon": [
+    "Toffee",
+    "Canela",
+    "Lavanda",
+    "Salvia"
+   ],
+   "fondo": [
+    "Vainilla",
+    "Ámbar",
+    "Haba tonka",
+    "Gamuza"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.52802.jpg",
+  "colorFrasco": "#3a2a22",
+  "estado": "probado",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "Tampoco me gusta ese perfil. No tengo una nota numérica asentada.",
+  "usaria": false,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {}
+ },
+ {
+  "id": "cocoa-morado-french-avenue",
+  "n": 193,
+  "nombre": "Cocoa Morado",
+  "casa": "French Avenue",
+  "perfil": "PE",
+  "insp": "Por confirmar",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Ámbar",
+    "v": 100,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Especiado cálido",
+    "v": 98,
+    "c": "#CC3300"
+   },
+   {
+    "n": "Dulce",
+    "v": 93,
+    "c": "#ee363b"
+   },
+   {
+    "n": "Vainilla",
+    "v": 68,
+    "c": "#FFFEC0"
+   },
+   {
+    "n": "Cuero",
+    "v": 63,
+    "c": "#78483A"
+   },
+   {
+    "n": "Oud",
+    "v": 60,
+    "c": "#544136"
+   },
+   {
+    "n": "Balsámico",
+    "v": 60,
+    "c": "#ad8359"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 56,
+    "c": "#83C928"
+   },
+   {
+    "n": "Ahumado",
+    "v": 53,
+    "c": "#827487"
+   },
+   {
+    "n": "Aromático",
+    "v": 49,
+    "c": "#37a089"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#bc4d10",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/French-Avenue/Cocoa-Morado-98886.html",
+  "piramide": {
+   "salida": [
+    "Canela",
+    "Azafrán",
+    "Nuez moscada",
+    "Cardamomo",
+    "Pimienta rosa",
+    "Jengibre"
+   ],
+   "corazon": [
+    "Agar (oud)",
+    "Oud",
+    "Dátiles",
+    "Incienso",
+    "Mirra",
+    "Caña de azúcar",
+    "Caramelo",
+    "Madera ambarada",
+    "Davana"
+   ],
+   "fondo": [
+    "Cuero",
+    "Manteca de cacao",
+    "Vainilla de Madagascar",
+    "Benjuí",
+    "Haba tonka",
+    "Láudano",
+    "Pachulí",
+    "Almizcle",
+    "Yerba mate"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.98886.jpg",
+  "colorFrasco": "#5a2a4a",
+  "estado": "decant",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "",
+  "usaria": null,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {}
+ },
+ {
+  "id": "hawas-elixir-rasasi",
+  "n": 194,
+  "nombre": "Hawas Elixir",
+  "casa": "Rasasi",
+  "perfil": "PE",
+  "insp": "Por confirmar",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Vainilla",
+    "v": 100,
+    "c": "#FFFEC0"
+   },
+   {
+    "n": "Aromático",
+    "v": 81,
+    "c": "#37a089"
+   },
+   {
+    "n": "Verde",
+    "v": 69,
+    "c": "#0E8C1D"
+   },
+   {
+    "n": "Dulce",
+    "v": 65,
+    "c": "#ee363b"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 64,
+    "c": "#83C928"
+   },
+   {
+    "n": "Especiado cálido",
+    "v": 59,
+    "c": "#CC3300"
+   },
+   {
+    "n": "Ámbar",
+    "v": 59,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Chocolate",
+    "v": 56,
+    "c": "#603000"
+   },
+   {
+    "n": "Lavanda",
+    "v": 54,
+    "c": "#9B7DB8"
+   },
+   {
+    "n": "Atalcado",
+    "v": 52,
+    "c": "#EEDDCC"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#FFFEC0",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Rasasi/Hawas-Elixir-110808.html",
+  "piramide": {
+   "salida": [
+    "Menta",
+    "Bergamota",
+    "Artemisa"
+   ],
+   "corazon": [
+    "Chocolate amargo",
+    "Lavanda",
+    "Benjuí"
+   ],
+   "fondo": [
+    "Vainilla",
+    "Haba tonka",
+    "Almizcle blanco"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.110808.jpg",
+  "colorFrasco": "#e8c84a",
+  "estado": "decant",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "",
+  "usaria": null,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {}
+ },
+ {
+  "id": "white-edition-al-haramain",
+  "n": 195,
+  "nombre": "White Edition",
+  "casa": "Al Haramain",
+  "perfil": "PE",
+  "insp": "Por confirmar",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Cítrico",
+    "v": 100,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Floral",
+    "v": 91,
+    "c": "#FF5F8D"
+   },
+   {
+    "n": "Floral blanco",
+    "v": 74,
+    "c": "#edf2fb"
+   },
+   {
+    "n": "Pachulí",
+    "v": 74,
+    "c": "#63652e"
+   },
+   {
+    "n": "Amaderado",
+    "v": 74,
+    "c": "#774414"
+   },
+   {
+    "n": "Rosa",
+    "v": 65,
+    "c": "#FE016B"
+   },
+   {
+    "n": "Terroso",
+    "v": 59,
+    "c": "#544838"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 56,
+    "c": "#83C928"
+   },
+   {
+    "n": "Aromático",
+    "v": 55,
+    "c": "#37a089"
+   },
+   {
+    "n": "Almizclado",
+    "v": 54,
+    "c": "#E7D8EA"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#F9FF52",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Al-Haramain-Perfumes/Amber-Oud-White-Edition-73210.html",
+  "piramide": {
+   "salida": [
+    "Bergamota",
+    "Naranja"
+   ],
+   "corazon": [
+    "Jazmín",
+    "Rosa",
+    "Fresia",
+    "Ciclamen"
+   ],
+   "fondo": [
+    "Pachulí",
+    "Almizcle",
+    "Vetiver",
+    "Vainilla"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.73210.jpg",
+  "colorFrasco": "#c9b48a",
+  "estado": "decant",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "",
+  "usaria": null,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {}
+ },
+ {
+  "id": "amber-oud-gold-edition-extreme-al-haramain",
+  "n": 196,
+  "nombre": "Amber Oud Gold Edition Extreme",
+  "casa": "Al Haramain",
+  "perfil": "PE",
+  "insp": "Por confirmar",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Dulce",
+    "v": 100,
+    "c": "#ee363b"
+   },
+   {
+    "n": "Amaderado",
+    "v": 82,
+    "c": "#774414"
+   },
+   {
+    "n": "Ámbar",
+    "v": 67,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Frutal",
+    "v": 60,
+    "c": "#FC4B29"
+   },
+   {
+    "n": "Atalcado",
+    "v": 59,
+    "c": "#EEDDCC"
+   },
+   {
+    "n": "Almizclado",
+    "v": 57,
+    "c": "#E7D8EA"
+   },
+   {
+    "n": "Verde",
+    "v": 53,
+    "c": "#0E8C1D"
+   },
+   {
+    "n": "Vainilla",
+    "v": 52,
+    "c": "#FFFEC0"
+   },
+   {
+    "n": "Ozónico",
+    "v": 50,
+    "c": "#C9FDFB"
+   },
+   {
+    "n": "Cítrico",
+    "v": 50,
+    "c": "#F9FF52"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#ee363b",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Al-Haramain-Perfumes/Amber-Oud-Gold-Edition-Extreme-Pure-Perfume-78612.html",
+  "piramide": {
+   "salida": [
+    "Notas verdes",
+    "Bergamota"
+   ],
+   "corazon": [
+    "Notas dulces",
+    "Melón",
+    "Ananá",
+    "Cedro",
+    "Ámbar"
+   ],
+   "fondo": [
+    "Notas amaderadas",
+    "Almizcle",
+    "Vainilla",
+    "Mirra"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.78612.jpg",
+  "colorFrasco": "#d6a63a",
+  "estado": "decant",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "",
+  "usaria": null,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {}
+ },
+ {
+  "id": "cool-water-davidoff",
+  "n": 197,
+  "nombre": "Cool Water",
+  "casa": "Davidoff",
+  "perfil": "PE",
+  "insp": "Original",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Aromático",
+    "v": 100,
+    "c": "#37a089"
+   },
+   {
+    "n": "Verde",
+    "v": 73,
+    "c": "#0E8C1D"
+   },
+   {
+    "n": "Marino",
+    "v": 68,
+    "c": "#0E529B"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 64,
+    "c": "#83C928"
+   },
+   {
+    "n": "Lavanda",
+    "v": 55,
+    "c": "#9B7DB8"
+   },
+   {
+    "n": "Amaderado",
+    "v": 53,
+    "c": "#774414"
+   },
+   {
+    "n": "Salado",
+    "v": 45,
+    "c": "#e9fff9"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#37a089",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Davidoff/Cool-Water-507.html",
+  "piramide": {
+   "salida": [
+    "Agua de mar",
+    "Lavanda",
+    "Menta",
+    "Notas verdes",
+    "Romero",
+    "Calone",
+    "Cilantro"
+   ],
+   "corazon": [
+    "Sándalo",
+    "Neroli",
+    "Geranio",
+    "Jazmín"
+   ],
+   "fondo": [
+    "Almizcle",
+    "Musgo de roble",
+    "Cedro",
+    "Tabaco",
+    "Ámbar gris"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.507.jpg",
+  "colorFrasco": "#2f7fc4",
+  "estado": "decant",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "",
+  "usaria": null,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {}
+ },
+ {
+  "id": "lail-maleki-oud-lattafa",
+  "n": 198,
+  "nombre": "Lail Maleki Oud",
+  "casa": "Lattafa",
+  "perfil": "PE",
+  "insp": "Sin inspiración confirmada",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Dulce",
+    "v": 100,
+    "c": "#ee363b"
+   },
+   {
+    "n": "Especiado cálido",
+    "v": 90,
+    "c": "#CC3300"
+   },
+   {
+    "n": "Ámbar",
+    "v": 85,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Frutal",
+    "v": 78,
+    "c": "#FC4B29"
+   },
+   {
+    "n": "Miel",
+    "v": 76,
+    "c": "#FAA907"
+   },
+   {
+    "n": "Atalcado",
+    "v": 73,
+    "c": "#EEDDCC"
+   },
+   {
+    "n": "Caramelo",
+    "v": 67,
+    "c": "#DDA356"
+   },
+   {
+    "n": "Floral blanco",
+    "v": 65,
+    "c": "#edf2fb"
+   },
+   {
+    "n": "Amaderado",
+    "v": 61,
+    "c": "#774414"
+   },
+   {
+    "n": "Floral",
+    "v": 58,
+    "c": "#FF5F8D"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#ee363b",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Lattafa-Perfumes/Oud-Lail-Maleki-82789.html",
+  "piramide": {
+   "salida": [
+    "Especias",
+    "Frutas",
+    "Cítricos"
+   ],
+   "corazon": [
+    "Miel",
+    "Jazmín",
+    "Orquídea",
+    "Gardenia"
+   ],
+   "fondo": [
+    "Ámbar",
+    "Caramelo",
+    "Sándalo",
+    "Almizcle"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.82789.jpg",
+  "colorFrasco": "#8a4a24",
+  "estado": "decant",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "",
+  "usaria": null,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {}
+ },
+ {
+  "id": "perseus-exclusif-maison-alhambra",
+  "n": 199,
+  "nombre": "Perseus Exclusif",
+  "casa": "Maison Alhambra",
+  "perfil": "PE",
+  "insp": "Layton Exclusif, Parfums de Marly",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Almendra",
+    "v": 100,
+    "c": "#f1e3c5"
+   },
+   {
+    "n": "Amaderado",
+    "v": 89,
+    "c": "#774414"
+   },
+   {
+    "n": "Especiado cálido",
+    "v": 80,
+    "c": "#CC3300"
+   },
+   {
+    "n": "Vainilla",
+    "v": 78,
+    "c": "#FFFEC0"
+   },
+   {
+    "n": "Atalcado",
+    "v": 72,
+    "c": "#EEDDCC"
+   },
+   {
+    "n": "Frutos secos",
+    "v": 67,
+    "c": "#b4955f"
+   },
+   {
+    "n": "Frutal",
+    "v": 61,
+    "c": "#FC4B29"
+   },
+   {
+    "n": "Dulce",
+    "v": 59,
+    "c": "#ee363b"
+   },
+   {
+    "n": "Aromático",
+    "v": 56,
+    "c": "#37a089"
+   },
+   {
+    "n": "Floral",
+    "v": 51,
+    "c": "#FF5F8D"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#f1e3c5",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Maison-Alhambra/Perseus-Exclusif-91885.html",
+  "piramide": {
+   "salida": [
+    "Cardamomo",
+    "Heliotropo",
+    "Pimienta roja",
+    "Bergamota"
+   ],
+   "corazon": [
+    "Almendra",
+    "Lavanda",
+    "Jazmín",
+    "Geranio"
+   ],
+   "fondo": [
+    "Vainilla",
+    "Guayaco",
+    "Sándalo",
+    "Ámbar gris"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.91885.jpg",
+  "colorFrasco": "#3d3d3d",
+  "estado": "decant",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "",
+  "usaria": null,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {}
+ },
+ {
+  "id": "momento-riiffs",
+  "n": 200,
+  "nombre": "Momento",
+  "casa": "Riiffs",
+  "perfil": "PE",
+  "insp": "Arabians Tonka, Montale",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Dulce",
+    "v": 100,
+    "c": "#ee363b"
+   },
+   {
+    "n": "Vainilla",
+    "v": 86,
+    "c": "#FFFEC0"
+   },
+   {
+    "n": "Ámbar",
+    "v": 80,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Especiado cálido",
+    "v": 75,
+    "c": "#CC3300"
+   },
+   {
+    "n": "Rosa",
+    "v": 72,
+    "c": "#FE016B"
+   },
+   {
+    "n": "Amaderado",
+    "v": 62,
+    "c": "#774414"
+   },
+   {
+    "n": "Oud",
+    "v": 58,
+    "c": "#544136"
+   },
+   {
+    "n": "Caramelo",
+    "v": 56,
+    "c": "#DDA356"
+   },
+   {
+    "n": "Aromático",
+    "v": 48,
+    "c": "#37a089"
+   },
+   {
+    "n": "Metálico",
+    "v": 46,
+    "c": "#97B0B7"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#ee363b",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Riiffs-Perfumes/Momento-103346.html",
+  "piramide": {
+   "salida": [
+    "Azúcar",
+    "Azafrán",
+    "Mandarina"
+   ],
+   "corazon": [
+    "Haba tonka",
+    "Rosa damascena",
+    "Agar (oud)"
+   ],
+   "fondo": [
+    "Caramelo",
+    "Madera ambarada",
+    "Cedro"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.103346.jpg",
+  "estado": "decant",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "",
+  "usaria": null,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {}
+ },
+ {
+  "id": "rare-carbon-afnan",
+  "n": 201,
+  "nombre": "Rare Carbon",
+  "casa": "Afnan",
+  "perfil": "PE",
+  "insp": "Ombré Leather, Tom Ford",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Cuero",
+    "v": 100,
+    "c": "#78483A"
+   },
+   {
+    "n": "Amaderado",
+    "v": 85,
+    "c": "#774414"
+   },
+   {
+    "n": "Atalcado",
+    "v": 75,
+    "c": "#EEDDCC"
+   },
+   {
+    "n": "Ozónico",
+    "v": 72,
+    "c": "#C9FDFB"
+   },
+   {
+    "n": "Violeta",
+    "v": 70,
+    "c": "#9c1dff"
+   },
+   {
+    "n": "Animálico",
+    "v": 68,
+    "c": "#8E4B13"
+   },
+   {
+    "n": "Oud",
+    "v": 62,
+    "c": "#544136"
+   },
+   {
+    "n": "Acuático",
+    "v": 61,
+    "c": "#63cce2"
+   },
+   {
+    "n": "Rosa",
+    "v": 61,
+    "c": "#FE016B"
+   },
+   {
+    "n": "Floral",
+    "v": 55,
+    "c": "#FF5F8D"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#78483A",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Afnan/Rare-Carbon-66627.html",
+  "piramide": {
+   "salida": [
+    "Cuero",
+    "Hoja de violeta",
+    "Nuez moscada",
+    "Canela"
+   ],
+   "corazon": [
+    "Violeta",
+    "Oud",
+    "Rosa",
+    "Cedro"
+   ],
+   "fondo": [
+    "Vetiver",
+    "Sándalo",
+    "Ámbar"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.66627.jpg",
+  "colorFrasco": "#b9b9b6",
+  "estado": "decant",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "",
+  "usaria": null,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {}
+ },
+ {
+  "id": "habik-lattafa",
+  "n": 202,
+  "nombre": "Habik",
+  "casa": "Lattafa",
+  "perfil": "PE",
+  "insp": "Le Male Essence de Parfum, Jean Paul Gaultier",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Especiado cálido",
+    "v": 100,
+    "c": "#CC3300"
+   },
+   {
+    "n": "Aromático",
+    "v": 83,
+    "c": "#37a089"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 70,
+    "c": "#83C928"
+   },
+   {
+    "n": "Amaderado",
+    "v": 65,
+    "c": "#774414"
+   },
+   {
+    "n": "Lavanda",
+    "v": 59,
+    "c": "#9B7DB8"
+   },
+   {
+    "n": "Herbal",
+    "v": 55,
+    "c": "#6CA47F"
+   },
+   {
+    "n": "Ámbar",
+    "v": 54,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Canela",
+    "v": 47,
+    "c": "#D2691E"
+   },
+   {
+    "n": "Vainilla",
+    "v": 46,
+    "c": "#FFFEC0"
+   },
+   {
+    "n": "Atalcado",
+    "v": 45,
+    "c": "#EEDDCC"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#CC3300",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Lattafa-Perfumes/Habik-For-Men-110353.html",
+  "piramide": {
+   "salida": [
+    "Cardamomo",
+    "Pimienta",
+    "Artemisa",
+    "Bergamota"
+   ],
+   "corazon": [
+    "Lavanda",
+    "Canela",
+    "Salvia"
+   ],
+   "fondo": [
+    "Haba tonka",
+    "Sándalo",
+    "Madera ambarada",
+    "Pachulí",
+    "Almizcle"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.110353.jpg",
+  "colorFrasco": "#6a4a8a",
+  "estado": "decant",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "",
+  "usaria": null,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {}
+ },
+ {
+  "id": "supremacy-noir-afnan",
+  "n": 203,
+  "nombre": "Supremacy Noir",
+  "casa": "Afnan",
+  "perfil": "PE",
+  "insp": "Bottega Veneta Pour Homme",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Amaderado",
+    "v": 100,
+    "c": "#774414"
+   },
+   {
+    "n": "Aromático",
+    "v": 79,
+    "c": "#37a089"
+   },
+   {
+    "n": "Verde",
+    "v": 54,
+    "c": "#0E8C1D"
+   },
+   {
+    "n": "Cuero",
+    "v": 48,
+    "c": "#78483A"
+   },
+   {
+    "n": "Conífera",
+    "v": 45,
+    "c": "#1b422f"
+   },
+   {
+    "n": "Pachulí",
+    "v": 44,
+    "c": "#63652e"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#774414",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Afnan/Supremacy-Noir-40683.html",
+  "piramide": {
+   "salida": [
+    "Abeto",
+    "Bergamota",
+    "Violeta"
+   ],
+   "corazon": [
+    "Pino",
+    "Cuero",
+    "Lavanda"
+   ],
+   "fondo": [
+    "Pachulí",
+    "Láudano"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.40683.jpg",
+  "colorFrasco": "#222222",
+  "estado": "decant",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "",
+  "usaria": null,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {}
+ },
+ {
+  "id": "star-men-fragrance-world",
+  "n": 204,
+  "nombre": "Star Men",
+  "casa": "Fragrance World",
+  "perfil": "PE",
+  "insp": "A*Men, Mugler",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Especiado cálido",
+    "v": 100,
+    "c": "#CC3300"
+   },
+   {
+    "n": "Amaderado",
+    "v": 85,
+    "c": "#774414"
+   },
+   {
+    "n": "Pachulí",
+    "v": 81,
+    "c": "#63652e"
+   },
+   {
+    "n": "Dulce",
+    "v": 73,
+    "c": "#ee363b"
+   },
+   {
+    "n": "Vainilla",
+    "v": 66,
+    "c": "#FFFEC0"
+   },
+   {
+    "n": "Café",
+    "v": 62,
+    "c": "#503B1D"
+   },
+   {
+    "n": "Caramelo",
+    "v": 60,
+    "c": "#DDA356"
+   },
+   {
+    "n": "Ámbar",
+    "v": 59,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Balsámico",
+    "v": 59,
+    "c": "#ad8359"
+   },
+   {
+    "n": "Atalcado",
+    "v": 58,
+    "c": "#EEDDCC"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#CC3300",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Fragrance-World/Star-Men-101350.html",
+  "piramide": {
+   "salida": [
+    "Especias",
+    "Menta",
+    "Notas frutales",
+    "Cilantro",
+    "Bergamota",
+    "Lavanda"
+   ],
+   "corazon": [
+    "Pachulí",
+    "Caramelo",
+    "Miel",
+    "Leche",
+    "Jazmín",
+    "Cedro",
+    "Nenúfar"
+   ],
+   "fondo": [
+    "Café",
+    "Vainilla",
+    "Sándalo",
+    "Almizcle",
+    "Haba tonka",
+    "Ámbar",
+    "Benjuí"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.101350.jpg",
+  "colorFrasco": "#24306a",
+  "estado": "decant",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "",
+  "usaria": null,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {}
+ },
+ {
+  "id": "historic-olmeda-afnan",
+  "n": 205,
+  "nombre": "Historic Olmeda",
+  "casa": "Afnan",
+  "perfil": "PE",
+  "insp": "Entre Bleu de Chanel y Dylan Blue",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Especiado fresco",
+    "v": 100,
+    "c": "#83C928"
+   },
+   {
+    "n": "Cítrico",
+    "v": 96,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Aromático",
+    "v": 84,
+    "c": "#37a089"
+   },
+   {
+    "n": "Amaderado",
+    "v": 82,
+    "c": "#774414"
+   },
+   {
+    "n": "Ámbar",
+    "v": 67,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Almizclado",
+    "v": 65,
+    "c": "#E7D8EA"
+   },
+   {
+    "n": "Animálico",
+    "v": 57,
+    "c": "#8E4B13"
+   },
+   {
+    "n": "Especiado cálido",
+    "v": 56,
+    "c": "#CC3300"
+   },
+   {
+    "n": "Atalcado",
+    "v": 53,
+    "c": "#EEDDCC"
+   },
+   {
+    "n": "Especiado suave",
+    "v": 52,
+    "c": "#E27752"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#83C928",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Afnan/Historic-Olmeda-75670.html",
+  "piramide": {
+   "salida": [
+    "Pomelo",
+    "Pimienta rosa",
+    "Enebro",
+    "Cardamomo"
+   ],
+   "corazon": [
+    "Bergamota de Calabria",
+    "Cedro",
+    "Nuez moscada",
+    "Jazmín"
+   ],
+   "fondo": [
+    "Ámbar gris",
+    "Manzana",
+    "Almizcle",
+    "Pachulí"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.75670.jpg",
+  "colorFrasco": "#233f78",
+  "estado": "decant",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "",
+  "usaria": null,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {}
+ },
+ {
+  "id": "vantage-rayhaan",
+  "n": 206,
+  "nombre": "Vantage",
+  "casa": "Rayhaan",
+  "perfil": "PE",
+  "insp": "Decision, Amouage",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Ámbar",
+    "v": 100,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Especiado cálido",
+    "v": 86,
+    "c": "#CC3300"
+   },
+   {
+    "n": "Aromático",
+    "v": 78,
+    "c": "#37a089"
+   },
+   {
+    "n": "Amaderado",
+    "v": 76,
+    "c": "#774414"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 72,
+    "c": "#83C928"
+   },
+   {
+    "n": "Balsámico",
+    "v": 51,
+    "c": "#ad8359"
+   },
+   {
+    "n": "Cítrico",
+    "v": 49,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Especiado suave",
+    "v": 48,
+    "c": "#E27752"
+   },
+   {
+    "n": "Dulce",
+    "v": 45,
+    "c": "#ee363b"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#bc4d10",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Rayhaan/Vantage-143352.html",
+  "piramide": {
+   "salida": [
+    "Cardamomo",
+    "Pimienta rosa",
+    "Bergamota"
+   ],
+   "corazon": [
+    "Incienso",
+    "Mirra",
+    "Bayas de enebro"
+   ],
+   "fondo": [
+    "Cedro",
+    "Pachulí"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.143352.jpg",
+  "colorFrasco": "#8a4a2a",
+  "estado": "decant",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "",
+  "usaria": null,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {}
+ },
+ {
+  "id": "azure-spirit-anfar",
+  "n": 207,
+  "nombre": "Azure Spirit",
+  "casa": "Anfar",
+  "perfil": "PE",
+  "insp": "Perfil de Eros, Versace; no confirmado",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Aromático",
+    "v": 100,
+    "c": "#37a089"
+   },
+   {
+    "n": "Verde",
+    "v": 81,
+    "c": "#0E8C1D"
+   },
+   {
+    "n": "Ámbar",
+    "v": 75,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 70,
+    "c": "#83C928"
+   },
+   {
+    "n": "Amaderado",
+    "v": 66,
+    "c": "#774414"
+   },
+   {
+    "n": "Vainilla",
+    "v": 66,
+    "c": "#FFFEC0"
+   },
+   {
+    "n": "Cítrico",
+    "v": 66,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Almizclado",
+    "v": 54,
+    "c": "#E7D8EA"
+   },
+   {
+    "n": "Frutal",
+    "v": 53,
+    "c": "#FC4B29"
+   },
+   {
+    "n": "Fresco",
+    "v": 51,
+    "c": "#9be5ed"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#37a089",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Anfar-London/Azure-Spirit-106485.html",
+  "piramide": {
+   "salida": [
+    "Limón",
+    "Menta",
+    "Manzana verde"
+   ],
+   "corazon": [
+    "Ambroxan",
+    "Geranio",
+    "Haba tonka"
+   ],
+   "fondo": [
+    "Vainilla de Madagascar",
+    "Vetiver",
+    "Cedro de Virginia",
+    "Cedro del Atlas",
+    "Musgo de roble"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.106485.jpg",
+  "estado": "decant",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "",
+  "usaria": null,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {}
+ },
+ {
+  "id": "date-nights-homme-anfar",
+  "n": 208,
+  "nombre": "Date Nights Homme",
+  "casa": "Anfar",
+  "perfil": "PE",
+  "insp": "Sin inspiración confirmada",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Cítrico",
+    "v": 100,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Ámbar",
+    "v": 48,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 45,
+    "c": "#83C928"
+   },
+   {
+    "n": "Almizclado",
+    "v": 39,
+    "c": "#E7D8EA"
+   },
+   {
+    "n": "Dulce",
+    "v": 39,
+    "c": "#ee363b"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#F9FF52",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Anfar-London/Date-Nights-106502.html",
+  "piramide": {
+   "salida": [
+    "Naranja sanguina",
+    "Mandarina"
+   ],
+   "corazon": [
+    "Ambroxan",
+    "Haba tonka"
+   ],
+   "fondo": [
+    "Pomelo"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.106502.jpg",
+  "estado": "decant",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "",
+  "usaria": null,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {}
+ },
+ {
+  "id": "hayaati-al-maleky-lattafa",
+  "n": 209,
+  "nombre": "Hayaati Al Maleky",
+  "casa": "Lattafa",
+  "perfil": "PE",
+  "insp": "Comparado con Phantom, Rabanne",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Ámbar",
+    "v": 100,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 84,
+    "c": "#83C928"
+   },
+   {
+    "n": "Almizclado",
+    "v": 77,
+    "c": "#E7D8EA"
+   },
+   {
+    "n": "Amaderado",
+    "v": 70,
+    "c": "#774414"
+   },
+   {
+    "n": "Cítrico",
+    "v": 62,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Atalcado",
+    "v": 58,
+    "c": "#EEDDCC"
+   },
+   {
+    "n": "Animálico",
+    "v": 53,
+    "c": "#8E4B13"
+   },
+   {
+    "n": "Especiado suave",
+    "v": 53,
+    "c": "#E27752"
+   },
+   {
+    "n": "Balsámico",
+    "v": 47,
+    "c": "#ad8359"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#bc4d10",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Lattafa-Perfumes/Hayaati-Al-Maleky-84306.html",
+  "piramide": {
+   "salida": [
+    "Pimienta rosa",
+    "Bergamota",
+    "Jengibre",
+    "Nuez moscada"
+   ],
+   "corazon": [
+    "Cedro",
+    "Incienso",
+    "Notas amaderadas",
+    "Láudano"
+   ],
+   "fondo": [
+    "Almizcle",
+    "Ámbar gris",
+    "Ámbar"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.84306.jpg",
+  "colorFrasco": "#4a7fb0",
+  "estado": "decant",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "",
+  "usaria": null,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {}
+ },
+ {
+  "id": "turathi-electric-afnan",
+  "n": 210,
+  "nombre": "Turathi Electric",
+  "casa": "Afnan",
+  "perfil": "PE",
+  "insp": "Blue Talisman, Ex Nihilo",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Cítrico",
+    "v": 100,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Frutal",
+    "v": 74,
+    "c": "#FC4B29"
+   },
+   {
+    "n": "Dulce",
+    "v": 60,
+    "c": "#ee363b"
+   },
+   {
+    "n": "Almizclado",
+    "v": 55,
+    "c": "#E7D8EA"
+   },
+   {
+    "n": "Atalcado",
+    "v": 51,
+    "c": "#EEDDCC"
+   },
+   {
+    "n": "Fresco",
+    "v": 49,
+    "c": "#9be5ed"
+   },
+   {
+    "n": "Floral blanco",
+    "v": 49,
+    "c": "#edf2fb"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 48,
+    "c": "#83C928"
+   },
+   {
+    "n": "Acuático",
+    "v": 46,
+    "c": "#63cce2"
+   },
+   {
+    "n": "Verde",
+    "v": 44,
+    "c": "#0E8C1D"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#F9FF52",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Afnan/Turathi-Electric-108244.html",
+  "piramide": {
+   "salida": [
+    "Pera",
+    "Pomelo rosado",
+    "Mandarina",
+    "Bergamota"
+   ],
+   "corazon": [
+    "Azahar",
+    "Manzana",
+    "Cedro"
+   ],
+   "fondo": [
+    "Almizcle",
+    "Ámbar",
+    "Vainilla"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.108244.jpg",
+  "colorFrasco": "#8fc3de",
+  "estado": "decant",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "",
+  "usaria": null,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {}
+ },
+ {
+  "id": "bareq-ard-al-zaafaran",
+  "n": 211,
+  "nombre": "Bareq",
+  "casa": "Ard Al Zaafaran",
+  "perfil": "PE",
+  "insp": "Comparado con Aventus, Creed",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Atalcado",
+    "v": 100,
+    "c": "#EEDDCC"
+   },
+   {
+    "n": "Almizclado",
+    "v": 89,
+    "c": "#E7D8EA"
+   },
+   {
+    "n": "Rosa",
+    "v": 82,
+    "c": "#FE016B"
+   },
+   {
+    "n": "Amaderado",
+    "v": 80,
+    "c": "#774414"
+   },
+   {
+    "n": "Especiado cálido",
+    "v": 80,
+    "c": "#CC3300"
+   },
+   {
+    "n": "Cítrico",
+    "v": 77,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Floral blanco",
+    "v": 75,
+    "c": "#edf2fb"
+   },
+   {
+    "n": "Vainilla",
+    "v": 75,
+    "c": "#FFFEC0"
+   },
+   {
+    "n": "Ámbar",
+    "v": 75,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Especiado suave",
+    "v": 71,
+    "c": "#E27752"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#EEDDCC",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Ard-Al-Zaafaran/Bareq-128363.html",
+  "piramide": {
+   "salida": [
+    "Pimienta rosa",
+    "Bergamota",
+    "Manzana"
+   ],
+   "corazon": [
+    "Notas especiadas",
+    "Jazmín",
+    "Rosa"
+   ],
+   "fondo": [
+    "Sándalo",
+    "Vainilla",
+    "Ámbar",
+    "Almizcle"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.128363.jpg",
+  "estado": "decant",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "",
+  "usaria": null,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {}
+ },
+ {
+  "id": "extravagant-lover-maison-alhambra",
+  "n": 212,
+  "nombre": "Extravagant Lover",
+  "casa": "Maison Alhambra",
+  "perfil": "PE",
+  "insp": "Born in Roma Green Stravaganza, Valentino",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Floral blanco",
+    "v": 100,
+    "c": "#edf2fb"
+   },
+   {
+    "n": "Cítrico",
+    "v": 93,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Ámbar",
+    "v": 91,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Vainilla",
+    "v": 68,
+    "c": "#FFFEC0"
+   },
+   {
+    "n": "Dulce",
+    "v": 63,
+    "c": "#ee363b"
+   },
+   {
+    "n": "Especiado suave",
+    "v": 62,
+    "c": "#E27752"
+   },
+   {
+    "n": "Animálico",
+    "v": 52,
+    "c": "#8E4B13"
+   },
+   {
+    "n": "Atalcado",
+    "v": 51,
+    "c": "#EEDDCC"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#edf2fb",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Maison-Alhambra/Extravagant-Lover-115960.html",
+  "piramide": {
+   "salida": [
+    "Mandarina",
+    "Pimienta rosa"
+   ],
+   "corazon": [
+    "Azahar",
+    "Jazmín",
+    "Rosa"
+   ],
+   "fondo": [
+    "Ámbar",
+    "Vainilla"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.115960.jpg",
+  "colorFrasco": "#2e3a2e",
+  "estado": "decant",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "",
+  "usaria": null,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {}
+ },
+ {
+  "id": "california-blue-mykonos",
+  "n": 213,
+  "nombre": "California Blue",
+  "casa": "Mykonos",
+  "perfil": "PE",
+  "insp": "Comparado con Invictus Parfum, Rabanne",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Marino",
+    "v": 100,
+    "c": "#0E529B"
+   },
+   {
+    "n": "Aromático",
+    "v": 98,
+    "c": "#37a089"
+   },
+   {
+    "n": "Acuático",
+    "v": 77,
+    "c": "#63cce2"
+   },
+   {
+    "n": "Salado",
+    "v": 69,
+    "c": "#e9fff9"
+   },
+   {
+    "n": "Dulce",
+    "v": 67,
+    "c": "#ee363b"
+   },
+   {
+    "n": "Frutal",
+    "v": 67,
+    "c": "#FC4B29"
+   },
+   {
+    "n": "Lavanda",
+    "v": 66,
+    "c": "#9B7DB8"
+   },
+   {
+    "n": "Caramelo",
+    "v": 62,
+    "c": "#DDA356"
+   },
+   {
+    "n": "Floral",
+    "v": 60,
+    "c": "#FF5F8D"
+   },
+   {
+    "n": "Cítrico",
+    "v": 59,
+    "c": "#F9FF52"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#0E529B",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Mykonos/California-Blue-120464.html",
+  "piramide": {
+   "salida": [
+    "Lavanda",
+    "Pera",
+    "Pomelo",
+    "Sal"
+   ],
+   "corazon": [
+    "Notas marinas",
+    "Flores acuáticas",
+    "Ruibarbo"
+   ],
+   "fondo": [
+    "Caramelo",
+    "Notas amaderadas",
+    "Musgo"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.120464.jpg",
+  "estado": "decant",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "",
+  "usaria": null,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {}
+ },
+ {
+  "id": "empire-mykonos",
+  "n": 214,
+  "nombre": "Empire",
+  "casa": "Mykonos",
+  "perfil": "PE",
+  "insp": "Sin inspiración confirmada",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [
+   {
+    "n": "Cítrico",
+    "v": 100,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 49,
+    "c": "#83C928"
+   },
+   {
+    "n": "Dulce",
+    "v": 47,
+    "c": "#ee363b"
+   },
+   {
+    "n": "Frutal",
+    "v": 46,
+    "c": "#FC4B29"
+   },
+   {
+    "n": "Floral blanco",
+    "v": 44,
+    "c": "#edf2fb"
+   }
+  ],
+  "acordesAprox": false,
+  "color": "#F9FF52",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "https://www.fragrantica.com/perfume/Mykonos/Empire-136806.html",
+  "piramide": {
+   "salida": [
+    "Mandarina",
+    "Lima",
+    "Frutas tropicales",
+    "Bergamota"
+   ],
+   "corazon": [
+    "Agua de coco",
+    "Jazmín",
+    "Naranja de Sicilia",
+    "Jengibre"
+   ],
+   "fondo": [
+    "Almizcle blanco",
+    "Haba tonka",
+    "Pachulí"
+   ]
+  },
+  "notasPlano": null,
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.136806.jpg",
+  "colorFrasco": "#222222",
+  "estado": "decant",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "",
+  "usaria": null,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {}
+ },
+ {
+  "id": "rey-de-reyes-bharara",
+  "n": 215,
+  "nombre": "Rey de Reyes",
+  "casa": "Bharara",
+  "perfil": "PE",
+  "insp": "Sin inspiración confirmada",
+  "inspCasa": "",
+  "notas": [],
+  "notasTxt": "",
+  "acordes": [],
+  "acordesAprox": false,
+  "color": "#cfcac1",
+  "sensacion": "",
+  "temporada": null,
+  "temporadaTxt": "",
+  "momento": "",
+  "ocasiones": [],
+  "link": "",
+  "piramide": null,
+  "notasPlano": null,
+  "fuente": "Documento",
+  "estado": "decant",
+  "tier": "",
+  "puntaje": null,
+  "favorito": false,
+  "opinion": "",
+  "usaria": null,
+  "recomienda": null,
+  "compraria": null,
+  "resenas": {}
  }
 ];

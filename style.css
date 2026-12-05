@@ -114,7 +114,7 @@ body.tinted .top { background: color-mix(in srgb, var(--bg) 55%, transparent); }
 [data-theme="dark"] .tile { background: radial-gradient(62% 70% at 50% 58%, color-mix(in srgb, var(--c1) 30%, transparent), transparent 72%), var(--tile); }
 .card:hover .tile { background-color: color-mix(in srgb, var(--c1) 34%, var(--tile)); }
 .card:hover .bottle { transform: translateY(-4px) scale(1.04); }
-.tile img { width: 80%; height: 84%; object-fit: contain; mix-blend-mode: multiply; transition: transform .5s var(--ease); }
+.tile img { width: 80%; height: 84%; object-fit: contain; mix-blend-mode: darken; transition: transform .5s var(--ease); }
 .card:hover .tile img { transform: translateY(-4px) scale(1.03); }
 [data-theme="dark"] .tile.photo, [data-theme="dark"] .pdp-visual.photo { background: color-mix(in srgb, var(--c1) 14%, #e7e5e0); }
 .card-fav { position: absolute; top: 10px; right: 10px; width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; color: var(--fg); opacity: 0; transition: opacity .2s; background: color-mix(in srgb, var(--surface) 70%, transparent); }
@@ -140,13 +140,15 @@ body.tinted .top { background: color-mix(in srgb, var(--bg) 55%, transparent); }
 
 /* ---------- Lista densa ---------- */
 .table { background: var(--surface); border: 1px solid var(--line); border-radius: min(var(--r), 12px); overflow: hidden; margin-top: 16px; }
-.trow { display: grid; grid-template-columns: 40px 34px minmax(0, 1.6fr) minmax(90px, 1fr) 130px 110px 44px 52px 36px; gap: 12px; align-items: center; padding: 10px 16px; border-bottom: 1px solid var(--line); font-size: 13px; }
+.trow { display: grid; grid-template-columns: 40px 38px minmax(0, 1.6fr) minmax(90px, 1fr) 130px 110px 44px 52px 36px; gap: 12px; align-items: center; padding: 10px 16px; border-bottom: 1px solid var(--line); font-size: 13px; }
 .trow:last-child { border-bottom: 0; }
 a.trow:hover { background: var(--soft); }
 .thead { font-family: var(--label); font-size: 10px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); padding-block: 12px; }
 .thead button { text-transform: inherit; letter-spacing: inherit; color: inherit; text-align: left; }
 .thead button[aria-sort] { color: var(--fg); }
 .tnum { font-family: var(--label); font-size: 11px; color: var(--muted); }
+.sw.ph { width: 38px; height: 44px; display: grid; place-items: center; overflow: hidden; background: color-mix(in srgb, var(--c1) 20%, #f1f0ec); }
+.sw.ph img { width: 100%; height: 100%; object-fit: contain; mix-blend-mode: darken; }
 .sw { width: 26px; height: 26px; border-radius: min(var(--r), 7px); background: linear-gradient(135deg, var(--c1), var(--c2)); }
 .tname { display: flex; flex-direction: column; min-width: 0; }
 .tname b { font-weight: 600; font-size: 14px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
@@ -169,7 +171,7 @@ a.trow:hover { background: var(--soft); }
 .pdp { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(24px, 5vw, 72px); align-items: start; }
 .pdp-visual { position: sticky; top: 92px; aspect-ratio: 1 / 1.05; border-radius: calc(var(--r) + 6px); display: grid; place-items: center; background: color-mix(in srgb, var(--c1) 14%, var(--surface)); isolation: isolate; }
 .pdp-visual .bottle { width: 30%; }
-.pdp-visual img { width: 78%; height: 82%; object-fit: contain; mix-blend-mode: multiply; }
+.pdp-visual img { width: 78%; height: 82%; object-fit: contain; mix-blend-mode: darken; }
 .pdp-info { display: flex; flex-direction: column; gap: 26px; padding-bottom: 20px; }
 .pdp-title { display: flex; flex-direction: column; gap: 8px; }
 .pdp h1 { font-family: var(--display); font-size: clamp(34px, 4.6vw, 54px); font-weight: 600; letter-spacing: -.035em; line-height: 1; }
@@ -263,3 +265,37 @@ textarea.op:focus { border-color: var(--muted); }
 	.score input[type="range"] { flex: 1; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+
+/* ---------- Listas, opiniones y reseñadores ---------- */
+.lista-seg { flex-wrap: wrap; }
+.lista-seg button { min-width: 0; padding: 0 12px; }
+.mine-score { color: var(--fg); font-weight: 600; }
+.op-tabs button { padding: 0 14px; }
+.yns { display: flex; flex-wrap: wrap; gap: 10px 22px; }
+.yn { display: flex; align-items: center; gap: 10px; font-size: 13px; color: var(--muted); }
+.yn .seg button { height: 30px; min-width: 40px; }
+.frs { display: flex; flex-direction: column; }
+.fr { display: flex; flex-direction: column; gap: 8px; padding: 14px 0; border-top: 1px solid var(--line); }
+.fr.empty-fr { flex-direction: row; align-items: center; gap: 12px; padding: 10px 0; }
+.fr.empty-fr .link { margin-left: auto; }
+.fr .link { align-self: flex-start; }
+.fr-head { display: flex; align-items: baseline; gap: 8px; }
+.fr-head b { font-size: 15px; }
+.star { color: #c8952c; }
+.fr-score { margin-left: auto; font-size: 22px; font-weight: 600; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+.fr-score small, .fr-avg small { font-size: 12px; font-weight: 400; color: var(--muted); }
+.fr-tags { display: flex; gap: 6px; flex-wrap: wrap; }
+.fr-com { font-size: 14px; line-height: 1.5; }
+.fr-avg { font-size: 13px; color: var(--muted); }
+.fr-avg b { font-size: 20px; color: var(--fg); margin-left: 4px; }
+.fr.editing { gap: 12px; }
+.fr.editing .score { margin-left: 0; }
+.txt { height: 40px; border: 1px solid var(--line-2); border-radius: min(var(--r), 10px); background: var(--surface); padding: 0 12px; flex: 1; min-width: 0; }
+@media (max-width: 640px) { .lista-seg { width: 100%; } .lista-seg button { flex: 1; } }
+
+.head-tools { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.head-tools .btn { height: 40px; }
+.checks { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 12px; }
+.fcheck { display: flex; align-items: center; gap: 8px; font-size: 14px; min-height: 32px; }
+.fcheck input { accent-color: var(--accent); width: 16px; height: 16px; }
+.gen-out { min-height: 260px; font-size: 13px; white-space: pre; overflow: auto; font-family: var(--label); }

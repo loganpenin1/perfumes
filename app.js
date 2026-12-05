@@ -21,19 +21,36 @@ const SEASONS = {
 };
 const ESTADOS = { "por-probar": "Por probar", probado: "Probado", decant: "Tengo decant", frasco: "Tengo frasco" };
 const TIERS = ["S", "A", "B", "C", "D"];
-const ORDEN = { perfil: "Perfil", nombre: "Nombre", casa: "Casa", puntaje: "Puntaje", tier: "Tier" };
+const ORDEN = { perfil: "Grupo", nombre: "Nombre", casa: "Casa", puntaje: "Mi puntaje", amigos: "Promedio de amigos", tier: "Tier" };
+const LISTAS = { todos: "Todos", "por-probar": "Por probar", probados: "Probados", tengo: "Los que tengo" };
+const YN = { usaria: "¿Lo usaría?", recomienda: "¿Lo recomendaría?", compraria: "¿Lo compraría?" };
 const PERFIL = Object.fromEntries(PF.map((f) => [f.id, f]));
 
 // ---------- Lo mío (se guarda en este navegador) ----------
 let MINE = load("mp.mine", {});
-const mine = (p) => ({ estado: p.estado, tier: p.tier, puntaje: p.puntaje, favorito: p.favorito, opinion: p.opinion, ...(MINE[p.id] || {}) });
+const mine = (p) => ({ estado: p.estado, tier: p.tier, puntaje: p.puntaje, favorito: p.favorito, opinion: p.opinion,
+	usaria: p.usaria ?? null, recomienda: p.recomienda ?? null, compraria: p.compraria ?? null, ...(MINE[p.id] || {}) });
+
+// ---------- Opiniones de amigos ----------
+const REV_DEFAULT = ["Lucas", "Diego", "Marce", "Romi", "Franco", "Belu"];
+let REV = load("mp.resenadores", REV_DEFAULT);
+let AMIGOS = load("mp.amigos", {});
+const friends = () => REV.filter((n) => n !== "Lucas");
+const friendOp = (p, n) => ({ ...((p.resenas || {})[n] || {}), ...((AMIGOS[p.id] || {})[n] || {}) });
+const hasOp = (o) => o && (o.nota != null || o.comentario || o.usaria != null || o.recomienda != null);
+function friendOps(p) { const o = {}; for (const n of friends()) { const v = friendOp(p, n); if (hasOp(v)) o[n] = v; } return o; }
+function avgFriends(p) {
+	const v = Object.values(friendOps(p)).map((x) => x.nota).filter((x) => x != null);
+	return v.length ? Math.round((v.reduce((s, x) => s + x, 0) / v.length) * 10) / 10 : null;
+}
+let OPTAB = "mia", EDITING = null, FRDRAFT = {};
 function setMine(id, patch) {
 	MINE[id] = { ...(MINE[id] || {}), ...patch, editado: new Date().toISOString() };
 	save("mp.mine", MINE);
 }
 
 // ---------- Estado de la pantalla ----------
-const UI = Object.assign({ vista: "grilla", orden: "perfil" }, load("mp.ui", {}));
+const UI = Object.assign({ vista: "grilla", orden: "perfil", lista: "todos" }, load("mp.ui", {}));
 const F = { perfil: new Set(), temporada: new Set(), estado: new Set(), tier: new Set(), casa: new Set(), fav: false };
 let Q = "", openPop = null, listScroll = 0;
 
@@ -46,6 +63,7 @@ const vars = (p) => `--c1:${c1(p)};--c2:${c2(p)}`;
 const sdot = (k) => `<span class="sdot" style="background:var(--s-${k})"></span>`;
 const fmt = (n) => (n == null || n === "" ? "—" : String(n).replace(".", ","));
 const ICON = {
+	list: `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1"/><circle cx="4.5" cy="12" r="1"/><circle cx="4.5" cy="18" r="1"/></svg>`,
 	heart: `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.3a4.3 4.3 0 0 1 7.5 2.5C19.5 15.4 12 20 12 20z"/></svg>`,
 	chev: `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>`,
 	ext: `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5h5v5M19 5l-8 8M18 14v5H5V6h5"/></svg>`,
@@ -73,6 +91,9 @@ const favBtn = (p, m, cls) => `<button class="${cls}${m.favorito ? " on" : ""}" 
 // ---------- Filtrar y ordenar ----------
 function matches(p) {
 	const m = mine(p);
+	if (UI.lista === "por-probar" && m.estado !== "por-probar") return false;
+	if (UI.lista === "probados" && m.estado === "por-probar") return false;
+	if (UI.lista === "tengo" && !["decant", "frasco"].includes(m.estado)) return false;
 	if (F.perfil.size && !F.perfil.has(p.perfil)) return false;
 	if (F.temporada.size && !F.temporada.has(p.temporada)) return false;
 	if (F.estado.size && !F.estado.has(m.estado)) return false;
@@ -90,6 +111,7 @@ function sorted(list) {
 	const by = UI.orden, tierIdx = (p) => { const t = mine(p).tier; return t ? TIERS.indexOf(t) : 9; };
 	const cmp = {
 		perfil: (a, b) => a.n - b.n,
+		amigos: (a, b) => (avgFriends(b) ?? -1) - (avgFriends(a) ?? -1) || a.n - b.n,
 		nombre: (a, b) => a.nombre.localeCompare(b.nombre, "es"),
 		casa: (a, b) => a.casa.localeCompare(b.casa, "es") || a.nombre.localeCompare(b.nombre, "es"),
 		puntaje: (a, b) => (mine(b).puntaje ?? -1) - (mine(a).puntaje ?? -1) || a.n - b.n,
@@ -104,7 +126,7 @@ function filterDefs() {
 	const count = (fn) => (k) => P.filter((p) => fn(p) === k).length;
 	const casas = [...new Set(P.map((p) => p.casa))].sort((a, b) => a.localeCompare(b, "es"));
 	return {
-		perfil: { label: "Perfil", opts: PF.map((f) => [f.id, `${f.id} · ${f.name}`]), n: count((p) => p.perfil) },
+		perfil: { label: "Grupo", opts: PF.map((f) => [f.id, f.tipo === "grupo" ? `Probados · ${f.name}` : `${f.id} · ${f.name}`]), n: count((p) => p.perfil) },
 		temporada: { label: "Temporada", opts: Object.entries(SEASONS).map(([k, v]) => [k, v.name, sdot(k)]), n: count((p) => p.temporada) },
 		estado: { label: "Estado", opts: Object.entries(ESTADOS), n: count((p) => mine(p).estado) },
 		tier: { label: "Tier", opts: [...TIERS.map((t) => [t, `Tier ${t}`]), ["sin", "Sin tier"]], n: count((p) => mine(p).tier || "sin") },
@@ -145,6 +167,17 @@ function activeTags() {
 		<button class="link" data-clearall>Limpiar todo</button>
 	</div>`;
 }
+function cardMeta(p, m) {
+	const bits = [];
+	if (m.puntaje != null) bits.push(`<b class="mine-score">${fmt(m.puntaje)}</b>`);
+	if (p.temporada) bits.push(`${sdot(p.temporada)}${SEASONS[p.temporada].short}`);
+	if (m.estado !== "por-probar") bits.push(ESTADOS[m.estado]);
+	const av = avgFriends(p); if (av != null) bits.push(`amigos ${fmt(av)}`);
+	return bits.join(" · ");
+}
+function thumb(p) {
+	return showPhoto(p) ? `<span class="sw ph" aria-hidden="true"><img src="${esc(p.foto)}" alt="" loading="lazy" decoding="async"></span>` : `<span class="sw" aria-hidden="true"></span>`;
+}
 function card(p) {
 	const m = mine(p);
 	return `<article class="card" style="${vars(p)}">
@@ -154,7 +187,7 @@ function card(p) {
 		<a class="card-txt" href="#/p/${p.id}" tabindex="-1">
 			<span class="card-casa">${esc(p.casa)}</span>
 			<span class="card-name">${esc(p.nombre)}</span>
-			<span class="meta">${sdot(p.temporada)}${SEASONS[p.temporada].short}${m.puntaje != null ? ` · ${fmt(m.puntaje)}/10` : ""}${m.estado !== "por-probar" ? ` · ${ESTADOS[m.estado]}` : ""}</span>
+			<span class="meta">${cardMeta(p, m)}</span>
 		</a>
 		${stripe(p)}
 	</article>`;
@@ -163,10 +196,10 @@ function row(p) {
 	const m = mine(p);
 	return `<a class="trow" href="#/p/${p.id}" style="${vars(p)}">
 		<span class="tnum">${String(p.n).padStart(2, "0")}</span>
-		<span class="sw" aria-hidden="true"></span>
+		${thumb(p)}
 		<span class="tname"><b>${esc(p.nombre)}</b><span>${esc(p.casa)}</span></span>
 		${stripe(p)}
-		<span class="meta">${sdot(p.temporada)}${SEASONS[p.temporada].short}</span>
+		<span class="meta">${p.temporada ? sdot(p.temporada) + SEASONS[p.temporada].short : ""}</span>
 		<span class="meta">${ESTADOS[m.estado]}</span>
 		<span class="tmono">${m.tier || "—"}</span>
 		<span class="tmono">${fmt(m.puntaje)}</span>
@@ -181,33 +214,73 @@ function listBody(list) {
 	if (!list.length) return `<div class="empty"><p>Nada coincide con esos filtros.</p><button class="btn" data-clearall>Limpiar filtros</button></div>`;
 	if (UI.vista === "lista") {
 		return `<div class="table" role="table">
-			<div class="trow thead" role="row"><span>#</span><span></span><span>Perfume</span><span>Acordes</span><span>Temporada</span><span>Estado</span><span>Tier</span><span>Nota</span><span></span></div>
-			${groups(list).map(([f, l]) => (f ? `<div class="list-group">${f.id} · ${esc(f.name)}</div>` : "") + l.map(row).join("")).join("")}
+			<div class="trow thead" role="row"><span>#</span><span></span><span>Perfume</span><span>Acordes</span><span>Temporada</span><span>Estado</span><span>Tier</span><span>Mía</span><span></span></div>
+			${groups(list).map(([f, l]) => (f ? `<div class="list-group">${f.tipo === "grupo" ? "Probados · " : f.id + " · "}${esc(f.name)}</div>` : "") + l.map(row).join("")).join("")}
 		</div>`;
 	}
 	return groups(list).map(([f, l]) => `<section class="group">
-		${f ? `<div class="group-head"><span class="num">${f.id}</span><h2>${esc(f.name)}</h2><p>${esc(f.desc)}</p></div>` : ""}
+		${f ? `<div class="group-head"><span class="num">${f.tipo === "grupo" ? "Probados" : f.id}</span><h2>${esc(f.name)}</h2><p>${esc(f.desc)}</p></div>` : ""}
 		<div class="grid">${l.map(card).join("")}</div>
 	</section>`).join("");
 }
 function listView() {
 	const list = sorted(P.filter(matches));
-	const probados = P.filter((p) => mine(p).estado !== "por-probar").length, favs = P.filter((p) => mine(p).favorito).length;
-	const filtered = list.length !== P.length;
+	const cnt = (fn) => P.filter((p) => fn(mine(p))).length;
+	const porProbar = cnt((m) => m.estado === "por-probar"), probados = P.length - porProbar, tengo = cnt((m) => ["decant", "frasco"].includes(m.estado)), favs = cnt((m) => m.favorito);
 	return `<div class="head">
-			<div><h1>${F.estado.size === 1 ? ESTADOS[[...F.estado][0]] : "Perfumes"}</h1>
-			<p>${filtered ? `${list.length} de ${P.length} perfumes` : `${P.length} perfumes · ${PF.length} perfiles`} · ${probados} probados · ${favs} favoritos</p></div>
+			<div><h1>${UI.lista === "todos" ? "Perfumes" : LISTAS[UI.lista]}</h1>
+			<p>${list.length} perfumes · ${porProbar} por probar · ${probados} probados · ${tengo} en mi colección · ${favs} favoritos</p></div>
+			<div class="head-tools"><button class="btn ghost" data-genlist>${ICON.list}Generar lista</button>
+			<div class="seg lista-seg" role="group" aria-label="Lista">${Object.entries(LISTAS).map(([k, v]) => `<button data-lista="${k}" aria-pressed="${UI.lista === k}">${v}</button>`).join("")}</div></div>
 		</div>
 		${pills()}
 		${activeTags()}
 		<div id="list-body">${listBody(list)}</div>`;
 }
 
+// ---------- Ficha: opiniones ----------
+const ynBtns = (key, val, attr) => `<div class="yn"><span>${YN[key]}</span><div class="seg">${[["si", "Sí", true], ["no", "No", false]].map(([v, l, b]) => `<button ${attr}="${key}" data-v="${v}" aria-pressed="${val === b}">${l}</button>`).join("")}</div></div>`;
+function myBox(p, m) {
+	return `<div class="chips" role="group" aria-label="Estado">${Object.entries(ESTADOS).map(([k, v]) => `<button class="chip" data-estado="${k}" aria-pressed="${m.estado === k}">${v}</button>`).join("")}</div>
+		<div class="tiers" role="group" aria-label="Tier">
+			${TIERS.map((t) => `<button class="tier" data-tier="${t}" aria-pressed="${m.tier === t}" aria-label="Tier ${t}">${t}</button>`).join("")}
+			<div class="score"><label for="puntaje" class="hint">Puntaje</label>
+				<input type="range" id="puntaje" min="0" max="10" step="0.5" value="${m.puntaje ?? 5}">
+				<output id="puntaje-out">${m.puntaje == null ? '<span style="color:var(--muted)">–</span>' : fmt(m.puntaje)}<small> /10</small></output></div>
+		</div>
+		<div class="yns">${Object.keys(YN).map((k) => ynBtns(k, m[k], "data-myn")).join("")}</div>
+		<textarea class="op" id="opinion" placeholder="Escribí tu opinión: cómo te quedó, proyección, duración, si lo comprarías…" aria-label="Mi opinión">${esc(m.opinion)}</textarea>
+		<span class="hint" id="saved">${MINE[p.id]?.editado ? "Guardado en este navegador" : "Se guarda solo, en este navegador"}</span>`;
+}
+function friendsBox(p) {
+	const av = avgFriends(p);
+	const rows = friends().map((n) => {
+		const o = friendOp(p, n);
+		if (EDITING === n) return `<div class="fr editing">
+			<div class="fr-head"><b>${esc(n)}</b></div>
+			<div class="score"><label for="fr-nota" class="hint">Puntaje</label><input type="range" id="fr-nota" min="0" max="10" step="0.5" value="${o.nota ?? 5}"><output id="fr-out">${o.nota == null ? "–" : fmt(o.nota)}<small> /10</small></output></div>
+			<div class="yns">${["usaria", "recomienda"].map((k) => ynBtns(k, o[k] ?? null, "data-fyn")).join("")}</div>
+			<textarea class="op" id="fr-com" placeholder="Qué le pareció a ${esc(n)}…">${esc(o.comentario || "")}</textarea>
+			<div class="row"><button class="btn" data-frsave="${esc(n)}">Guardar</button><button class="btn ghost" data-frcancel>Cancelar</button></div>
+		</div>`;
+		if (!hasOp(o)) return `<div class="fr empty-fr"><b>${esc(n)}</b><span class="hint">Sin opinión</span><button class="link" data-fredit="${esc(n)}">Agregar</button></div>`;
+		return `<div class="fr">
+			<div class="fr-head"><b>${esc(n)}</b>${o.destacado ? `<span class="star" title="Destacado">★</span>` : ""}<span class="fr-score">${o.nota == null ? "–" : fmt(o.nota)}<small>/10</small></span></div>
+			<div class="fr-tags">${o.usaria != null ? `<span class="tag">${o.usaria ? "Lo usaría" : "No lo usaría"}</span>` : ""}${o.recomienda != null ? `<span class="tag">${o.recomienda ? "Lo recomienda" : "No lo recomienda"}</span>` : ""}</div>
+			${o.comentario ? `<p class="fr-com">${esc(o.comentario)}</p>` : ""}
+			<button class="link" data-fredit="${esc(n)}">Editar</button>
+		</div>`;
+	}).join("");
+	return `${av != null ? `<p class="fr-avg">Promedio de amigos <b>${fmt(av)}</b><small>/10</small></p>` : ""}
+		<div class="frs">${rows}</div>
+		<p class="hint">Por ahora lo que cargues acá se guarda en este navegador. Para que cada uno cargue su opinión desde su celu falta conectar la base de datos. Los reseñadores se editan en Apariencia.</p>`;
+}
+
 // ---------- Ficha ----------
 function pdpView(p) {
 	const m = mine(p), f = PERFIL[p.perfil];
 	const i = P.indexOf(p), prev = P[(i - 1 + P.length) % P.length], next = P[(i + 1) % P.length];
-	const insp = /^(original|sin |comparado|perfil)/i.test(p.insp) ? p.insp : `Inspirado en ${p.insp}`;
+	const insp = /^por confirmar/i.test(p.insp) ? "Inspiración por confirmar" : /^(original|sin |comparado|perfil|estilo|entre|versiones|perfil)/i.test(p.insp) ? p.insp : `Inspirado en ${p.insp}`;
 	const ref = p.link ? (p.link.includes("parfumo") ? "Parfumo" : p.link.includes("fragrantica") ? "Fragrantica" : "Ficha oficial") : "";
 	return `<nav class="pdp-nav" aria-label="Navegación de la ficha">
 			<a href="#/" data-back>← Volver a la lista</a>
@@ -217,47 +290,44 @@ function pdpView(p) {
 			<div class="pdp-visual${showPhoto(p) ? " photo" : ""}">${visual(p)}</div>
 			<div class="pdp-info">
 				<div class="pdp-title">
-					<span class="label">${f.id} · ${esc(f.name)}</span>
+					<span class="label">${f.tipo === "grupo" ? "Probados · " + esc(f.name) : f.id + " · " + esc(f.name)}</span>
 					<span class="label" style="color:var(--fg)">${esc(p.casa)}</span>
 					<h1>${esc(p.nombre)}</h1>
 					<p class="pdp-insp">${esc(insp)}${p.inspCasa ? ` · ${esc(p.inspCasa)}` : ""}</p>
 				</div>
 
-				<section class="box" aria-label="Lo mío">
-					<div class="box-head"><span class="label" style="color:var(--fg)">Lo mío</span>
-						<button class="fav-btn${m.favorito ? " on" : ""}" data-fav="${p.id}" aria-pressed="${m.favorito}">${ICON.heart}${m.favorito ? "Favorito" : "Favorito"}</button></div>
-					<div class="chips" role="group" aria-label="Estado">${Object.entries(ESTADOS).map(([k, v]) => `<button class="chip" data-estado="${k}" aria-pressed="${m.estado === k}">${v}</button>`).join("")}</div>
-					<div class="tiers" role="group" aria-label="Tier">
-						${TIERS.map((t) => `<button class="tier" data-tier="${t}" aria-pressed="${m.tier === t}" aria-label="Tier ${t}">${t}</button>`).join("")}
-						<div class="score"><label for="puntaje" class="hint">Puntaje</label>
-							<input type="range" id="puntaje" min="0" max="10" step="0.5" value="${m.puntaje ?? 5}" data-unset="${m.puntaje == null}">
-							<output id="puntaje-out">${m.puntaje == null ? '<span style="color:var(--muted)">–</span>' : fmt(m.puntaje)}<small> /10</small></output></div>
+				<section class="box" aria-label="Opiniones">
+					<div class="box-head">
+						<div class="seg op-tabs" role="tablist" aria-label="Opiniones">
+							<button role="tab" data-optab="mia" aria-pressed="${OPTAB === "mia"}" aria-selected="${OPTAB === "mia"}">Mi opinión</button>
+							<button role="tab" data-optab="amigos" aria-pressed="${OPTAB === "amigos"}" aria-selected="${OPTAB === "amigos"}">Amigos${Object.keys(friendOps(p)).length ? ` · ${Object.keys(friendOps(p)).length}` : ""}</button>
+						</div>
+						<button class="fav-btn${m.favorito ? " on" : ""}" data-fav="${p.id}" aria-pressed="${m.favorito}">${ICON.heart}Favorito</button>
 					</div>
-					<textarea class="op" id="opinion" placeholder="Escribí tu opinión: cómo te quedó, proyección, duración, si lo comprarías…" aria-label="Mi opinión">${esc(m.opinion)}</textarea>
-					<span class="hint" id="saved">${MINE[p.id]?.editado ? "Guardado en este navegador" : "Se guarda solo, en este navegador"}</span>
+					${OPTAB === "mia" ? myBox(p, m) : friendsBox(p)}
 				</section>
 
-				<section class="sec"><span class="label">Acordes principales <span class="src">${p.acordesAprox ? "aproximados, según las notas" : "según Fragrantica"}</span></span>
+				${p.acordes.length ? `<section class="sec"><span class="label">Acordes principales <span class="src">${p.acordesAprox ? "aproximados, según las notas" : "según Fragrantica"}</span></span>
 					<div class="bars">${p.acordes.map((a, j) => `<div class="bar"><span>${esc(a.n)}</span><div><i style="width:${a.v}%;background:${a.c};animation-delay:${j * 50}ms"></i></div></div>`).join("")}</div>
-				</section>
+				</section>` : ""}
 
-				<section class="sec"><span class="label">Pirámide olfativa <span class="src">${p.fuente === "Documento" ? "notas clave de tu doc" : "según " + p.fuente}</span></span>
+				${allNotes(p).length ? `<section class="sec"><span class="label">Pirámide olfativa <span class="src">${p.fuente === "Documento" ? "notas clave de tu doc" : "según " + p.fuente}</span></span>
 					${p.piramide ? `<div class="pyr">
 						${[["salida", "Salida", "Lo primero, los primeros minutos"], ["corazon", "Corazón", "Lo que queda las primeras horas"], ["fondo", "Fondo", "El final, lo que dura en la piel"]]
 							.filter(([k]) => p.piramide[k].length)
 							.map(([k, l, d]) => `<div class="pyr-row"><div class="pyr-lbl"><b>${l}</b><span>${d}</span></div><div class="chips">${p.piramide[k].map((n) => `<a class="chip" href="#/" data-note="${esc(n)}">${esc(n)}</a>`).join("")}</div></div>`).join("")}
 					</div>` : `<div class="chips">${allNotes(p).map((n) => `<a class="chip" href="#/" data-note="${esc(n)}">${esc(n)}</a>`).join("")}</div>
 					<p class="hint">${p.fuente === "Documento" ? "No encontré la pirámide publicada de este perfume." : p.fuente + " no lo separa en salida, corazón y fondo."}</p>`}
-					${p.notasTxt.includes(".") && p.notasTxt.split(".").filter(Boolean).length > 1 ? `<p class="hint">${esc(p.notasTxt)}</p>` : ""}
-				</section>
+					${p.notasTxt && p.notasTxt.split(".").filter((s) => s.trim()).length > 1 ? `<p class="hint">${esc(p.notasTxt)}</p>` : ""}
+				</section>` : ""}
 
-				<section class="sec"><span class="label">Sensación</span><p class="sens">${esc(p.sensacion)}</p></section>
+				${p.sensacion ? `<section class="sec"><span class="label">Sensación</span><p class="sens">${esc(p.sensacion)}</p></section>` : ""}
 
-				<div class="facts">
+				${p.temporada ? `<div class="facts">
 					<div class="fact"><span class="label">Temporada</span><span>${sdot(p.temporada)} ${esc(p.temporadaTxt)}</span></div>
 					<div class="fact"><span class="label">Momento</span><span>${esc(p.momento)}</span></div>
 					<div class="fact"><span class="label">Ocasiones</span><span>${esc(p.ocasiones.join(", "))}</span></div>
-				</div>
+				</div>` : ""}
 
 				<div class="links">
 					${p.link ? `<a class="btn" href="${esc(p.link)}" target="_blank" rel="noopener">Ver en ${ref} ${ICON.ext}</a>` : ""}
@@ -293,6 +363,7 @@ function refreshList() {
 }
 let lastRoute = null;
 window.addEventListener("hashchange", () => {
+	OPTAB = "mia"; EDITING = null;
 	const was = lastRoute, p = render(true);
 	lastRoute = p;
 	if (p) window.scrollTo({ top: 0 });
@@ -318,6 +389,18 @@ document.addEventListener("click", (e) => {
 	if (d.untag) { F[d.untag].delete(d.v); return refreshList(); }
 	if (d.unq !== undefined) { Q = ""; $("#q").value = ""; return refreshList(); }
 	if (d.note) { e.preventDefault(); Q = d.note; $("#q").value = Q; location.hash = "#/"; return; }
+	if (d.genlist !== undefined) { if (openPop) { openPop = null; refreshList(); } return openGen(); }
+	if (d.lista) { UI.lista = d.lista; save("mp.ui", UI); return refreshList(); }
+	if (d.optab) { OPTAB = d.optab; EDITING = null; return render(); }
+	if (d.myn) { const p = route(), b = d.v === "si"; setMine(p.id, { [d.myn]: mine(p)[d.myn] === b ? null : b }); return render(); }
+	if (d.fyn) { const b = d.v === "si"; FRDRAFT[d.fyn] = FRDRAFT[d.fyn] === b ? null : b; $$(`[data-fyn="${d.fyn}"]`).forEach((x) => x.setAttribute("aria-pressed", FRDRAFT[d.fyn] === (x.dataset.v === "si"))); return; }
+	if (d.fredit) { EDITING = d.fredit; FRDRAFT = { ...friendOp(route(), d.fredit) }; render(); return $("#fr-nota")?.focus(); }
+	if (d.frcancel !== undefined) { EDITING = null; return render(); }
+	if (d.frsave) {
+		const p = route();
+		AMIGOS[p.id] = { ...(AMIGOS[p.id] || {}), [d.frsave]: { ...FRDRAFT, comentario: $("#fr-com").value.trim(), editado: new Date().toISOString() } };
+		save("mp.amigos", AMIGOS); EDITING = null; toast(`Opinión de ${d.frsave} guardada`); return render();
+	}
 	if (d.estado) { setMine(route().id, { estado: d.estado }); return render(); }
 	if (d.tier) { const p = route(); setMine(p.id, { tier: mine(p).tier === d.tier ? "" : d.tier }); return render(); }
 	if (d.vista) { UI.vista = d.vista; save("mp.ui", UI); syncHeader(); if (!route()) refreshList(); else location.hash = "#/"; return; }
@@ -332,6 +415,7 @@ document.addEventListener("input", (e) => {
 	const t = e.target;
 	if (t.id === "q") { Q = t.value.trim(); if (route()) { location.hash = "#/"; } else { const pos = t.selectionStart; refreshList(); t.focus(); t.setSelectionRange(pos, pos); } }
 	if (t.id === "puntaje") { const v = Number(t.value); $("#puntaje-out").innerHTML = `${fmt(v)}<small> /10</small>`; setMine(route().id, { puntaje: v }); }
+	if (t.id === "fr-nota") { FRDRAFT.nota = Number(t.value); $("#fr-out").innerHTML = `${fmt(FRDRAFT.nota)}<small> /10</small>`; }
 	if (t.id === "opinion") { clearTimeout(opTimer); opTimer = setTimeout(() => { setMine(route().id, { opinion: t.value }); $("#saved").textContent = "Guardado en este navegador"; }, 350); }
 });
 function placePop(btn) {
@@ -359,6 +443,46 @@ function toast(msg) {
 	const t = $("#toast"); t.textContent = msg; t.classList.add("show");
 	clearTimeout(toast.t); toast.t = setTimeout(() => t.classList.remove("show"), 1800);
 }
+
+// ---------- Generar lista en texto ----------
+const GEN_FIELDS = { casa: "Casa", insp: "Inspiración", nota: "Mi nota", estado: "Estado", amigos: "Promedio de amigos", opinion: "Mi opinión" };
+let GEN = Object.assign({ casa: true, insp: true, nota: false, estado: false, amigos: false, opinion: false }, load("mp.gen", {}));
+function inspText(p) {
+	const s = (p.insp || "").trim();
+	if (!s || /^por confirmar/i.test(s)) return "";
+	if (/^original/i.test(s)) return "original";
+	if (p.inspCasa) return `${p.inspCasa} ${s}`.replace(/\s+/g, " ");
+	const m = s.match(/^([^,;]+),\s*([^,;]+)$/);
+	return m ? `${m[2]} ${m[1]}` : s.charAt(0).toLowerCase() + s.slice(1);
+}
+function genText() {
+	const list = sorted(P.filter(matches));
+	return list.map((p, i) => {
+		const m = mine(p);
+		let line = `${i + 1}. ${p.nombre}`;
+		if (GEN.casa) line += ` — ${p.casa}`;
+		const ins = GEN.insp ? inspText(p) : "";
+		if (ins) line += ` (${ins})`;
+		const extra = [];
+		if (GEN.nota && m.puntaje != null) extra.push(`mi nota ${fmt(m.puntaje)}/10`);
+		if (GEN.estado) extra.push(ESTADOS[m.estado].toLowerCase());
+		if (GEN.amigos) { const av = avgFriends(p); if (av != null) extra.push(`amigos ${fmt(av)}/10`); }
+		line += extra.length ? ` · ${extra.join(" · ")}.` : ".";
+		if (GEN.opinion && m.opinion) line += `\n   ${m.opinion}`;
+		return line;
+	}).join("\n");
+}
+function genBody() {
+	const n = sorted(P.filter(matches)).length;
+	return `<div class="opt"><span class="label">Qué incluir</span>
+			<p class="hint">Se arma con los ${n} perfumes que estás viendo, en el mismo orden. Cambiá los filtros o la pestaña para otra lista.</p>
+			<div class="checks"><label class="fcheck"><input type="checkbox" checked disabled> Nombre</label>
+			${Object.entries(GEN_FIELDS).map(([k, l]) => `<label class="fcheck"><input type="checkbox" data-gen="${k}" ${GEN[k] ? "checked" : ""}> ${l}</label>`).join("")}</div></div>
+		<div class="opt"><span class="label">Vista previa</span>
+			<textarea class="op gen-out" id="gen-out" readonly aria-label="Lista generada">${esc(genText())}</textarea>
+			<div class="row"><button class="btn" id="gen-copy">Copiar</button><button class="btn ghost" id="gen-dl">Descargar .txt</button></div></div>`;
+}
+function openGen() { lastFocus = document.activeElement; $("#settings-title").textContent = "Generar lista"; $("#settings-body").innerHTML = genBody(); $("#settings").hidden = false; $("#settings .panel-head button").focus(); }
 
 // ---------- Apariencia ----------
 const ACENTOS = [["Grafito", ""], ["Salvia", "#56735f"], ["Niebla", "#52698a"], ["Arcilla", "#9a5f45"], ["Lila", "#74649a"], ["Oliva", "#686d3c"]];
@@ -392,37 +516,61 @@ function settingsBody() {
 		segOpt("tamano", "Tamaño de tarjetas", [["s", "Chicas"], ["m", "Medianas"], ["l", "Grandes"]]) +
 		`<div class="opt"><span class="label">Tinte al abrir un perfume · <span id="tinte-v">${AP.tinte}%</span></span>
 			<input type="range" min="0" max="60" step="2" value="${AP.tinte}" id="tinte" aria-label="Intensidad del tinte"></div>
+		<div class="opt"><span class="label">Reseñadores</span>
+			<div class="chips">${REV.map((n) => `<span class="tag">${esc(n)}${n === "Lucas" ? "" : ` <button data-unrev="${esc(n)}" aria-label="Quitar a ${esc(n)}">×</button>`}</span>`).join("")}</div>
+			<form class="row" id="rev-form"><input id="rev-new" class="txt" placeholder="Nombre" aria-label="Nombre del reseñador" maxlength="24"><button class="btn ghost">Agregar</button></form></div>
 		<div class="opt"><span class="label">Tus datos</span>
 			<p class="hint">Tus estados, tiers, puntajes, favoritos y opiniones se guardan en este navegador. Bajá una copia de vez en cuando; más adelante los pasamos a una base de datos para verlos en todos lados.</p>
 			<div class="row"><button class="btn ghost" id="export">Descargar copia</button><label class="btn ghost" for="import" style="cursor:pointer">Cargar copia</label><input type="file" id="import" accept="application/json" hidden></div></div>
 		<div class="opt" style="border:0"><button class="link" id="reset-ap">Volver a la apariencia original</button></div>`;
 }
 let lastFocus;
-function openSettings() { lastFocus = document.activeElement; $("#settings-body").innerHTML = settingsBody(); $("#settings").hidden = false; $("#settings .panel-head button").focus(); }
+function openSettings() { lastFocus = document.activeElement; $("#settings-title").textContent = "Apariencia"; $("#settings-body").innerHTML = settingsBody(); $("#settings").hidden = false; $("#settings .panel-head button").focus(); }
 function closeSettings() { $("#settings").hidden = true; lastFocus?.focus(); }
 $("#settings-btn").addEventListener("click", openSettings);
 $("#settings").addEventListener("click", (e) => {
 	if (e.target.closest("[data-close]")) return closeSettings();
 	const b = e.target.closest("[data-ap]");
 	if (b) { AP[b.dataset.ap] = b.dataset.val; applyAp(); if (b.dataset.ap === "frascos") render(); $("#settings-body").innerHTML = settingsBody(); $(`[data-ap="${b.dataset.ap}"][data-val="${CSS.escape(b.dataset.val)}"]`)?.focus(); }
+	const ur = e.target.closest("[data-unrev]");
+	if (ur) { REV = REV.filter((n) => n !== ur.dataset.unrev); save("mp.resenadores", REV); $("#settings-body").innerHTML = settingsBody(); if (route()) render(); }
 	if (e.target.id === "reset-ap") { AP = { tema: "light", frascos: "fotos", fuente: "moderna", bordes: "suave", tamano: "m", acento: "", tinte: 30 }; applyAp(); render(); $("#settings-body").innerHTML = settingsBody(); }
+	if (e.target.id === "gen-copy") {
+		const txt = $("#gen-out").value;
+		const done = () => toast("Lista copiada");
+		navigator.clipboard?.writeText(txt).then(done, () => { $("#gen-out").select(); document.execCommand("copy"); done(); }) ?? ($("#gen-out").select(), document.execCommand("copy"), done());
+	}
+	if (e.target.id === "gen-dl") {
+		const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([$("#gen-out").value + "\n"], { type: "text/plain;charset=utf-8" }));
+		a.download = `perfumes-${(UI.lista === "todos" ? "lista" : UI.lista)}-${new Date().toISOString().slice(0, 10)}.txt`; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+	}
 	if (e.target.id === "export") {
-		const blob = new Blob([JSON.stringify({ version: 1, exportado: new Date().toISOString(), mio: MINE }, null, 2)], { type: "application/json" });
+		const blob = new Blob([JSON.stringify({ version: 2, exportado: new Date().toISOString(), mio: MINE, amigos: AMIGOS, resenadores: REV }, null, 2)], { type: "application/json" });
 		const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = `perfumeria-mis-datos-${new Date().toISOString().slice(0, 10)}.json`; a.click();
 		setTimeout(() => URL.revokeObjectURL(a.href), 1000);
 	}
+});
+$("#settings").addEventListener("submit", (e) => {
+	e.preventDefault();
+	const n = $("#rev-new").value.trim().replace(/\s+/g, " ");
+	if (n && !REV.some((x) => x.toLowerCase() === n.toLowerCase())) { REV.push(n); save("mp.resenadores", REV); if (route()) render(); }
+	$("#settings-body").innerHTML = settingsBody(); $("#rev-new").focus();
 });
 $("#settings").addEventListener("input", (e) => {
 	if (e.target.id === "tinte") { AP.tinte = Number(e.target.value); $("#tinte-v").textContent = AP.tinte + "%"; applyAp(); }
 });
 $("#settings").addEventListener("change", async (e) => {
+	if (e.target.dataset.gen) { GEN[e.target.dataset.gen] = e.target.checked; save("mp.gen", GEN); $("#gen-out").value = genText(); return; }
 	if (e.target.id !== "import" || !e.target.files[0]) return;
 	try {
 		const data = JSON.parse(await e.target.files[0].text());
-		const mio = data.mio || data;
+		const mio = data.mio || (data.version ? {} : data);
 		if (typeof mio !== "object") throw 0;
 		const n = Object.keys(mio).filter((id) => BY.has(id)).length;
-		MINE = { ...MINE, ...mio }; save("mp.mine", MINE); render(); toast(`Copia cargada: ${n} perfumes`);
+		MINE = { ...MINE, ...mio }; save("mp.mine", MINE);
+		if (data.amigos) { AMIGOS = { ...AMIGOS, ...data.amigos }; save("mp.amigos", AMIGOS); }
+		if (Array.isArray(data.resenadores)) { REV = data.resenadores; save("mp.resenadores", REV); }
+		render(); toast(`Copia cargada: ${n} perfumes`);
 	} catch (err) { toast("Ese archivo no parece una copia válida"); }
 });
 $("#theme-btn").addEventListener("click", () => { AP.tema = document.documentElement.dataset.theme === "dark" ? "light" : "dark"; applyAp(); });
