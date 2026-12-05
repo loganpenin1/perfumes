@@ -49,7 +49,10 @@ let MINE = load("mp.mine", {});
 let AMIGOS = load("mp.amigos", {});
 const pendingLocal = () => Object.keys(MINE).length + Object.keys(AMIGOS).length;
 
-function mine(p) {
+// Si tenés decant o frasco, cuenta como probado aunque todavía no tenga opinión
+const conTengo = (m) => (m.tengo ? { ...m, probado: true } : m);
+function mine(p) { return conTengo(mineRaw(p)); }
+function mineRaw(p) {
 	const base = { probado: !!p.probado, tengo: p.tengo || "", tier: p.tier, puntaje: p.puntaje, favorito: p.favorito, opinion: p.opinion,
 		usaria: p.usaria ?? null, recomienda: p.recomienda ?? null, compraria: p.compraria ?? null };
 	const r = dbRow(p.id, "Lucas");
@@ -145,7 +148,7 @@ function addBody(p) {
 function openAdd(p) { lastFocus = document.activeElement; $("#settings-title").textContent = p ? "Editar perfume" : "Agregar perfume"; $("#settings-body").innerHTML = addBody(p); $("#settings").hidden = false; $("#ad-nombre").focus(); }
 async function saveAdd(form) {
 	const v = (id) => $("#" + id).value.trim();
-	const d = { nombre: v("ad-nombre"), casa: v("ad-casa"), insp: v("ad-insp"), grupo: v("ad-grupo"), probado: v("ad-probado") === "si", tengo: v("ad-tengo"),
+	const d = { nombre: v("ad-nombre"), casa: v("ad-casa"), insp: v("ad-insp"), grupo: v("ad-grupo"), probado: v("ad-probado") === "si" || !!v("ad-tengo"), tengo: v("ad-tengo"),
 		salida: v("ad-salida"), corazon: v("ad-corazon"), fondo: v("ad-fondo"), link: v("ad-link"), foto: v("ad-foto"), color: $("#ad-color").value };
 	for (const k of ["link", "foto"]) if (d[k] && !/^https:\/\//i.test(d[k])) { $("#ad-msg").textContent = "Los links tienen que empezar con https://"; return; }
 	if (!d.nombre || !d.casa) return;
@@ -528,7 +531,7 @@ function myBox(p, m, who = "Lucas") {
 	}
 	const lucas = who === "Lucas";
 	return `${lucas ? `<div class="yns">
-			<div class="yn"><span>¿Lo probé?</span><div class="seg">${[["si", "Sí", true], ["no", "No", false]].map(([v, l, b]) => `<button data-probado="${v}" aria-pressed="${m.probado === b}">${l}</button>`).join("")}</div></div>
+			<div class="yn"><span>¿Lo probé?</span><div class="seg">${[["si", "Sí", true], ["no", "No", false]].map(([v, l, b]) => `<button data-probado="${v}" aria-pressed="${m.probado === b}"${!b && m.tengo ? ' disabled title="Si lo tenés, cuenta como probado"' : ""}>${l}</button>`).join("")}</div></div>
 			<div class="yn"><span>¿Lo tengo?</span><div class="seg">${Object.entries(TENGO).map(([v, l]) => `<button data-tengo="${v}" aria-pressed="${(m.tengo || "") === v}">${l}</button>`).join("")}</div></div>
 		</div>` : `<p class="hint">Estás cargando la opinión de <b>${esc(who)}</b>. Cambialo arriba, en “Opinando como”.</p>`}
 		<div class="tiers" role="group" aria-label="${lucas ? "Tier" : "Puntaje"}">
@@ -730,7 +733,7 @@ document.addEventListener("click", (e) => {
 		return;
 	}
 	if (d.probado) { setMine(route().id, { probado: d.probado === "si" }); return render(); }
-	if (d.tengo !== undefined && t.closest(".box")) { setMine(route().id, { tengo: d.tengo }); return render(); }
+	if (d.tengo !== undefined && t.closest(".box")) { setMine(route().id, d.tengo ? { tengo: d.tengo, probado: true } : { tengo: d.tengo }); return render(); }
 	if (d.tier) { const p = route(); setMine(p.id, { tier: mine(p).tier === d.tier ? "" : d.tier }); return render(); }
 	if (d.vista) { UI.vista = d.vista; save("mp.ui", UI); syncHeader(); if (!route()) refreshList(); else location.hash = "#/"; return; }
 });
