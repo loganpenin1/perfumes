@@ -299,3 +299,15 @@ textarea.op:focus { border-color: var(--muted); }
 .fcheck { display: flex; align-items: center; gap: 8px; font-size: 14px; min-height: 32px; }
 .fcheck input { accent-color: var(--accent); width: 16px; height: 16px; }
 .gen-out { min-height: 260px; font-size: 13px; white-space: pre; overflow: auto; font-family: var(--label); }
+
+.auth-btn.on { background: var(--accent); color: var(--accent-fg); border-color: var(--accent); }
+.ro-head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.lf { display: flex; flex-direction: column; gap: 6px; }
+.lf .txt { flex: none; width: 100%; font-size: 16px; }
+[data-admin="no"] .card-fav { display: none; }
+[data-admin="no"] .tfav:not(.on) { visibility: hidden; }
+.fav-btn:disabled { cursor: default; }
+
+.actor { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); }
+.actor select { height: 40px; border: 1px solid var(--accent); border-radius: min(var(--r), 12px); background: var(--surface); color: var(--fg); padding: 0 10px; font-weight: 600; }
+@media (max-width: 640px) { .actor span { display: none; } .actor select { max-width: 92px; } }

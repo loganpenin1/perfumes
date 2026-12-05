@@ -7149,10 +7149,26 @@ window.PERFUMES = [
   "temporadaTxt": "",
   "momento": "",
   "ocasiones": [],
-  "link": "",
-  "piramide": null,
+  "link": "https://arabicparfums.com/en/collections/all/products/victorioso-heroic-maison-alhambra-100ml",
+  "piramide": {
+   "salida": [
+    "Violeta",
+    "Lavanda"
+   ],
+   "corazon": [
+    "Geranio",
+    "Cedro",
+    "Manzanilla"
+   ],
+   "fondo": [
+    "Haba tonka",
+    "Cashmere",
+    "Sándalo"
+   ]
+  },
   "notasPlano": null,
-  "fuente": "Documento",
+  "fuente": "Arabic Parfums",
+  "foto": "https://arabicparfums.com/cdn/shop/files/Photoroom_20250430_092621_1200x1200.jpg?v=1771073141",
   "estado": "probado",
   "tier": "",
   "puntaje": 5,
@@ -7622,10 +7638,27 @@ window.PERFUMES = [
   "temporadaTxt": "",
   "momento": "",
   "ocasiones": [],
-  "link": "",
-  "piramide": null,
+  "link": "https://arabicparfums.com/en/collections/all/products/encode-mountain-maison-alhambra-100ml",
+  "piramide": {
+   "salida": [
+    "Bergamota",
+    "Cítricos",
+    "Hoja de violeta"
+   ],
+   "corazon": [
+    "Lavanda",
+    "Notas acuáticas",
+    "Hierbas aromáticas"
+   ],
+   "fondo": [
+    "Cedro",
+    "Vetiver",
+    "Almizcle"
+   ]
+  },
   "notasPlano": null,
-  "fuente": "Documento",
+  "fuente": "Arabic Parfums",
+  "foto": "https://arabicparfums.com/cdn/shop/files/AntonioBanderasMediterraneo_18_512x512_5a3d4e87-8778-4a0e-ba4d-e1def935a132_1200x1200.webp?v=1771073641",
   "estado": "probado",
   "tier": "",
   "puntaje": 8,
@@ -8534,18 +8567,85 @@ window.PERFUMES = [
   "inspCasa": "",
   "notas": [],
   "notasTxt": "",
-  "acordes": [],
+  "acordes": [
+   {
+    "n": "Ozónico",
+    "v": 100,
+    "c": "#C9FDFB"
+   },
+   {
+    "n": "Acuático",
+    "v": 93,
+    "c": "#63cce2"
+   },
+   {
+    "n": "Cítrico",
+    "v": 82,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Coco",
+    "v": 75,
+    "c": "#f1e8d4"
+   },
+   {
+    "n": "Ámbar",
+    "v": 62,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Dulce",
+    "v": 59,
+    "c": "#ee363b"
+   },
+   {
+    "n": "Frutal",
+    "v": 48,
+    "c": "#FC4B29"
+   },
+   {
+    "n": "Lactónico",
+    "v": 46,
+    "c": "#fbf9f2"
+   },
+   {
+    "n": "Cacao",
+    "v": 45,
+    "c": "#9a3a0d"
+   },
+   {
+    "n": "Vainilla",
+    "v": 45,
+    "c": "#FFFEC0"
+   }
+  ],
   "acordesAprox": false,
-  "color": "#cfcac1",
+  "color": "#C9FDFB",
   "sensacion": "",
   "temporada": null,
   "temporadaTxt": "",
   "momento": "",
   "ocasiones": [],
-  "link": "",
-  "piramide": null,
+  "link": "https://www.fragrantica.com/perfume/French-Avenue/Atlantis-Extrait-113595.html",
+  "piramide": {
+   "salida": [
+    "Naranja",
+    "Mandarina",
+    "Limón"
+   ],
+   "corazon": [
+    "Sandía",
+    "Coco"
+   ],
+   "fondo": [
+    "Ámbar gris",
+    "Cacao",
+    "Madera ambarada"
+   ]
+  },
   "notasPlano": null,
-  "fuente": "Documento",
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.113595.jpg",
   "estado": "probado",
   "tier": "",
   "puntaje": 8,
@@ -11795,18 +11895,76 @@ window.PERFUMES = [
   "inspCasa": "",
   "notas": [],
   "notasTxt": "",
-  "acordes": [],
+  "acordes": [
+   {
+    "n": "Frutal",
+    "v": 100,
+    "c": "#FC4B29"
+   },
+   {
+    "n": "Dulce",
+    "v": 92,
+    "c": "#ee363b"
+   },
+   {
+    "n": "Atalcado",
+    "v": 86,
+    "c": "#EEDDCC"
+   },
+   {
+    "n": "Especiado cálido",
+    "v": 72,
+    "c": "#CC3300"
+   },
+   {
+    "n": "Ámbar",
+    "v": 71,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Amaderado",
+    "v": 65,
+    "c": "#774414"
+   },
+   {
+    "n": "Balsámico",
+    "v": 51,
+    "c": "#ad8359"
+   },
+   {
+    "n": "Frutos secos",
+    "v": 50,
+    "c": "#b4955f"
+   }
+  ],
   "acordesAprox": false,
-  "color": "#cfcac1",
+  "color": "#FC4B29",
   "sensacion": "",
   "temporada": null,
   "temporadaTxt": "",
   "momento": "",
   "ocasiones": [],
-  "link": "",
-  "piramide": null,
+  "link": "https://www.fragrantica.com/perfume/Armaf/King-98725.html",
+  "piramide": {
+   "salida": [
+    "Ciruela mirabel",
+    "Notas frutales"
+   ],
+   "corazon": [
+    "Acorde gourmand",
+    "Castaña",
+    "Especias"
+   ],
+   "fondo": [
+    "Sándalo",
+    "Notas atalcadas",
+    "Ámbar",
+    "Notas balsámicas"
+   ]
+  },
   "notasPlano": null,
-  "fuente": "Documento",
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.98725.jpg",
   "estado": "probado",
   "tier": "",
   "puntaje": null,
@@ -14338,18 +14496,88 @@ window.PERFUMES = [
   "inspCasa": "",
   "notas": [],
   "notasTxt": "",
-  "acordes": [],
+  "acordes": [
+   {
+    "n": "Aromático",
+    "v": 100,
+    "c": "#37a089"
+   },
+   {
+    "n": "Especiado fresco",
+    "v": 98,
+    "c": "#83C928"
+   },
+   {
+    "n": "Amaderado",
+    "v": 82,
+    "c": "#774414"
+   },
+   {
+    "n": "Frutal",
+    "v": 71,
+    "c": "#FC4B29"
+   },
+   {
+    "n": "Fresco",
+    "v": 67,
+    "c": "#9be5ed"
+   },
+   {
+    "n": "Ámbar",
+    "v": 66,
+    "c": "#bc4d10"
+   },
+   {
+    "n": "Cítrico",
+    "v": 62,
+    "c": "#F9FF52"
+   },
+   {
+    "n": "Herbal",
+    "v": 57,
+    "c": "#6CA47F"
+   },
+   {
+    "n": "Verde",
+    "v": 55,
+    "c": "#0E8C1D"
+   },
+   {
+    "n": "Especiado cálido",
+    "v": 45,
+    "c": "#CC3300"
+   }
+  ],
   "acordesAprox": false,
-  "color": "#cfcac1",
+  "color": "#37a089",
   "sensacion": "",
   "temporada": null,
   "temporadaTxt": "",
   "momento": "",
   "ocasiones": [],
-  "link": "",
-  "piramide": null,
+  "link": "https://www.fragrantica.com/perfume/Yves-Saint-Laurent/Y-Eau-de-Parfum-50757.html",
+  "piramide": {
+   "salida": [
+    "Manzana",
+    "Jengibre",
+    "Bergamota"
+   ],
+   "corazon": [
+    "Salvia",
+    "Bayas de enebro",
+    "Geranio"
+   ],
+   "fondo": [
+    "Madera ambarada",
+    "Haba tonka",
+    "Cedro",
+    "Vetiver",
+    "Olíbano"
+   ]
+  },
   "notasPlano": null,
-  "fuente": "Documento",
+  "fuente": "Fragrantica",
+  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.50757.jpg",
   "estado": "probado",
   "tier": "",
   "puntaje": null,

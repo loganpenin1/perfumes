@@ -26,27 +26,115 @@ const LISTAS = { todos: "Todos", "por-probar": "Por probar", probados: "Probados
 const YN = { usaria: "¿Lo usaría?", recomienda: "¿Lo recomendaría?", compraria: "¿Lo compraría?" };
 const PERFIL = Object.fromEntries(PF.map((f) => [f.id, f]));
 
-// ---------- Lo mío (se guarda en este navegador) ----------
+// ---------- Base de datos (Supabase): todos leen, solo el admin escribe ----------
+const SB_URL = "https://nuqgalljucvxjgywgezu.supabase.co";
+const SB_KEY = "sb_publishable_J4mdnXvQEoMASZb709oPlw_Sxi-Gl6b";
+const ADMIN_DOMAIN = "perfumes.app";
+const sb = window.supabase?.createClient ? window.supabase.createClient(SB_URL, SB_KEY) : null;
+const DB = { ok: false, admin: false, email: "", rows: {} }; // rows[perfume][reseñador] = fila
+const dbRow = (id, n) => (DB.rows[id] || {})[n];
+const canEdit = () => DB.admin;
+
+// Lo que había quedado guardado solo en este navegador (antes de la base). Se puede subir desde Apariencia.
 let MINE = load("mp.mine", {});
-const mine = (p) => ({ estado: p.estado, tier: p.tier, puntaje: p.puntaje, favorito: p.favorito, opinion: p.opinion,
-	usaria: p.usaria ?? null, recomienda: p.recomienda ?? null, compraria: p.compraria ?? null, ...(MINE[p.id] || {}) });
+let AMIGOS = load("mp.amigos", {});
+const pendingLocal = () => Object.keys(MINE).length + Object.keys(AMIGOS).length;
+
+function mine(p) {
+	const base = { estado: p.estado, tier: p.tier, puntaje: p.puntaje, favorito: p.favorito, opinion: p.opinion,
+		usaria: p.usaria ?? null, recomienda: p.recomienda ?? null, compraria: p.compraria ?? null };
+	const r = dbRow(p.id, "Lucas");
+	if (r) return { ...base, estado: r.estado ?? base.estado, tier: r.tier ?? base.tier, puntaje: r.nota != null ? Number(r.nota) : null,
+		favorito: !!r.favorito, opinion: r.comentario ?? "", usaria: r.usaria, recomienda: r.recomienda, compraria: r.compraria };
+	if (!DB.ok) return { ...base, ...(MINE[p.id] || {}) };
+	return base;
+}
 
 // ---------- Opiniones de amigos ----------
 const REV_DEFAULT = ["Lucas", "Diego", "Marce", "Romi", "Franco", "Belu"];
-let REV = load("mp.resenadores", REV_DEFAULT);
-let AMIGOS = load("mp.amigos", {});
+let REV = REV_DEFAULT.slice();
 const friends = () => REV.filter((n) => n !== "Lucas");
-const friendOp = (p, n) => ({ ...((p.resenas || {})[n] || {}), ...((AMIGOS[p.id] || {})[n] || {}) });
-const hasOp = (o) => o && (o.nota != null || o.comentario || o.usaria != null || o.recomienda != null);
+function friendOp(p, n) {
+	const base = (p.resenas || {})[n] || {}, r = dbRow(p.id, n);
+	if (r) return { nota: r.nota != null ? Number(r.nota) : null, usaria: r.usaria, recomienda: r.recomienda, compraria: r.compraria, favorito: !!r.favorito, destacado: !!r.destacado, comentario: r.comentario || "" };
+	return DB.ok ? base : { ...base, ...((AMIGOS[p.id] || {})[n] || {}) };
+}
+const hasOp = (o) => o && (o.nota != null || o.comentario || o.usaria != null || o.recomienda != null || o.favorito);
 function friendOps(p) { const o = {}; for (const n of friends()) { const v = friendOp(p, n); if (hasOp(v)) o[n] = v; } return o; }
 function avgFriends(p) {
 	const v = Object.values(friendOps(p)).map((x) => x.nota).filter((x) => x != null);
 	return v.length ? Math.round((v.reduce((s, x) => s + x, 0) / v.length) * 10) / 10 : null;
 }
 let OPTAB = "mia", EDITING = null, FRDRAFT = {};
-function setMine(id, patch) {
-	MINE[id] = { ...(MINE[id] || {}), ...patch, editado: new Date().toISOString() };
-	save("mp.mine", MINE);
+
+// ---------- A nombre de quién se opina (solo admin) ----------
+let ACTOR = load("mp.actor", "Lucas");
+const actor = () => (canEdit() && REV.includes(ACTOR) ? ACTOR : "Lucas");
+function opOf(p, n) {
+	if (n === "Lucas") return mine(p);
+	const o = friendOp(p, n);
+	return { estado: mine(p).estado, tier: "", puntaje: o.nota ?? null, favorito: !!o.favorito, opinion: o.comentario || "",
+		usaria: o.usaria ?? null, recomienda: o.recomienda ?? null, compraria: o.compraria ?? null, destacado: !!o.destacado };
+}
+function setOp(p, n, patch, wait = 0) {
+	if (n === "Lucas") return setMine(p.id, patch, wait);
+	if (!canEdit()) { toast("Ingresá como admin para editar"); return false; }
+	const o = { ...opOf(p, n), ...patch };
+	const fields = { nota: o.puntaje ?? null, usaria: o.usaria ?? null, recomienda: o.recomienda ?? null, compraria: o.compraria ?? null,
+		favorito: !!o.favorito, destacado: !!o.destacado, comentario: o.opinion || null };
+	(DB.rows[p.id] ||= {})[n] = { ...(dbRow(p.id, n) || {}), perfume_id: p.id, resenador: n, ...fields };
+	const k = p.id + "|" + n;
+	clearTimeout(saveTimers[k]);
+	saveTimers[k] = setTimeout(async () => { const ok = await dbSave(p.id, n, fields); const s = $("#saved"); if (s && ok) s.textContent = "Guardado"; }, wait);
+	return true;
+}
+
+async function dbLoad() {
+	if (!sb) return;
+	try {
+		const [rv, op] = await Promise.all([
+			sb.from("resenadores").select("nombre,orden").order("orden").order("creado"),
+			sb.from("opiniones").select("*").range(0, 9999),
+		]);
+		if (rv.error || op.error) throw rv.error || op.error;
+		if (rv.data.length) REV = rv.data.map((x) => x.nombre);
+		DB.rows = {};
+		for (const r of op.data) (DB.rows[r.perfume_id] ||= {})[r.resenador] = r;
+		DB.ok = true;
+	} catch (err) { console.warn("No pude leer la base", err); }
+}
+async function dbSession() {
+	if (!sb) return;
+	const { data } = await sb.auth.getSession();
+	const u = data.session?.user;
+	DB.email = u?.email || "";
+	DB.admin = false;
+	if (u) { const { data: a } = await sb.from("admins").select("user_id").eq("user_id", u.id).maybeSingle(); DB.admin = !!a; }
+	document.documentElement.dataset.admin = DB.admin ? "si" : "no";
+	syncAuthBtn();
+}
+async function dbSave(perfume, n, fields) {
+	if (!canEdit()) { toast("Ingresá como admin para editar"); return false; }
+	const prev = dbRow(perfume, n);
+	const rec = { perfume_id: perfume, resenador: n, ...fields };
+	(DB.rows[perfume] ||= {})[n] = { ...(prev || {}), ...rec };
+	const { error } = await sb.from("opiniones").upsert(rec, { onConflict: "perfume_id,resenador" });
+	if (error) { if (prev) DB.rows[perfume][n] = prev; else delete DB.rows[perfume][n]; toast("No se pudo guardar: " + error.message); return false; }
+	return true;
+}
+const mineRow = (m) => ({ estado: m.estado, tier: m.tier || "", nota: m.puntaje, favorito: !!m.favorito, comentario: m.opinion || null,
+	usaria: m.usaria ?? null, recomienda: m.recomienda ?? null, compraria: m.compraria ?? null });
+const saveTimers = {};
+function setMine(id, patch, wait = 0) {
+	if (!canEdit()) { toast("Ingresá como admin para editar"); return false; }
+	const m = { ...mine(BY.get(id)), ...patch };
+	(DB.rows[id] ||= {}).Lucas = { ...(dbRow(id, "Lucas") || {}), perfume_id: id, resenador: "Lucas", ...mineRow(m) };
+	clearTimeout(saveTimers[id]);
+	saveTimers[id] = setTimeout(async () => {
+		const ok = await dbSave(id, "Lucas", mineRow(mine(BY.get(id))));
+		const s = $("#saved"); if (s && ok) s.textContent = "Guardado";
+	}, wait);
+	return true;
 }
 
 // ---------- Estado de la pantalla ----------
@@ -99,7 +187,7 @@ function matches(p) {
 	if (F.estado.size && !F.estado.has(m.estado)) return false;
 	if (F.tier.size && !F.tier.has(m.tier || "sin")) return false;
 	if (F.casa.size && !F.casa.has(p.casa)) return false;
-	if (F.fav && !m.favorito) return false;
+	if (F.fav && !opOf(p, actor()).favorito) return false;
 	if (Q) {
 		const hay = norm([p.nombre, p.casa, p.insp, p.inspCasa, p.notas.join(" "), allNotes(p).join(" "), PERFIL[p.perfil].name, p.ocasiones.join(" "),
 			p.acordes.map((a) => a.n).join(" "), m.opinion].join(" "));
@@ -183,7 +271,7 @@ function card(p) {
 	return `<article class="card" style="${vars(p)}">
 		<a class="tile${showPhoto(p) ? " photo" : ""}" href="#/p/${p.id}" aria-label="${esc(p.nombre)}, ${esc(p.casa)}">${visual(p)}</a>
 		${m.tier ? `<span class="badge" aria-label="Tier ${m.tier}">${m.tier}</span>` : ""}
-		${favBtn(p, m, "card-fav")}
+		${favBtn(p, opOf(p, actor()), "card-fav")}
 		<a class="card-txt" href="#/p/${p.id}" tabindex="-1">
 			<span class="card-casa">${esc(p.casa)}</span>
 			<span class="card-name">${esc(p.nombre)}</span>
@@ -203,7 +291,7 @@ function row(p) {
 		<span class="meta">${ESTADOS[m.estado]}</span>
 		<span class="tmono">${m.tier || "—"}</span>
 		<span class="tmono">${fmt(m.puntaje)}</span>
-		${favBtn(p, m, "tfav")}
+		${favBtn(p, opOf(p, actor()), "tfav")}
 	</a>`;
 }
 function groups(list) {
@@ -226,7 +314,7 @@ function listBody(list) {
 function listView() {
 	const list = sorted(P.filter(matches));
 	const cnt = (fn) => P.filter((p) => fn(mine(p))).length;
-	const porProbar = cnt((m) => m.estado === "por-probar"), probados = P.length - porProbar, tengo = cnt((m) => ["decant", "frasco"].includes(m.estado)), favs = cnt((m) => m.favorito);
+	const porProbar = cnt((m) => m.estado === "por-probar"), probados = P.length - porProbar, tengo = cnt((m) => ["decant", "frasco"].includes(m.estado)), favs = P.filter((p) => opOf(p, actor()).favorito).length;
 	return `<div class="head">
 			<div><h1>${UI.lista === "todos" ? "Perfumes" : LISTAS[UI.lista]}</h1>
 			<p>${list.length} perfumes · ${porProbar} por probar · ${probados} probados · ${tengo} en mi colección · ${favs} favoritos</p></div>
@@ -240,17 +328,26 @@ function listView() {
 
 // ---------- Ficha: opiniones ----------
 const ynBtns = (key, val, attr) => `<div class="yn"><span>${YN[key]}</span><div class="seg">${[["si", "Sí", true], ["no", "No", false]].map(([v, l, b]) => `<button ${attr}="${key}" data-v="${v}" aria-pressed="${val === b}">${l}</button>`).join("")}</div></div>`;
-function myBox(p, m) {
-	return `<div class="chips" role="group" aria-label="Estado">${Object.entries(ESTADOS).map(([k, v]) => `<button class="chip" data-estado="${k}" aria-pressed="${m.estado === k}">${v}</button>`).join("")}</div>
-		<div class="tiers" role="group" aria-label="Tier">
-			${TIERS.map((t) => `<button class="tier" data-tier="${t}" aria-pressed="${m.tier === t}" aria-label="Tier ${t}">${t}</button>`).join("")}
+function myBox(p, m, who = "Lucas") {
+	if (!canEdit()) {
+		const yn = Object.keys(YN).filter((k) => m[k] != null).map((k) => `<span class="tag">${{ usaria: m[k] ? "Lo usaría" : "No lo usaría", recomienda: m[k] ? "Lo recomiendo" : "No lo recomiendo", compraria: m[k] ? "Lo compraría" : "No lo compraría" }[k]}</span>`).join("");
+		return `<div class="ro-head"><span class="tag">${ESTADOS[m.estado]}</span>${m.tier ? `<span class="tag">Tier ${m.tier}</span>` : ""}
+				<span class="fr-score">${m.puntaje == null ? "–" : fmt(m.puntaje)}<small>/10</small></span></div>
+			${yn ? `<div class="fr-tags">${yn}</div>` : ""}
+			${m.opinion ? `<p class="fr-com">${esc(m.opinion)}</p>` : `<p class="hint">Todavía sin opinión.</p>`}
+			<p class="hint">Solo lectura. <button class="link" data-login>Ingresar para editar</button></p>`;
+	}
+	const lucas = who === "Lucas";
+	return `${lucas ? `<div class="chips" role="group" aria-label="Estado">${Object.entries(ESTADOS).map(([k, v]) => `<button class="chip" data-estado="${k}" aria-pressed="${m.estado === k}">${v}</button>`).join("")}</div>` : `<p class="hint">Estás cargando la opinión de <b>${esc(who)}</b>. Cambialo arriba, en “Opinando como”.</p>`}
+		<div class="tiers" role="group" aria-label="${lucas ? "Tier" : "Puntaje"}">
+			${lucas ? TIERS.map((t) => `<button class="tier" data-tier="${t}" aria-pressed="${m.tier === t}" aria-label="Tier ${t}">${t}</button>`).join("") : ""}
 			<div class="score"><label for="puntaje" class="hint">Puntaje</label>
 				<input type="range" id="puntaje" min="0" max="10" step="0.5" value="${m.puntaje ?? 5}">
 				<output id="puntaje-out">${m.puntaje == null ? '<span style="color:var(--muted)">–</span>' : fmt(m.puntaje)}<small> /10</small></output></div>
 		</div>
 		<div class="yns">${Object.keys(YN).map((k) => ynBtns(k, m[k], "data-myn")).join("")}</div>
-		<textarea class="op" id="opinion" placeholder="Escribí tu opinión: cómo te quedó, proyección, duración, si lo comprarías…" aria-label="Mi opinión">${esc(m.opinion)}</textarea>
-		<span class="hint" id="saved">${MINE[p.id]?.editado ? "Guardado en este navegador" : "Se guarda solo, en este navegador"}</span>`;
+		<textarea class="op" id="opinion" placeholder="${lucas ? "Escribí tu opinión: cómo te quedó, proyección, duración, si lo comprarías…" : "Qué le pareció a " + esc(who) + "…"}" aria-label="Opinión">${esc(m.opinion)}</textarea>
+		<span class="hint" id="saved">Se guarda solo, en la base de datos</span>`;
 }
 function friendsBox(p) {
 	const av = avgFriends(p);
@@ -263,25 +360,25 @@ function friendsBox(p) {
 			<textarea class="op" id="fr-com" placeholder="Qué le pareció a ${esc(n)}…">${esc(o.comentario || "")}</textarea>
 			<div class="row"><button class="btn" data-frsave="${esc(n)}">Guardar</button><button class="btn ghost" data-frcancel>Cancelar</button></div>
 		</div>`;
-		if (!hasOp(o)) return `<div class="fr empty-fr"><b>${esc(n)}</b><span class="hint">Sin opinión</span><button class="link" data-fredit="${esc(n)}">Agregar</button></div>`;
+		if (!hasOp(o)) return `<div class="fr empty-fr"><b>${esc(n)}</b><span class="hint">Sin opinión</span>${canEdit() ? `<button class="link" data-fredit="${esc(n)}">Agregar</button>` : ""}</div>`;
 		return `<div class="fr">
-			<div class="fr-head"><b>${esc(n)}</b>${o.destacado ? `<span class="star" title="Destacado">★</span>` : ""}<span class="fr-score">${o.nota == null ? "–" : fmt(o.nota)}<small>/10</small></span></div>
+			<div class="fr-head"><b>${esc(n)}</b>${o.destacado ? `<span class="star" title="Destacado">★</span>` : ""}${o.favorito ? `<span class="star" title="Favorito">♥</span>` : ""}<span class="fr-score">${o.nota == null ? "–" : fmt(o.nota)}<small>/10</small></span></div>
 			<div class="fr-tags">${o.usaria != null ? `<span class="tag">${o.usaria ? "Lo usaría" : "No lo usaría"}</span>` : ""}${o.recomienda != null ? `<span class="tag">${o.recomienda ? "Lo recomienda" : "No lo recomienda"}</span>` : ""}</div>
 			${o.comentario ? `<p class="fr-com">${esc(o.comentario)}</p>` : ""}
-			<button class="link" data-fredit="${esc(n)}">Editar</button>
+			${canEdit() ? `<button class="link" data-fredit="${esc(n)}">Editar</button>` : ""}
 		</div>`;
 	}).join("");
 	return `${av != null ? `<p class="fr-avg">Promedio de amigos <b>${fmt(av)}</b><small>/10</small></p>` : ""}
 		<div class="frs">${rows}</div>
-		<p class="hint">Por ahora lo que cargues acá se guarda en este navegador. Para que cada uno cargue su opinión desde su celu falta conectar la base de datos. Los reseñadores se editan en Apariencia.</p>`;
+		<p class="hint">${canEdit() ? "Estás como admin: podés cargar o corregir la opinión de cualquiera. Los reseñadores se editan en Apariencia." : `Para cargar opiniones, <button class="link" data-login>ingresá como admin</button>.`}</p>`;
 }
 
 // ---------- Ficha ----------
 function pdpView(p) {
-	const m = mine(p), f = PERFIL[p.perfil];
+	const m = mine(p), f = PERFIL[p.perfil], who = actor(), mo = opOf(p, who);
 	const i = P.indexOf(p), prev = P[(i - 1 + P.length) % P.length], next = P[(i + 1) % P.length];
 	const insp = /^por confirmar/i.test(p.insp) ? "Inspiración por confirmar" : /^(original|sin |comparado|perfil|estilo|entre|versiones|perfil)/i.test(p.insp) ? p.insp : `Inspirado en ${p.insp}`;
-	const ref = p.link ? (p.link.includes("parfumo") ? "Parfumo" : p.link.includes("fragrantica") ? "Fragrantica" : "Ficha oficial") : "";
+	const ref = p.link ? (p.link.includes("parfumo") ? "Parfumo" : p.link.includes("fragrantica") ? "Fragrantica" : "la tienda") : "";
 	return `<nav class="pdp-nav" aria-label="Navegación de la ficha">
 			<a href="#/" data-back>← Volver a la lista</a>
 			<div class="pdp-step"><a href="#/p/${prev.id}" aria-label="Anterior: ${esc(prev.nombre)}">${ICON.left}</a><span>${i + 1} / ${P.length}</span><a href="#/p/${next.id}" aria-label="Siguiente: ${esc(next.nombre)}">${ICON.right}</a></div>
@@ -299,12 +396,12 @@ function pdpView(p) {
 				<section class="box" aria-label="Opiniones">
 					<div class="box-head">
 						<div class="seg op-tabs" role="tablist" aria-label="Opiniones">
-							<button role="tab" data-optab="mia" aria-pressed="${OPTAB === "mia"}" aria-selected="${OPTAB === "mia"}">Mi opinión</button>
+							<button role="tab" data-optab="mia" aria-pressed="${OPTAB === "mia"}" aria-selected="${OPTAB === "mia"}">${who === "Lucas" ? "Mi opinión" : "Opinión de " + esc(who)}</button>
 							<button role="tab" data-optab="amigos" aria-pressed="${OPTAB === "amigos"}" aria-selected="${OPTAB === "amigos"}">Amigos${Object.keys(friendOps(p)).length ? ` · ${Object.keys(friendOps(p)).length}` : ""}</button>
 						</div>
-						<button class="fav-btn${m.favorito ? " on" : ""}" data-fav="${p.id}" aria-pressed="${m.favorito}">${ICON.heart}Favorito</button>
+						<button class="fav-btn${mo.favorito ? " on" : ""}" data-fav="${p.id}" aria-pressed="${mo.favorito}"${canEdit() ? "" : " disabled"}>${ICON.heart}${who === "Lucas" ? "Favorito" : "Favorito de " + esc(who)}</button>
 					</div>
-					${OPTAB === "mia" ? myBox(p, m) : friendsBox(p)}
+					${OPTAB === "mia" ? myBox(p, mo, who) : friendsBox(p)}
 				</section>
 
 				${p.acordes.length ? `<section class="sec"><span class="label">Acordes principales <span class="src">${p.acordesAprox ? "aproximados, según las notas" : "según Fragrantica"}</span></span>
@@ -378,8 +475,8 @@ document.addEventListener("click", (e) => {
 	if (t.closest("a.tile, a.card-txt, a.trow") && !d.fav) listScroll = window.scrollY;
 	if (d.fav) {
 		e.preventDefault(); e.stopPropagation();
-		const p = BY.get(d.fav), on = !mine(p).favorito;
-		setMine(p.id, { favorito: on }); toast(on ? "Agregado a favoritos" : "Quitado de favoritos");
+		const p = BY.get(d.fav), who = actor(), on = !opOf(p, who).favorito;
+		if (setOp(p, who, { favorito: on })) toast(`${on ? "Agregado a" : "Quitado de"} favoritos${who === "Lucas" ? "" : " de " + who}`);
 		return route() ? render() : refreshList();
 	}
 	if (d.pop) { openPop = openPop === d.pop ? null : d.pop; refreshList(); placePop($(`[data-pop="${d.pop}"]`)); $("#pop input")?.focus({ preventScroll: true }); return; }
@@ -392,14 +489,17 @@ document.addEventListener("click", (e) => {
 	if (d.genlist !== undefined) { if (openPop) { openPop = null; refreshList(); } return openGen(); }
 	if (d.lista) { UI.lista = d.lista; save("mp.ui", UI); return refreshList(); }
 	if (d.optab) { OPTAB = d.optab; EDITING = null; return render(); }
-	if (d.myn) { const p = route(), b = d.v === "si"; setMine(p.id, { [d.myn]: mine(p)[d.myn] === b ? null : b }); return render(); }
+	if (d.myn) { const p = route(), w = actor(), b = d.v === "si"; setOp(p, w, { [d.myn]: opOf(p, w)[d.myn] === b ? null : b }); return render(); }
 	if (d.fyn) { const b = d.v === "si"; FRDRAFT[d.fyn] = FRDRAFT[d.fyn] === b ? null : b; $$(`[data-fyn="${d.fyn}"]`).forEach((x) => x.setAttribute("aria-pressed", FRDRAFT[d.fyn] === (x.dataset.v === "si"))); return; }
+	if (d.login !== undefined) return openLogin();
 	if (d.fredit) { EDITING = d.fredit; FRDRAFT = { ...friendOp(route(), d.fredit) }; render(); return $("#fr-nota")?.focus(); }
 	if (d.frcancel !== undefined) { EDITING = null; return render(); }
 	if (d.frsave) {
 		const p = route();
-		AMIGOS[p.id] = { ...(AMIGOS[p.id] || {}), [d.frsave]: { ...FRDRAFT, comentario: $("#fr-com").value.trim(), editado: new Date().toISOString() } };
-		save("mp.amigos", AMIGOS); EDITING = null; toast(`Opinión de ${d.frsave} guardada`); return render();
+		const n = d.frsave, o = { ...FRDRAFT, comentario: $("#fr-com").value.trim() };
+		dbSave(p.id, n, { nota: o.nota ?? null, usaria: o.usaria ?? null, recomienda: o.recomienda ?? null, destacado: !!o.destacado, comentario: o.comentario || null })
+			.then((ok) => { if (ok) { EDITING = null; toast(`Opinión de ${n} guardada`); } render(); });
+		return;
 	}
 	if (d.estado) { setMine(route().id, { estado: d.estado }); return render(); }
 	if (d.tier) { const p = route(); setMine(p.id, { tier: mine(p).tier === d.tier ? "" : d.tier }); return render(); }
@@ -414,9 +514,9 @@ let opTimer;
 document.addEventListener("input", (e) => {
 	const t = e.target;
 	if (t.id === "q") { Q = t.value.trim(); if (route()) { location.hash = "#/"; } else { const pos = t.selectionStart; refreshList(); t.focus(); t.setSelectionRange(pos, pos); } }
-	if (t.id === "puntaje") { const v = Number(t.value); $("#puntaje-out").innerHTML = `${fmt(v)}<small> /10</small>`; setMine(route().id, { puntaje: v }); }
+	if (t.id === "puntaje") { const v = Number(t.value); $("#puntaje-out").innerHTML = `${fmt(v)}<small> /10</small>`; setOp(route(), actor(), { puntaje: v }, 700); }
 	if (t.id === "fr-nota") { FRDRAFT.nota = Number(t.value); $("#fr-out").innerHTML = `${fmt(FRDRAFT.nota)}<small> /10</small>`; }
-	if (t.id === "opinion") { clearTimeout(opTimer); opTimer = setTimeout(() => { setMine(route().id, { opinion: t.value }); $("#saved").textContent = "Guardado en este navegador"; }, 350); }
+	if (t.id === "opinion") { clearTimeout(opTimer); $("#saved").textContent = "Guardando…"; setOp(route(), actor(), { opinion: t.value }, 800); }
 });
 function placePop(btn) {
 	const pop = $("#pop"); if (!pop || !btn) return;
@@ -451,7 +551,10 @@ function inspText(p) {
 	const s = (p.insp || "").trim();
 	if (!s || /^por confirmar/i.test(s)) return "";
 	if (/^original/i.test(s)) return "original";
-	if (p.inspCasa) return `${p.inspCasa} ${s}`.replace(/\s+/g, " ");
+	if (p.inspCasa) {
+		const c = p.inspCasa.split(";")[0].trim(), m = s.match(/^(comparado con(?: el perfil)?|perfil)\s+(.*)$/i);
+		return (m ? `${m[1].toLowerCase()} ${c} ${m[2]}` : `${c} ${s}`).replace(/\s+/g, " ");
+	}
 	const m = s.match(/^([^,;]+),\s*([^,;]+)$/);
 	return m ? `${m[2]} ${m[1]}` : s.charAt(0).toLowerCase() + s.slice(1);
 }
@@ -517,24 +620,94 @@ function settingsBody() {
 		`<div class="opt"><span class="label">Tinte al abrir un perfume · <span id="tinte-v">${AP.tinte}%</span></span>
 			<input type="range" min="0" max="60" step="2" value="${AP.tinte}" id="tinte" aria-label="Intensidad del tinte"></div>
 		<div class="opt"><span class="label">Reseñadores</span>
-			<div class="chips">${REV.map((n) => `<span class="tag">${esc(n)}${n === "Lucas" ? "" : ` <button data-unrev="${esc(n)}" aria-label="Quitar a ${esc(n)}">×</button>`}</span>`).join("")}</div>
-			<form class="row" id="rev-form"><input id="rev-new" class="txt" placeholder="Nombre" aria-label="Nombre del reseñador" maxlength="24"><button class="btn ghost">Agregar</button></form></div>
+			<div class="chips">${REV.map((n) => `<span class="tag">${esc(n)}${n === "Lucas" || !canEdit() ? "" : ` <button data-unrev="${esc(n)}" aria-label="Quitar a ${esc(n)}">${CONFIRM_REV === n ? "¿Borrar sus opiniones? Tocá de nuevo" : "×"}</button>`}</span>`).join("")}</div>
+			${canEdit() ? `<form class="row" id="rev-form"><input id="rev-new" class="txt" placeholder="Nombre" aria-label="Nombre del reseñador" maxlength="24"><button class="btn ghost">Agregar</button></form>` : `<p class="hint">Para sumar o quitar reseñadores, <button class="link" data-login>ingresá como admin</button>.</p>`}</div>
+		${canEdit() && pendingLocal() ? `<div class="opt"><span class="label">Datos de este navegador</span>
+			<p class="hint">Hay cambios que hiciste antes de que existiera la base (en ${pendingLocal()} perfumes). Subilos para que queden para siempre y se vean en todos lados.</p>
+			<div class="row"><button class="btn" id="up-local">Subir a la base</button></div></div>` : ""}
 		<div class="opt"><span class="label">Tus datos</span>
 			<p class="hint">Tus estados, tiers, puntajes, favoritos y opiniones se guardan en este navegador. Bajá una copia de vez en cuando; más adelante los pasamos a una base de datos para verlos en todos lados.</p>
 			<div class="row"><button class="btn ghost" id="export">Descargar copia</button><label class="btn ghost" for="import" style="cursor:pointer">Cargar copia</label><input type="file" id="import" accept="application/json" hidden></div></div>
 		<div class="opt" style="border:0"><button class="link" id="reset-ap">Volver a la apariencia original</button></div>`;
 }
-let lastFocus;
+let lastFocus, CONFIRM_REV = null;
+
+// ---------- Ingresar (cuenta de admin) ----------
+function loginBody() {
+	if (DB.admin) return `<div class="opt"><span class="label">Sesión</span><p>Estás como <b>admin</b>${DB.email ? ` (${esc(DB.email.replace("@" + ADMIN_DOMAIN, ""))})` : ""}. Podés editar todo.</p>
+		<div class="row"><button class="btn ghost" id="logout">Salir</button></div></div>`;
+	if (DB.email) return `<div class="opt"><p>Entraste como ${esc(DB.email)}, pero esa cuenta no tiene permiso de admin.</p><div class="row"><button class="btn ghost" id="logout">Salir</button></div></div>`;
+	return `<form class="opt" id="login-form">
+		<p class="hint">Cualquiera puede mirar. Para cargar o cambiar opiniones hace falta la cuenta de admin.</p>
+		<label class="lf"><span class="label">Usuario</span><input class="txt" id="lg-user" autocomplete="username" autocapitalize="off" required></label>
+		<label class="lf"><span class="label">Contraseña</span><input class="txt" id="lg-pass" type="password" autocomplete="current-password" required></label>
+		<p class="hint" id="lg-msg" role="alert"></p>
+		<div class="row"><button class="btn">Ingresar</button></div></form>`;
+}
+function openLogin() {
+	lastFocus = document.activeElement; $("#settings-title").textContent = DB.admin ? "Cuenta" : "Ingresar";
+	$("#settings-body").innerHTML = sb ? loginBody() : `<p class="hint">No se pudo conectar con la base de datos. Revisá la conexión y recargá.</p>`;
+	$("#settings").hidden = false; ($("#lg-user") || $("#settings .panel-head button")).focus();
+}
+async function doLogin() {
+	const u = $("#lg-user").value.trim().toLowerCase(), pw = $("#lg-pass").value;
+	const email = u.includes("@") ? u : `${u}@${ADMIN_DOMAIN}`;
+	$("#lg-msg").textContent = "Entrando…";
+	const { error } = await sb.auth.signInWithPassword({ email, password: pw });
+	if (error) { $("#lg-msg").textContent = "Usuario o contraseña incorrectos."; return; }
+	await dbSession(); await dbLoad(); syncAuthBtn();
+	$("#settings-body").innerHTML = loginBody(); render();
+	toast(DB.admin ? "Listo, estás como admin" : "Esa cuenta no es admin");
+}
+async function uploadLocal() {
+	const btn = $("#up-local"); btn.disabled = true; btn.textContent = "Subiendo…";
+	const recs = [];
+	for (const [id, ch] of Object.entries(MINE)) { const p = BY.get(id); if (p) recs.push({ perfume_id: id, resenador: "Lucas", ...mineRow({ ...mine(p), ...ch }) }); }
+	for (const [id, byN] of Object.entries(AMIGOS)) for (const [n, o] of Object.entries(byN)) {
+		const p = BY.get(id); if (!p || !REV.includes(n)) continue;
+		const f = { ...friendOp(p, n), ...o };
+		recs.push({ perfume_id: id, resenador: n, nota: f.nota ?? null, usaria: f.usaria ?? null, recomienda: f.recomienda ?? null, destacado: !!f.destacado, comentario: f.comentario || null });
+	}
+	const { error } = recs.length ? await sb.from("opiniones").upsert(recs, { onConflict: "perfume_id,resenador" }) : {};
+	if (error) { btn.disabled = false; btn.textContent = "Subir a la base"; return toast("No se pudo subir: " + error.message); }
+	MINE = {}; AMIGOS = {}; save("mp.mine", MINE); save("mp.amigos", AMIGOS);
+	await dbLoad(); toast(`Subidos ${recs.length} cambios`); $("#settings-body").innerHTML = settingsBody(); render();
+}
+function syncAuthBtn() {
+	const w = $("#actor-wrap");
+	if (w) {
+		w.hidden = !DB.admin;
+		$("#actor").innerHTML = REV.map((n) => `<option value="${esc(n)}" ${n === actor() ? "selected" : ""}>${esc(n)}</option>`).join("");
+	}
+	const b = $("#auth-btn"); if (!b) return;
+	b.classList.toggle("on", DB.admin);
+	b.setAttribute("aria-label", DB.admin ? "Cuenta de admin (sesión iniciada)" : "Ingresar como admin");
+	b.title = DB.admin ? "Admin" : "Ingresar";
+}
 function openSettings() { lastFocus = document.activeElement; $("#settings-title").textContent = "Apariencia"; $("#settings-body").innerHTML = settingsBody(); $("#settings").hidden = false; $("#settings .panel-head button").focus(); }
 function closeSettings() { $("#settings").hidden = true; lastFocus?.focus(); }
 $("#settings-btn").addEventListener("click", openSettings);
+$("#auth-btn").addEventListener("click", openLogin);
+$("#actor").addEventListener("change", (e) => { ACTOR = e.target.value; save("mp.actor", ACTOR); EDITING = null; render(); toast(`Ahora opinás como ${ACTOR}`); });
 $("#settings").addEventListener("click", (e) => {
 	if (e.target.closest("[data-close]")) return closeSettings();
 	const b = e.target.closest("[data-ap]");
 	if (b) { AP[b.dataset.ap] = b.dataset.val; applyAp(); if (b.dataset.ap === "frascos") render(); $("#settings-body").innerHTML = settingsBody(); $(`[data-ap="${b.dataset.ap}"][data-val="${CSS.escape(b.dataset.val)}"]`)?.focus(); }
 	const ur = e.target.closest("[data-unrev]");
-	if (ur) { REV = REV.filter((n) => n !== ur.dataset.unrev); save("mp.resenadores", REV); $("#settings-body").innerHTML = settingsBody(); if (route()) render(); }
+	if (ur) {
+		const n = ur.dataset.unrev;
+		if (CONFIRM_REV !== n) { CONFIRM_REV = n; $("#settings-body").innerHTML = settingsBody(); return; }
+		CONFIRM_REV = null;
+		sb.from("resenadores").delete().eq("nombre", n).then(({ error }) => {
+			if (error) return toast("No se pudo quitar: " + error.message);
+			REV = REV.filter((x) => x !== n); for (const id in DB.rows) delete DB.rows[id][n];
+			toast(`${n} ya no es reseñador`); $("#settings-body").innerHTML = settingsBody(); if (route()) render();
+		});
+		return;
+	}
+	if (e.target.id === "up-local") { uploadLocal(); return; }
 	if (e.target.id === "reset-ap") { AP = { tema: "light", frascos: "fotos", fuente: "moderna", bordes: "suave", tamano: "m", acento: "", tinte: 30 }; applyAp(); render(); $("#settings-body").innerHTML = settingsBody(); }
+	if (e.target.id === "logout") { sb.auth.signOut().then(async () => { await dbSession(); $("#settings-body").innerHTML = loginBody(); render(); toast("Sesión cerrada"); }); return; }
 	if (e.target.id === "gen-copy") {
 		const txt = $("#gen-out").value;
 		const done = () => toast("Lista copiada");
@@ -545,16 +718,20 @@ $("#settings").addEventListener("click", (e) => {
 		a.download = `perfumes-${(UI.lista === "todos" ? "lista" : UI.lista)}-${new Date().toISOString().slice(0, 10)}.txt`; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
 	}
 	if (e.target.id === "export") {
-		const blob = new Blob([JSON.stringify({ version: 2, exportado: new Date().toISOString(), mio: MINE, amigos: AMIGOS, resenadores: REV }, null, 2)], { type: "application/json" });
+		const blob = new Blob([JSON.stringify({ version: 3, exportado: new Date().toISOString(), resenadores: REV, opiniones: Object.values(DB.rows).flatMap((o) => Object.values(o)) }, null, 2)], { type: "application/json" });
 		const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = `perfumeria-mis-datos-${new Date().toISOString().slice(0, 10)}.json`; a.click();
 		setTimeout(() => URL.revokeObjectURL(a.href), 1000);
 	}
 });
 $("#settings").addEventListener("submit", (e) => {
 	e.preventDefault();
+	if (e.target.id === "login-form") return doLogin();
 	const n = $("#rev-new").value.trim().replace(/\s+/g, " ");
-	if (n && !REV.some((x) => x.toLowerCase() === n.toLowerCase())) { REV.push(n); save("mp.resenadores", REV); if (route()) render(); }
-	$("#settings-body").innerHTML = settingsBody(); $("#rev-new").focus();
+	if (!n || REV.some((x) => x.toLowerCase() === n.toLowerCase())) return;
+	sb.from("resenadores").insert({ nombre: n, orden: REV.length }).then(({ error }) => {
+		if (error) return toast("No se pudo agregar: " + error.message);
+		REV.push(n); toast(`${n} agregado`); $("#settings-body").innerHTML = settingsBody(); $("#rev-new")?.focus(); if (route()) render();
+	});
 });
 $("#settings").addEventListener("input", (e) => {
 	if (e.target.id === "tinte") { AP.tinte = Number(e.target.value); $("#tinte-v").textContent = AP.tinte + "%"; applyAp(); }
@@ -569,7 +746,7 @@ $("#settings").addEventListener("change", async (e) => {
 		const n = Object.keys(mio).filter((id) => BY.has(id)).length;
 		MINE = { ...MINE, ...mio }; save("mp.mine", MINE);
 		if (data.amigos) { AMIGOS = { ...AMIGOS, ...data.amigos }; save("mp.amigos", AMIGOS); }
-		if (Array.isArray(data.resenadores)) { REV = data.resenadores; save("mp.resenadores", REV); }
+
 		render(); toast(`Copia cargada: ${n} perfumes`);
 	} catch (err) { toast("Ese archivo no parece una copia válida"); }
 });
@@ -579,4 +756,6 @@ function syncHeader() { $$("[data-vista]").forEach((b) => b.setAttribute("aria-p
 
 // ---------- Arranque ----------
 applyAp(); syncHeader();
+document.documentElement.dataset.admin = "no";
 lastRoute = render(false);
+(async () => { await dbSession(); await dbLoad(); syncAuthBtn(); render(); })();
