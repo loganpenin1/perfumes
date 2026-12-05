@@ -19,7 +19,14 @@ const SEASONS = {
 	invierno: { name: "Otoño / invierno", short: "Otoño / inv." },
 	todo: { name: "Todo el año", short: "Todo el año" },
 };
-const ESTADOS = { "por-probar": "Por probar", probado: "Probado", decant: "Tengo decant", frasco: "Tengo frasco" };
+// Probado (sí / no) y Lo tengo (no / decant / frasco) son independientes
+const ESTADOS = { probado: "Probado", "sin-probar": "Sin probar", frasco: "Tengo frasco", decant: "Tengo decant", "no-tengo": "No lo tengo" };
+const TENGO = { "": "No lo tengo", decant: "Decant", frasco: "Frasco" };
+const estTags = (m) => [m.probado ? "probado" : "sin-probar", m.tengo || "no-tengo"];
+const estadoTxt = (m) => (m.probado ? "Probado" : "Sin probar") + (m.tengo ? ` · ${ESTADOS[m.tengo]}` : "");
+// Estado viejo (un solo campo) → los dos nuevos
+const fromEstado = (e, base) => e === "por-probar" ? { probado: false, tengo: base.tengo } : e === "probado" ? { probado: true, tengo: base.tengo }
+	: e === "decant" || e === "frasco" ? { probado: base.probado, tengo: e } : {};
 const TIERS = ["S", "A", "B", "C", "D"];
 const ORDEN = { perfil: "Grupo", nombre: "Nombre", casa: "Casa", puntaje: "Mi puntaje", amigos: "Promedio de amigos", tier: "Tier" };
 const LISTAS = { todos: "Todos", "por-probar": "Por probar", probados: "Probados", tengo: "Los que tengo" };
@@ -41,12 +48,13 @@ let AMIGOS = load("mp.amigos", {});
 const pendingLocal = () => Object.keys(MINE).length + Object.keys(AMIGOS).length;
 
 function mine(p) {
-	const base = { estado: p.estado, tier: p.tier, puntaje: p.puntaje, favorito: p.favorito, opinion: p.opinion,
+	const base = { probado: !!p.probado, tengo: p.tengo || "", tier: p.tier, puntaje: p.puntaje, favorito: p.favorito, opinion: p.opinion,
 		usaria: p.usaria ?? null, recomienda: p.recomienda ?? null, compraria: p.compraria ?? null };
 	const r = dbRow(p.id, "Lucas");
-	if (r) return { ...base, estado: r.estado ?? base.estado, tier: r.tier ?? base.tier, puntaje: r.nota != null ? Number(r.nota) : null,
+	if (r) return { ...base, ...fromEstado(r.estado, base), ...(r.probado != null ? { probado: r.probado } : {}), ...(r.tengo != null ? { tengo: r.tengo } : {}),
+		tier: r.tier ?? base.tier, puntaje: r.nota != null ? Number(r.nota) : null,
 		favorito: !!r.favorito, opinion: r.comentario ?? "", usaria: r.usaria, recomienda: r.recomienda, compraria: r.compraria };
-	if (!DB.ok) return { ...base, ...(MINE[p.id] || {}) };
+	if (!DB.ok) { const l = MINE[p.id] || {}; return { ...base, ...l, ...fromEstado(l.estado, base) }; }
 	return base;
 }
 
@@ -73,7 +81,7 @@ const actor = () => (canEdit() && REV.includes(ACTOR) ? ACTOR : "Lucas");
 function opOf(p, n) {
 	if (n === "Lucas") return mine(p);
 	const o = friendOp(p, n);
-	return { estado: mine(p).estado, tier: "", puntaje: o.nota ?? null, favorito: !!o.favorito, opinion: o.comentario || "",
+	return { probado: mine(p).probado, tengo: mine(p).tengo, tier: "", puntaje: o.nota ?? null, favorito: !!o.favorito, opinion: o.comentario || "",
 		usaria: o.usaria ?? null, recomienda: o.recomienda ?? null, compraria: o.compraria ?? null, destacado: !!o.destacado };
 }
 function setOp(p, n, patch, wait = 0) {
@@ -122,7 +130,7 @@ async function dbSave(perfume, n, fields) {
 	if (error) { if (prev) DB.rows[perfume][n] = prev; else delete DB.rows[perfume][n]; toast("No se pudo guardar: " + error.message); return false; }
 	return true;
 }
-const mineRow = (m) => ({ estado: m.estado, tier: m.tier || "", nota: m.puntaje, favorito: !!m.favorito, comentario: m.opinion || null,
+const mineRow = (m) => ({ estado: null, probado: !!m.probado, tengo: m.tengo || "", tier: m.tier || "", nota: m.puntaje, favorito: !!m.favorito, comentario: m.opinion || null,
 	usaria: m.usaria ?? null, recomienda: m.recomienda ?? null, compraria: m.compraria ?? null });
 const saveTimers = {};
 function setMine(id, patch, wait = 0) {
@@ -164,14 +172,17 @@ function stripe(p) {
 	return `<div class="stripe" aria-hidden="true">${a.map((x) => `<i style="width:${(x.v / tot) * 100}%;background:${x.c}"></i>`).join("")}</div>`;
 }
 function visual(p) {
-	if (showPhoto(p)) return `<img src="${esc(p.foto)}" alt="Frasco de ${esc(p.nombre)}" loading="lazy" decoding="async">`;
+	if (showPhoto(p)) return `<img src="${esc(p.foto)}" ${p.fotoOrig ? `data-orig="${esc(p.fotoOrig)}"` : 'class="orig"'} alt="Frasco de ${esc(p.nombre)}" loading="lazy" decoding="async">`;
 	return `<div class="bottle" aria-hidden="true"><span class="cap"></span><span class="neck"></span><span class="body"></span></div>`;
 }
 // Si una foto no carga (la fuente la movió o la bloqueó), queda el dibujo con el color del frasco
 const DRAWN = `<div class="bottle" aria-hidden="true"><span class="cap"></span><span class="neck"></span><span class="body"></span></div>`;
 document.addEventListener("error", (e) => {
 	const img = e.target;
-	if (img.tagName !== "IMG" || !img.closest(".tile, .pdp-visual")) return;
+	if (img.tagName !== "IMG" || !img.closest(".tile, .pdp-visual, .sw")) return;
+	// Si el recorte no carga, se prueba la foto original; si tampoco, el dibujo
+	if (img.dataset.orig) { img.src = img.dataset.orig; img.removeAttribute("data-orig"); img.classList.add("orig"); return; }
+	if (img.closest(".sw")) { img.remove(); return; }
 	const box = img.closest(".tile, .pdp-visual"); box.classList.remove("photo"); img.outerHTML = DRAWN;
 }, true);
 const favBtn = (p, m, cls) => `<button class="${cls}${m.favorito ? " on" : ""}" data-fav="${p.id}" aria-pressed="${m.favorito}" aria-label="${m.favorito ? "Quitar de favoritos" : "Agregar a favoritos"}">${ICON.heart}</button>`;
@@ -179,12 +190,16 @@ const favBtn = (p, m, cls) => `<button class="${cls}${m.favorito ? " on" : ""}" 
 // ---------- Filtrar y ordenar ----------
 function matches(p) {
 	const m = mine(p);
-	if (UI.lista === "por-probar" && m.estado !== "por-probar") return false;
-	if (UI.lista === "probados" && m.estado === "por-probar") return false;
-	if (UI.lista === "tengo" && !["decant", "frasco"].includes(m.estado)) return false;
+	if (UI.lista === "por-probar" && m.probado) return false;
+	if (UI.lista === "probados" && !m.probado) return false;
+	if (UI.lista === "tengo" && !m.tengo) return false;
 	if (F.perfil.size && !F.perfil.has(p.perfil)) return false;
 	if (F.temporada.size && !F.temporada.has(p.temporada)) return false;
-	if (F.estado.size && !F.estado.has(m.estado)) return false;
+	if (F.estado.size) {
+		const tg = estTags(m), a1 = ["probado", "sin-probar"].filter((k) => F.estado.has(k)), a2 = ["frasco", "decant", "no-tengo"].filter((k) => F.estado.has(k));
+		if (a1.length && !a1.includes(tg[0])) return false;
+		if (a2.length && !a2.includes(tg[1])) return false;
+	}
 	if (F.tier.size && !F.tier.has(m.tier || "sin")) return false;
 	if (F.casa.size && !F.casa.has(p.casa)) return false;
 	if (F.fav && !opOf(p, actor()).favorito) return false;
@@ -216,7 +231,7 @@ function filterDefs() {
 	return {
 		perfil: { label: "Grupo", opts: PF.map((f) => [f.id, f.tipo === "grupo" ? `Probados · ${f.name}` : `${f.id} · ${f.name}`]), n: count((p) => p.perfil) },
 		temporada: { label: "Temporada", opts: Object.entries(SEASONS).map(([k, v]) => [k, v.name, sdot(k)]), n: count((p) => p.temporada) },
-		estado: { label: "Estado", opts: Object.entries(ESTADOS), n: count((p) => mine(p).estado) },
+		estado: { label: "Estado", opts: Object.entries(ESTADOS), n: (k) => P.filter((p) => estTags(mine(p)).includes(k)).length },
 		tier: { label: "Tier", opts: [...TIERS.map((t) => [t, `Tier ${t}`]), ["sin", "Sin tier"]], n: count((p) => mine(p).tier || "sin") },
 		casa: { label: "Casa", opts: casas.map((c) => [c, c]), n: count((p) => p.casa) },
 	};
@@ -259,12 +274,13 @@ function cardMeta(p, m) {
 	const bits = [];
 	if (m.puntaje != null) bits.push(`<b class="mine-score">${fmt(m.puntaje)}</b>`);
 	if (p.temporada) bits.push(`${sdot(p.temporada)}${SEASONS[p.temporada].short}`);
-	if (m.estado !== "por-probar") bits.push(ESTADOS[m.estado]);
+	if (m.probado) bits.push("Probado");
+	if (m.tengo) bits.push(ESTADOS[m.tengo]);
 	const av = avgFriends(p); if (av != null) bits.push(`amigos ${fmt(av)}`);
 	return bits.join(" · ");
 }
 function thumb(p) {
-	return showPhoto(p) ? `<span class="sw ph" aria-hidden="true"><img src="${esc(p.foto)}" alt="" loading="lazy" decoding="async"></span>` : `<span class="sw" aria-hidden="true"></span>`;
+	return showPhoto(p) ? `<span class="sw ph" aria-hidden="true"><img src="${esc(p.foto)}" ${p.fotoOrig ? `data-orig="${esc(p.fotoOrig)}"` : 'class="orig"'} alt="" loading="lazy" decoding="async"></span>` : `<span class="sw" aria-hidden="true"></span>`;
 }
 function card(p) {
 	const m = mine(p);
@@ -288,7 +304,7 @@ function row(p) {
 		<span class="tname"><b>${esc(p.nombre)}</b><span>${esc(p.casa)}</span></span>
 		${stripe(p)}
 		<span class="meta">${p.temporada ? sdot(p.temporada) + SEASONS[p.temporada].short : ""}</span>
-		<span class="meta">${ESTADOS[m.estado]}</span>
+		<span class="meta">${estadoTxt(m)}</span>
 		<span class="tmono">${m.tier || "—"}</span>
 		<span class="tmono">${fmt(m.puntaje)}</span>
 		${favBtn(p, opOf(p, actor()), "tfav")}
@@ -314,7 +330,7 @@ function listBody(list) {
 function listView() {
 	const list = sorted(P.filter(matches));
 	const cnt = (fn) => P.filter((p) => fn(mine(p))).length;
-	const porProbar = cnt((m) => m.estado === "por-probar"), probados = P.length - porProbar, tengo = cnt((m) => ["decant", "frasco"].includes(m.estado)), favs = P.filter((p) => opOf(p, actor()).favorito).length;
+	const probados = cnt((m) => m.probado), porProbar = P.length - probados, tengo = cnt((m) => !!m.tengo), favs = P.filter((p) => opOf(p, actor()).favorito).length;
 	return `<div class="head">
 			<div><h1>${UI.lista === "todos" ? "Perfumes" : LISTAS[UI.lista]}</h1>
 			<p>${list.length} perfumes · ${porProbar} por probar · ${probados} probados · ${tengo} en mi colección · ${favs} favoritos</p></div>
@@ -331,14 +347,17 @@ const ynBtns = (key, val, attr) => `<div class="yn"><span>${YN[key]}</span><div 
 function myBox(p, m, who = "Lucas") {
 	if (!canEdit()) {
 		const yn = Object.keys(YN).filter((k) => m[k] != null).map((k) => `<span class="tag">${{ usaria: m[k] ? "Lo usaría" : "No lo usaría", recomienda: m[k] ? "Lo recomiendo" : "No lo recomiendo", compraria: m[k] ? "Lo compraría" : "No lo compraría" }[k]}</span>`).join("");
-		return `<div class="ro-head"><span class="tag">${ESTADOS[m.estado]}</span>${m.tier ? `<span class="tag">Tier ${m.tier}</span>` : ""}
+		return `<div class="ro-head"><span class="tag">${estadoTxt(m)}</span>${m.tier ? `<span class="tag">Tier ${m.tier}</span>` : ""}
 				<span class="fr-score">${m.puntaje == null ? "–" : fmt(m.puntaje)}<small>/10</small></span></div>
 			${yn ? `<div class="fr-tags">${yn}</div>` : ""}
 			${m.opinion ? `<p class="fr-com">${esc(m.opinion)}</p>` : `<p class="hint">Todavía sin opinión.</p>`}
 			<p class="hint">Solo lectura. <button class="link" data-login>Ingresar para editar</button></p>`;
 	}
 	const lucas = who === "Lucas";
-	return `${lucas ? `<div class="chips" role="group" aria-label="Estado">${Object.entries(ESTADOS).map(([k, v]) => `<button class="chip" data-estado="${k}" aria-pressed="${m.estado === k}">${v}</button>`).join("")}</div>` : `<p class="hint">Estás cargando la opinión de <b>${esc(who)}</b>. Cambialo arriba, en “Opinando como”.</p>`}
+	return `${lucas ? `<div class="yns">
+			<div class="yn"><span>¿Lo probé?</span><div class="seg">${[["si", "Sí", true], ["no", "No", false]].map(([v, l, b]) => `<button data-probado="${v}" aria-pressed="${m.probado === b}">${l}</button>`).join("")}</div></div>
+			<div class="yn"><span>¿Lo tengo?</span><div class="seg">${Object.entries(TENGO).map(([v, l]) => `<button data-tengo="${v}" aria-pressed="${(m.tengo || "") === v}">${l}</button>`).join("")}</div></div>
+		</div>` : `<p class="hint">Estás cargando la opinión de <b>${esc(who)}</b>. Cambialo arriba, en “Opinando como”.</p>`}
 		<div class="tiers" role="group" aria-label="${lucas ? "Tier" : "Puntaje"}">
 			${lucas ? TIERS.map((t) => `<button class="tier" data-tier="${t}" aria-pressed="${m.tier === t}" aria-label="Tier ${t}">${t}</button>`).join("") : ""}
 			<div class="score"><label for="puntaje" class="hint">Puntaje</label>
@@ -501,7 +520,8 @@ document.addEventListener("click", (e) => {
 			.then((ok) => { if (ok) { EDITING = null; toast(`Opinión de ${n} guardada`); } render(); });
 		return;
 	}
-	if (d.estado) { setMine(route().id, { estado: d.estado }); return render(); }
+	if (d.probado) { setMine(route().id, { probado: d.probado === "si" }); return render(); }
+	if (d.tengo !== undefined && t.closest(".box")) { setMine(route().id, { tengo: d.tengo }); return render(); }
 	if (d.tier) { const p = route(); setMine(p.id, { tier: mine(p).tier === d.tier ? "" : d.tier }); return render(); }
 	if (d.vista) { UI.vista = d.vista; save("mp.ui", UI); syncHeader(); if (!route()) refreshList(); else location.hash = "#/"; return; }
 });
@@ -568,7 +588,7 @@ function genText() {
 		if (ins) line += ` (${ins})`;
 		const extra = [];
 		if (GEN.nota && m.puntaje != null) extra.push(`mi nota ${fmt(m.puntaje)}/10`);
-		if (GEN.estado) extra.push(ESTADOS[m.estado].toLowerCase());
+		if (GEN.estado) extra.push(estadoTxt(m).toLowerCase());
 		if (GEN.amigos) { const av = avgFriends(p); if (av != null) extra.push(`amigos ${fmt(av)}/10`); }
 		line += extra.length ? ` · ${extra.join(" · ")}.` : ".";
 		if (GEN.opinion && m.opinion) line += `\n   ${m.opinion}`;
@@ -626,7 +646,7 @@ function settingsBody() {
 			<p class="hint">Hay cambios que hiciste antes de que existiera la base (en ${pendingLocal()} perfumes). Subilos para que queden para siempre y se vean en todos lados.</p>
 			<div class="row"><button class="btn" id="up-local">Subir a la base</button></div></div>` : ""}
 		<div class="opt"><span class="label">Tus datos</span>
-			<p class="hint">Tus estados, tiers, puntajes, favoritos y opiniones se guardan en este navegador. Bajá una copia de vez en cuando; más adelante los pasamos a una base de datos para verlos en todos lados.</p>
+			<p class="hint">Todo se guarda en la base de datos. Si querés, bajá una copia de vez en cuando.</p>
 			<div class="row"><button class="btn ghost" id="export">Descargar copia</button><label class="btn ghost" for="import" style="cursor:pointer">Cargar copia</label><input type="file" id="import" accept="application/json" hidden></div></div>
 		<div class="opt" style="border:0"><button class="link" id="reset-ap">Volver a la apariencia original</button></div>`;
 }
@@ -662,7 +682,7 @@ async function doLogin() {
 async function uploadLocal() {
 	const btn = $("#up-local"); btn.disabled = true; btn.textContent = "Subiendo…";
 	const recs = [];
-	for (const [id, ch] of Object.entries(MINE)) { const p = BY.get(id); if (p) recs.push({ perfume_id: id, resenador: "Lucas", ...mineRow({ ...mine(p), ...ch }) }); }
+	for (const [id, ch] of Object.entries(MINE)) { const p = BY.get(id); if (p) { const b = mine(p); recs.push({ perfume_id: id, resenador: "Lucas", ...mineRow({ ...b, ...ch, ...fromEstado(ch.estado, b) }) }); } }
 	for (const [id, byN] of Object.entries(AMIGOS)) for (const [n, o] of Object.entries(byN)) {
 		const p = BY.get(id); if (!p || !REV.includes(n)) continue;
 		const f = { ...friendOp(p, n), ...o };

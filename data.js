@@ -168,6 +168,8 @@ window.PERFUMES = [
   ],
   "link": "https://www.fragrantica.com/perfume/Calvin-Klein/Eternity-Aromatic-Essence-for-Men-89705.html",
   "estado": "por-probar",
+  "probado": false,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -190,9 +192,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.89705.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f89705.webp",
   "acordesAprox": false,
-  "colorFrasco": "#1f8a8c"
+  "colorFrasco": "#1f8a8c",
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.89705.jpg"
  },
  {
   "id": "silent-surge-maison-asrar",
@@ -258,6 +261,8 @@ window.PERFUMES = [
   ],
   "link": "https://www.fragrantica.com/perfume/MAISON-ASRAR/Silent-Surge-143084.html",
   "estado": "por-probar",
+  "probado": false,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -276,9 +281,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.143084.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f143084.webp",
   "acordesAprox": false,
-  "colorFrasco": "#2b2f36"
+  "colorFrasco": "#2b2f36",
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.143084.jpg"
  },
  {
   "id": "montaigne-coco-maison-alhambra",
@@ -361,6 +367,8 @@ window.PERFUMES = [
   ],
   "link": "https://www.fragrantica.com/perfume/Maison-Alhambra/Montaigne-Coco-90595.html",
   "estado": "por-probar",
+  "probado": false,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -383,9 +391,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.90595.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f90595.webp",
   "acordesAprox": false,
-  "colorFrasco": "#e2a92a"
+  "colorFrasco": "#e2a92a",
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.90595.jpg"
  },
  {
   "id": "musamam-white-intense-lattafa",
@@ -468,6 +477,8 @@ window.PERFUMES = [
   ],
   "link": "https://www.fragrantica.com/perfume/Lattafa-Perfumes/Musamam-White-Intense-85087.html",
   "estado": "por-probar",
+  "probado": false,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -492,9 +503,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.85087.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f85087.webp",
   "acordesAprox": false,
-  "colorFrasco": "#c9a46a"
+  "colorFrasco": "#c9a46a",
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.85087.jpg"
  },
  {
   "id": "k-edp-dolce-gabbana",
@@ -572,6 +584,8 @@ window.PERFUMES = [
   ],
   "link": "https://www.fragrantica.com/perfume/Dolce-Gabbana/K-by-Dolce-Gabbana-Eau-de-Parfum-62311.html",
   "estado": "por-probar",
+  "probado": false,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -600,9 +614,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.62311.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f62311.webp",
   "acordesAprox": false,
-  "colorFrasco": "#2c4f8c"
+  "colorFrasco": "#2c4f8c",
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.62311.jpg"
  },
  {
   "id": "starwalker-extreme-montblanc",
@@ -684,6 +699,8 @@ window.PERFUMES = [
   ],
   "link": "https://www.fragrantica.com/perfume/Montblanc/Starwalker-Extreme-71710.html",
   "estado": "por-probar",
+  "probado": false,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -708,9 +725,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.71710.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f71710.webp",
   "acordesAprox": false,
-  "colorFrasco": "#4a4a46"
+  "colorFrasco": "#4a4a46",
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.71710.jpg"
  },
  {
   "id": "gentleman-society-edp-givenchy",
@@ -793,6 +811,8 @@ window.PERFUMES = [
   ],
   "link": "https://www.fragrantica.com/perfume/Givenchy/Gentleman-Society-78639.html",
   "estado": "por-probar",
+  "probado": false,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -815,9 +835,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.78639.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f78639.webp",
   "acordesAprox": false,
-  "colorFrasco": "#262626"
+  "colorFrasco": "#262626",
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.78639.jpg"
  },
  {
   "id": "kaaf-ahmed-al-maghribi",
@@ -899,6 +920,8 @@ window.PERFUMES = [
   ],
   "link": "https://www.fragrantica.com/perfume/Ahmed-Al-Maghribi/Kaaf-102460.html",
   "estado": "por-probar",
+  "probado": false,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -923,9 +946,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.102460.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f102460.webp",
   "acordesAprox": false,
-  "colorFrasco": "#a9c4dc"
+  "colorFrasco": "#a9c4dc",
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.102460.jpg"
  },
  {
   "id": "dubai-nights-midnight-armaf",
@@ -1006,6 +1030,8 @@ window.PERFUMES = [
   ],
   "link": "https://www.fragrantica.com/perfume/Armaf/Midnight-98719.html",
   "estado": "por-probar",
+  "probado": false,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -1026,9 +1052,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.98719.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f98719.webp",
   "acordesAprox": false,
-  "colorFrasco": "#2a2a2a"
+  "colorFrasco": "#2a2a2a",
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.98719.jpg"
  },
  {
   "id": "legend-edt-montblanc",
@@ -1110,6 +1137,8 @@ window.PERFUMES = [
   ],
   "link": "https://www.fragrantica.com/perfume/Montblanc/Legend-11784.html",
   "estado": "por-probar",
+  "probado": false,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -1136,9 +1165,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.11784.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f11784.webp",
   "acordesAprox": false,
-  "colorFrasco": "#242424"
+  "colorFrasco": "#242424",
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.11784.jpg"
  },
  {
   "id": "legend-edp-montblanc",
@@ -1220,6 +1250,8 @@ window.PERFUMES = [
   ],
   "link": "https://www.fragrantica.com/perfume/Montblanc/Legend-Eau-de-Parfum-62583.html",
   "estado": "por-probar",
+  "probado": false,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -1241,9 +1273,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.62583.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f62583.webp",
   "acordesAprox": false,
-  "colorFrasco": "#1e2230"
+  "colorFrasco": "#1e2230",
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.62583.jpg"
  },
  {
   "id": "blue-coach",
@@ -1316,6 +1349,8 @@ window.PERFUMES = [
   ],
   "link": "https://www.fragrantica.com/perfume/Coach/Coach-Blue-60332.html",
   "estado": "por-probar",
+  "probado": false,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -1336,9 +1371,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.60332.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f60332.webp",
   "acordesAprox": false,
-  "colorFrasco": "#3f6fa3"
+  "colorFrasco": "#3f6fa3",
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.60332.jpg"
  },
  {
   "id": "pour-homme-versace",
@@ -1400,6 +1436,8 @@ window.PERFUMES = [
   ],
   "link": "https://www.fragrantica.com/perfume/Versace/Versace-Pour-Homme-2318.html",
   "estado": "por-probar",
+  "probado": false,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -1425,9 +1463,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.2318.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f2318.webp",
   "acordesAprox": false,
-  "colorFrasco": "#6fb3d6"
+  "colorFrasco": "#6fb3d6",
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.2318.jpg"
  },
  {
   "id": "shiyaaka-snow-khadlaj",
@@ -1505,6 +1544,8 @@ window.PERFUMES = [
   ],
   "link": "https://www.fragrantica.com/perfume/Khadlaj-Perfumes/Shiyaaka-Snow-119252.html",
   "estado": "por-probar",
+  "probado": false,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -1526,9 +1567,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.119252.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f119252.webp",
   "acordesAprox": false,
-  "colorFrasco": "#d6d6d2"
+  "colorFrasco": "#d6d6d2",
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.119252.jpg"
  },
  {
   "id": "conquer-mykonos",
@@ -1611,6 +1653,8 @@ window.PERFUMES = [
   ],
   "link": "https://www.fragrantica.com/perfume/Mykonos/Conquer-139182.html",
   "estado": "por-probar",
+  "probado": false,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -1634,9 +1678,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.139182.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f139182.webp",
   "acordesAprox": false,
-  "colorFrasco": "#3c3c3e"
+  "colorFrasco": "#3c3c3e",
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.139182.jpg"
  },
  {
   "id": "al-nashama-caprice-lattafa",
@@ -1714,6 +1759,8 @@ window.PERFUMES = [
   ],
   "link": "https://www.fragrantica.com/perfume/Lattafa-Perfumes/Al-Nashama-Caprice-89764.html",
   "estado": "por-probar",
+  "probado": false,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -1739,9 +1786,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.89764.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f89764.webp",
   "acordesAprox": false,
-  "colorFrasco": "#233a6b"
+  "colorFrasco": "#233a6b",
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.89764.jpg"
  },
  {
   "id": "amazonica-rayhaan",
@@ -1798,6 +1846,8 @@ window.PERFUMES = [
   ],
   "link": "https://www.parfumo.com/Perfumes/rayhaan/amazonica",
   "estado": "por-probar",
+  "probado": false,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -1811,9 +1861,10 @@ window.PERFUMES = [
    "Notas amaderadas"
   ],
   "fuente": "Parfumo",
-  "foto": "https://media.parfumo.com/perfumes/e4/e4b06a_amazonica-rayhaan_1200.jpg?width=720&aspect_ratio=1:1",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/amazonica.webp",
   "acordesAprox": true,
-  "colorFrasco": "#2f6b3a"
+  "colorFrasco": "#2f6b3a",
+  "fotoOrig": "https://media.parfumo.com/perfumes/e4/e4b06a_amazonica-rayhaan_1200.jpg?width=720&aspect_ratio=1:1"
  },
  {
   "id": "jubilant-vitality-maison-alhambra",
@@ -1870,6 +1921,8 @@ window.PERFUMES = [
   ],
   "link": "https://www.fragrantica.com/perfume/Maison-Alhambra/Jubilant-Vitality-114788.html",
   "estado": "por-probar",
+  "probado": false,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -1896,9 +1949,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.114788.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f114788.webp",
   "acordesAprox": false,
-  "colorFrasco": "#f0d43a"
+  "colorFrasco": "#f0d43a",
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.114788.jpg"
  },
  {
   "id": "freeze-riiffs",
@@ -1954,6 +2008,8 @@ window.PERFUMES = [
   ],
   "link": "https://www.fragrantica.com/perfume/Riiffs-Perfumes/Freeze-118093.html",
   "estado": "por-probar",
+  "probado": false,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -1980,9 +2036,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.118093.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f118093.webp",
   "acordesAprox": false,
-  "colorFrasco": "#9fd3e6"
+  "colorFrasco": "#9fd3e6",
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.118093.jpg"
  },
  {
   "id": "homme-cologne-dior",
@@ -2042,6 +2099,8 @@ window.PERFUMES = [
   ],
   "link": "https://www.fragrantica.com/perfume/Dior/Dior-Homme-Cologne-2022-72062.html",
   "estado": "por-probar",
+  "probado": false,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -2059,9 +2118,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.72062.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f72062.webp",
   "acordesAprox": false,
-  "colorFrasco": "#c9dde8"
+  "colorFrasco": "#c9dde8",
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.72062.jpg"
  },
  {
   "id": "reflection-mykonos",
@@ -2118,6 +2178,8 @@ window.PERFUMES = [
   ],
   "link": "https://www.parfumo.com/Perfumes/mykonos/reflection",
   "estado": "por-probar",
+  "probado": false,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -2142,9 +2204,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Parfumo",
-  "foto": "https://media.parfumo.com/perfumes/aa/aae34b_reflection-mykonos_1200.jpg?width=720&aspect_ratio=1:1",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/reflection.webp",
   "acordesAprox": true,
-  "colorFrasco": "#b8b8b8"
+  "colorFrasco": "#b8b8b8",
+  "fotoOrig": "https://media.parfumo.com/perfumes/aa/aae34b_reflection-mykonos_1200.jpg?width=720&aspect_ratio=1:1"
  },
  {
   "id": "amber-neroli-fragrance-world",
@@ -2204,6 +2267,8 @@ window.PERFUMES = [
   ],
   "link": "https://www.fragrantica.com/perfume/Fragrance-World/Amber-Neroli-105089.html",
   "estado": "por-probar",
+  "probado": false,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -2221,9 +2286,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.105089.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f105089.webp",
   "acordesAprox": false,
-  "colorFrasco": "#6b3f22"
+  "colorFrasco": "#6b3f22",
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.105089.jpg"
  },
  {
   "id": "pacific-blue-porto-neroli-maison-alhambra",
@@ -2280,6 +2346,8 @@ window.PERFUMES = [
   ],
   "link": "https://www.fragrantica.com/perfume/Maison-Alhambra/Porto-Neroli-79939.html",
   "estado": "por-probar",
+  "probado": false,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -2305,9 +2373,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.79939.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f79939.webp",
   "acordesAprox": false,
-  "colorFrasco": "#2a9fb0"
+  "colorFrasco": "#2a9fb0",
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.79939.jpg"
  },
  {
   "id": "ravine-ice-french-avenue",
@@ -2390,6 +2459,8 @@ window.PERFUMES = [
   ],
   "link": "https://www.fragrantica.com/perfume/French-Avenue/Ravine-Ice-122272.html",
   "estado": "por-probar",
+  "probado": false,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -2412,9 +2483,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.122272.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f122272.webp",
   "acordesAprox": false,
-  "colorFrasco": "#b9d3e0"
+  "colorFrasco": "#b9d3e0",
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.122272.jpg"
  },
  {
   "id": "last-swim-maison-asrar",
@@ -2497,6 +2569,8 @@ window.PERFUMES = [
   ],
   "link": "https://www.fragrantica.com/perfume/MAISON-ASRAR/Last-Swim-143085.html",
   "estado": "por-probar",
+  "probado": false,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -2520,9 +2594,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.143085.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f143085.webp",
   "acordesAprox": false,
-  "colorFrasco": "#2f8ca0"
+  "colorFrasco": "#2f8ca0",
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.143085.jpg"
  },
  {
   "id": "odyssey-bahamas-armaf",
@@ -2605,6 +2680,8 @@ window.PERFUMES = [
   ],
   "link": "https://www.fragrantica.com/perfume/Armaf/Odyssey-BA-HA-MAS-115127.html",
   "estado": "por-probar",
+  "probado": false,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -2634,9 +2711,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.115127.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f115127.webp",
   "acordesAprox": false,
-  "colorFrasco": "#2a9d8f"
+  "colorFrasco": "#2a9d8f",
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.115127.jpg"
  },
  {
   "id": "imperial-ocean-french-avenue",
@@ -2709,6 +2787,8 @@ window.PERFUMES = [
   ],
   "link": "https://www.fragrantica.com/perfume/French-Avenue/Imperial-Ocean-139490.html",
   "estado": "por-probar",
+  "probado": false,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -2731,9 +2811,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.139490.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f139490.webp",
   "acordesAprox": false,
-  "colorFrasco": "#1f5f63"
+  "colorFrasco": "#1f5f63",
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.139490.jpg"
  },
  {
   "id": "daiman-eclipse-zimaya",
@@ -2815,6 +2896,8 @@ window.PERFUMES = [
   ],
   "link": "https://www.fragrantica.com/perfume/Zimaya/Daiman-Eclipse-123165.html",
   "estado": "por-probar",
+  "probado": false,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -2838,9 +2921,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.123165.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f123165.webp",
   "acordesAprox": false,
-  "colorFrasco": "#4a4542"
+  "colorFrasco": "#4a4542",
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.123165.jpg"
  },
  {
   "id": "versencia-oro-jubilant-oro-maison-alhambra",
@@ -2922,6 +3006,8 @@ window.PERFUMES = [
   ],
   "link": "https://www.fragrantica.com/perfume/Maison-Alhambra/Versencia-Oro-89037.html",
   "estado": "por-probar",
+  "probado": false,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -2947,9 +3033,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.89037.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f89037.webp",
   "acordesAprox": false,
-  "colorFrasco": "#1d8f94"
+  "colorFrasco": "#1d8f94",
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.89037.jpg"
  },
  {
   "id": "imperial-blue-riiffs",
@@ -3011,6 +3098,8 @@ window.PERFUMES = [
   ],
   "link": "https://www.fragrantica.com/perfume/Riiffs-Perfumes/Imperial-Blue-97011.html",
   "estado": "por-probar",
+  "probado": false,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -3034,9 +3123,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.97011.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f97011.webp",
   "acordesAprox": false,
-  "colorFrasco": "#4aa9c4"
+  "colorFrasco": "#4aa9c4",
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.97011.jpg"
  },
  {
   "id": "eter-arabian-sky-armaf",
@@ -3119,6 +3209,8 @@ window.PERFUMES = [
   ],
   "link": "https://www.fragrantica.com/perfume/Armaf/Arabian-Sky-92894.html",
   "estado": "por-probar",
+  "probado": false,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -3149,9 +3241,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.92894.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f92894.webp",
   "acordesAprox": false,
-  "colorFrasco": "#7ec3d9"
+  "colorFrasco": "#7ec3d9",
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.92894.jpg"
  },
  {
   "id": "explorer-edp-montblanc",
@@ -3233,6 +3326,8 @@ window.PERFUMES = [
   ],
   "link": "https://www.fragrantica.com/perfume/Montblanc/Explorer-52002.html",
   "estado": "por-probar",
+  "probado": false,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -3256,9 +3351,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.52002.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f52002.webp",
   "acordesAprox": false,
-  "colorFrasco": "#252525"
+  "colorFrasco": "#252525",
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.52002.jpg"
  },
  {
   "id": "supremacy-not-only-intense-afnan",
@@ -3340,6 +3436,8 @@ window.PERFUMES = [
   ],
   "link": "https://www.fragrantica.com/perfume/Afnan/Supremacy-Not-Only-Intense-68271.html",
   "estado": "por-probar",
+  "probado": false,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -3363,9 +3461,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.68271.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f68271.webp",
   "acordesAprox": false,
-  "colorFrasco": "#8a8a8a"
+  "colorFrasco": "#8a8a8a",
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.68271.jpg"
  },
  {
   "id": "vanguard-maison-asrar",
@@ -3448,6 +3547,8 @@ window.PERFUMES = [
   ],
   "link": "https://www.fragrantica.com/perfume/MAISON-ASRAR/Vanguard-121661.html",
   "estado": "por-probar",
+  "probado": false,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -3478,9 +3579,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.121661.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f121661.webp",
   "acordesAprox": false,
-  "colorFrasco": "#262626"
+  "colorFrasco": "#262626",
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.121661.jpg"
  },
  {
   "id": "risala-autograph-le-falcone",
@@ -3563,6 +3665,8 @@ window.PERFUMES = [
   ],
   "link": "https://www.fragrantica.com/perfume/Le-Falcone-Perfumes/Risala-Autograph-107091.html",
   "estado": "por-probar",
+  "probado": false,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -3596,9 +3700,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.107091.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f107091.webp",
   "acordesAprox": false,
-  "colorFrasco": "#1f3566"
+  "colorFrasco": "#1f3566",
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.107091.jpg"
  },
  {
   "id": "for-him-bleu-noir-narciso-rodriguez",
@@ -3662,6 +3767,8 @@ window.PERFUMES = [
   ],
   "link": "https://www.fragrantica.com/perfume/Narciso-Rodriguez/Narciso-Rodriguez-for-Him-Bleu-Noir-31247.html",
   "estado": "por-probar",
+  "probado": false,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -3683,9 +3790,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.31247.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f31247.webp",
   "acordesAprox": false,
-  "colorFrasco": "#1e2d6b"
+  "colorFrasco": "#1e2d6b",
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.31247.jpg"
  },
  {
   "id": "chrome-parfum-azzaro",
@@ -3755,6 +3863,8 @@ window.PERFUMES = [
   ],
   "link": "https://www.fragrantica.com/perfume/Azzaro/Azzaro-Chrome-Parfum-79268.html",
   "estado": "por-probar",
+  "probado": false,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -3772,9 +3882,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.79268.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f79268.webp",
   "acordesAprox": false,
-  "colorFrasco": "#1f4f8f"
+  "colorFrasco": "#1f4f8f",
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.79268.jpg"
  },
  {
   "id": "stallion-53-emper",
@@ -3832,6 +3943,8 @@ window.PERFUMES = [
   ],
   "link": "https://www.fragrantica.com/perfume/Emper/Stallion-53-106193.html",
   "estado": "por-probar",
+  "probado": false,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -3854,9 +3967,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.106193.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f106193.webp",
   "acordesAprox": false,
-  "colorFrasco": "#d8d2c2"
+  "colorFrasco": "#d8d2c2",
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.106193.jpg"
  },
  {
   "id": "game-of-spades-opal-jo-milano-paris",
@@ -3939,6 +4053,8 @@ window.PERFUMES = [
   ],
   "link": "https://www.fragrantica.com/perfume/Jo-Milano-Paris/Game-of-Spades-Opal-121573.html",
   "estado": "por-probar",
+  "probado": false,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -3966,9 +4082,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.121573.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f121573.webp",
   "acordesAprox": false,
-  "colorFrasco": "#e3d2c4"
+  "colorFrasco": "#e3d2c4",
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.121573.jpg"
  },
  {
   "id": "dynasty-lattafa",
@@ -4051,6 +4168,8 @@ window.PERFUMES = [
   ],
   "link": "https://www.fragrantica.com/perfume/Lattafa-Perfumes/Dynasty-112859.html",
   "estado": "por-probar",
+  "probado": false,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -4075,9 +4194,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.112859.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f112859.webp",
   "acordesAprox": false,
-  "colorFrasco": "#d9b8b0"
+  "colorFrasco": "#d9b8b0",
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.112859.jpg"
  },
  {
   "id": "distinto-tascani",
@@ -4140,6 +4260,8 @@ window.PERFUMES = [
   ],
   "link": "https://www.tascani.com.ar/perfume-distinto/p",
   "estado": "por-probar",
+  "probado": false,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -4230,6 +4352,8 @@ window.PERFUMES = [
   ],
   "link": "https://www.fragrantica.com/perfume/Carolina-Herrera/CH-Men-6759.html",
   "estado": "por-probar",
+  "probado": false,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -4261,9 +4385,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.6759.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f6759.webp",
   "acordesAprox": false,
-  "colorFrasco": "#8a4a22"
+  "colorFrasco": "#8a4a22",
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.6759.jpg"
  },
  {
   "id": "tiger-rayhaan",
@@ -4334,6 +4459,8 @@ window.PERFUMES = [
   ],
   "link": "https://www.fragrantica.com/perfume/Rayhaan/Tiger-112886.html",
   "estado": "por-probar",
+  "probado": false,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -4358,9 +4485,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.112886.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f112886.webp",
   "acordesAprox": false,
-  "colorFrasco": "#6b5a2e"
+  "colorFrasco": "#6b5a2e",
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.112886.jpg"
  },
  {
   "id": "gentleman-edp-2018-givenchy",
@@ -4442,6 +4570,8 @@ window.PERFUMES = [
   ],
   "link": "https://www.fragrantica.com/perfume/Givenchy/Gentleman-Eau-de-Parfum-48476.html",
   "estado": "por-probar",
+  "probado": false,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -4467,9 +4597,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.48476.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f48476.webp",
   "acordesAprox": false,
-  "colorFrasco": "#222222"
+  "colorFrasco": "#222222",
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.48476.jpg"
  },
  {
   "id": "man-in-black-parfum-2024-bvlgari",
@@ -4552,6 +4683,8 @@ window.PERFUMES = [
   ],
   "link": "https://www.fragrantica.com/perfume/Bvlgari/Bvlgari-Man-In-Black-Parfum-91103.html",
   "estado": "por-probar",
+  "probado": false,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -4572,9 +4705,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.91103.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f91103.webp",
   "acordesAprox": false,
-  "colorFrasco": "#1e1e1e"
+  "colorFrasco": "#1e1e1e",
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.91103.jpg"
  },
  {
   "id": "blu-oud-ahmed-al-maghribi",
@@ -4657,6 +4791,8 @@ window.PERFUMES = [
   ],
   "link": "https://www.fragrantica.com/perfume/Ahmed-Al-Maghribi/Blu-Oud-107869.html",
   "estado": "por-probar",
+  "probado": false,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -4682,9 +4818,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.107869.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f107869.webp",
   "acordesAprox": false,
-  "colorFrasco": "#2f6f66"
+  "colorFrasco": "#2f6f66",
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.107869.jpg"
  },
  {
   "id": "bad-lad-le-parfum-fragrance-world",
@@ -4765,6 +4902,8 @@ window.PERFUMES = [
   ],
   "link": "https://www.fragrantica.com/perfume/Fragrance-World/Bad-Lad-Le-Parfum-110799.html",
   "estado": "por-probar",
+  "probado": false,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -4785,9 +4924,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.110799.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f110799.webp",
   "acordesAprox": false,
-  "colorFrasco": "#232323"
+  "colorFrasco": "#232323",
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.110799.jpg"
  },
  {
   "id": "ansaam-silver-lattafa-pride",
@@ -4870,6 +5010,8 @@ window.PERFUMES = [
   ],
   "link": "https://www.fragrantica.com/perfume/Lattafa-Perfumes/Ansaam-Silver-82788.html",
   "estado": "por-probar",
+  "probado": false,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -4891,9 +5033,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.82788.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f82788.webp",
   "acordesAprox": false,
-  "colorFrasco": "#2a2a2a"
+  "colorFrasco": "#2a2a2a",
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.82788.jpg"
  },
  {
   "id": "affection-lattafa-pride",
@@ -4966,6 +5109,8 @@ window.PERFUMES = [
   ],
   "link": "https://www.fragrantica.com/perfume/Lattafa-Perfumes/Affection-92183.html",
   "estado": "por-probar",
+  "probado": false,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -4990,9 +5135,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.92183.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f92183.webp",
   "acordesAprox": false,
-  "colorFrasco": "#1f2a55"
+  "colorFrasco": "#1f2a55",
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.92183.jpg"
  },
  {
   "id": "vanilla-vibe-rayhaan",
@@ -5074,6 +5220,8 @@ window.PERFUMES = [
   ],
   "link": "https://www.fragrantica.com/perfume/Rayhaan/Vanilla-Vibe-145754.html",
   "estado": "por-probar",
+  "probado": false,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -5096,9 +5244,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.145754.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f145754.webp",
   "acordesAprox": false,
-  "colorFrasco": "#e8b36a"
+  "colorFrasco": "#e8b36a",
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.145754.jpg"
  },
  {
   "id": "ameer-al-oudh-intense-oud-lattafa",
@@ -5155,6 +5304,8 @@ window.PERFUMES = [
   ],
   "link": "https://www.fragrantica.com/perfume/Lattafa-Perfumes/Ameer-Al-Oudh-Intense-Oud-64947.html",
   "estado": "por-probar",
+  "probado": false,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -5176,9 +5327,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.64947.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f64947.webp",
   "acordesAprox": false,
-  "colorFrasco": "#b8652a"
+  "colorFrasco": "#b8652a",
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.64947.jpg"
  },
  {
   "id": "terra-rayhaan",
@@ -5255,6 +5407,8 @@ window.PERFUMES = [
   ],
   "link": "https://www.fragrantica.com/perfume/Rayhaan/Terra-118549.html",
   "estado": "por-probar",
+  "probado": false,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -5294,9 +5448,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.118549.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f118549.webp",
   "acordesAprox": false,
-  "colorFrasco": "#a8a69c"
+  "colorFrasco": "#a8a69c",
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.118549.jpg"
  },
  {
   "id": "noble-george-privezarah",
@@ -5352,6 +5507,8 @@ window.PERFUMES = [
   ],
   "link": "https://www.fragrantica.com/perfume/Privezarah/Noble-George-86909.html",
   "estado": "por-probar",
+  "probado": false,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -5364,9 +5521,10 @@ window.PERFUMES = [
    "Notas amaderadas"
   ],
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.86909.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f86909.webp",
   "acordesAprox": false,
-  "colorFrasco": "#8a6fa8"
+  "colorFrasco": "#8a6fa8",
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.86909.jpg"
  },
  {
   "id": "phenominal-quatorze-xiv-north-stag-paris-corner",
@@ -5445,6 +5603,8 @@ window.PERFUMES = [
   ],
   "link": "https://www.fragrantica.com/perfume/North-Stag/Phenominal-Quatorze-XIV-86871.html",
   "estado": "por-probar",
+  "probado": false,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -5468,9 +5628,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.86871.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f86871.webp",
   "acordesAprox": false,
-  "colorFrasco": "#8a8a3a"
+  "colorFrasco": "#8a8a3a",
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.86871.jpg"
  },
  {
   "id": "sauvage-elixir-dior",
@@ -5562,9 +5723,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.68415.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f68415.webp",
   "colorFrasco": "#1d2433",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": 5,
   "favorito": false,
@@ -5579,7 +5742,8 @@ window.PERFUMES = [
     "recomienda": false,
     "destacado": false
    }
-  }
+  },
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.68415.jpg"
  },
  {
   "id": "9pm-afnan",
@@ -5671,9 +5835,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.65414.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f65414.webp",
   "colorFrasco": "#232323",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": 6,
   "favorito": false,
@@ -5688,7 +5854,8 @@ window.PERFUMES = [
     "recomienda": true,
     "destacado": false
    }
-  }
+  },
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.65414.jpg"
  },
  {
   "id": "9am-dive-afnan",
@@ -5781,9 +5948,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.78611.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f78611.webp",
   "colorFrasco": "#7fb6d6",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": 7,
   "favorito": false,
@@ -5798,7 +5967,8 @@ window.PERFUMES = [
     "recomienda": true,
     "destacado": false
    }
-  }
+  },
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.78611.jpg"
  },
  {
   "id": "club-de-nuit-intense-man-armaf",
@@ -5887,9 +6057,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.34696.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f34696.webp",
   "colorFrasco": "#222222",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": 5,
   "favorito": false,
@@ -5904,7 +6076,8 @@ window.PERFUMES = [
     "recomienda": false,
     "destacado": false
    }
-  }
+  },
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.34696.jpg"
  },
  {
   "id": "club-de-nuit-urban-man-elixir-armaf",
@@ -6001,9 +6174,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.77860.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f77860.webp",
   "colorFrasco": "#3b3b3b",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": 8,
   "favorito": false,
@@ -6018,7 +6193,8 @@ window.PERFUMES = [
     "recomienda": true,
     "destacado": false
    }
-  }
+  },
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.77860.jpg"
  },
  {
   "id": "club-de-nuit-blue-iconic-armaf",
@@ -6116,9 +6292,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.78475.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f78475.webp",
   "colorFrasco": "#2f5fae",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": 8,
   "favorito": false,
@@ -6133,7 +6311,8 @@ window.PERFUMES = [
     "recomienda": false,
     "destacado": false
    }
-  }
+  },
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.78475.jpg"
  },
  {
   "id": "hawas-kobra-rasasi",
@@ -6214,9 +6393,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.112706.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f112706.webp",
   "colorFrasco": "#262626",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": 6,
   "favorito": false,
@@ -6231,7 +6412,8 @@ window.PERFUMES = [
     "recomienda": true,
     "destacado": false
    }
-  }
+  },
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.112706.jpg"
  },
  {
   "id": "turathi-blue-afnan",
@@ -6314,9 +6496,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.70839.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f70839.webp",
   "colorFrasco": "#3d3f8f",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": 7,
   "favorito": false,
@@ -6331,7 +6515,8 @@ window.PERFUMES = [
     "recomienda": true,
     "destacado": false
    }
-  }
+  },
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.70839.jpg"
  },
  {
   "id": "island-dreams-khadlaj",
@@ -6398,9 +6583,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.113593.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f113593.webp",
   "colorFrasco": "#2a6f6a",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": 7,
   "favorito": false,
@@ -6415,7 +6602,8 @@ window.PERFUMES = [
     "recomienda": false,
     "destacado": false
    }
-  }
+  },
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.113593.jpg"
  },
  {
   "id": "urban-man-paradise-fragrance-world",
@@ -6504,9 +6692,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.129650.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f129650.webp",
   "colorFrasco": "#1f7a3a",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": 6,
   "favorito": false,
@@ -6521,7 +6711,8 @@ window.PERFUMES = [
     "recomienda": true,
     "destacado": false
    }
-  }
+  },
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.129650.jpg"
  },
  {
   "id": "mandarin-sky-armaf",
@@ -6598,9 +6789,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.83132.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f83132.webp",
   "colorFrasco": "#3fb6d6",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": 6,
   "favorito": false,
@@ -6608,7 +6801,8 @@ window.PERFUMES = [
   "usaria": false,
   "recomienda": true,
   "compraria": null,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.83132.jpg"
  },
  {
   "id": "musamam-black-lattafa",
@@ -6703,9 +6897,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.119987.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f119987.webp",
   "colorFrasco": "#252525",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -6713,7 +6909,8 @@ window.PERFUMES = [
   "usaria": null,
   "recomienda": null,
   "compraria": null,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.119987.jpg"
  },
  {
   "id": "shk-ii-armaf",
@@ -6809,9 +7006,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.98724.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f98724.webp",
   "colorFrasco": "#2e2238",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -6819,7 +7018,8 @@ window.PERFUMES = [
   "usaria": null,
   "recomienda": null,
   "compraria": null,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.98724.jpg"
  },
  {
   "id": "hawas-for-him-rasasi",
@@ -6913,9 +7113,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.46890.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f46890.webp",
   "colorFrasco": "#a9b0cf",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": 7,
   "favorito": true,
@@ -6930,7 +7132,8 @@ window.PERFUMES = [
     "recomienda": true,
     "destacado": false
    }
-  }
+  },
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.46890.jpg"
  },
  {
   "id": "jean-lowe-vibe-maison-alhambra",
@@ -7005,9 +7208,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.103352.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f103352.webp",
   "colorFrasco": "#6ab36a",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": 6,
   "favorito": false,
@@ -7022,7 +7227,8 @@ window.PERFUMES = [
     "recomienda": false,
     "destacado": false
    }
-  }
+  },
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.103352.jpg"
  },
  {
   "id": "victorioso-maison-alhambra",
@@ -7112,9 +7318,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.92617.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f92617.webp",
   "colorFrasco": "#c9ccd0",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": 7,
   "favorito": true,
@@ -7129,7 +7337,8 @@ window.PERFUMES = [
     "recomienda": true,
     "destacado": false
    }
-  }
+  },
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.92617.jpg"
  },
  {
   "id": "victorioso-heroic-maison-alhambra",
@@ -7168,8 +7377,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Arabic Parfums",
-  "foto": "https://arabicparfums.com/cdn/shop/files/Photoroom_20250430_092621_1200x1200.jpg?v=1771073141",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/victorioso-heroic.webp",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": 5,
   "favorito": false,
@@ -7184,7 +7395,8 @@ window.PERFUMES = [
     "recomienda": false,
     "destacado": false
    }
-  }
+  },
+  "fotoOrig": "https://arabicparfums.com/cdn/shop/files/Photoroom_20250430_092621_1200x1200.jpg?v=1771073141"
  },
  {
   "id": "tropical-vibe-rayhaan",
@@ -7277,9 +7489,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.118507.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f118507.webp",
   "colorFrasco": "#e8743a",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": 8,
   "favorito": false,
@@ -7294,7 +7508,8 @@ window.PERFUMES = [
     "recomienda": true,
     "destacado": false
    }
-  }
+  },
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.118507.jpg"
  },
  {
   "id": "atlas-glacial-valley-lattafa",
@@ -7386,9 +7601,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.143900.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f143900.webp",
   "colorFrasco": "#cfe4ea",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": 5,
   "favorito": false,
@@ -7403,7 +7620,8 @@ window.PERFUMES = [
     "recomienda": false,
     "destacado": false
    }
-  }
+  },
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.143900.jpg"
  },
  {
   "id": "odyssey-aqua-armaf",
@@ -7493,9 +7711,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.83134.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f83134.webp",
   "colorFrasco": "#3a9a5b",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": 7,
   "favorito": false,
@@ -7510,7 +7730,8 @@ window.PERFUMES = [
     "recomienda": true,
     "destacado": false
    }
-  }
+  },
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.83134.jpg"
  },
  {
   "id": "perseus-maison-alhambra",
@@ -7601,9 +7822,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.88603.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f88603.webp",
   "colorFrasco": "#c4c4c4",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": 7,
   "favorito": false,
@@ -7618,7 +7841,8 @@ window.PERFUMES = [
     "recomienda": true,
     "destacado": false
    }
-  }
+  },
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.88603.jpg"
  },
  {
   "id": "encode-mountain-maison-alhambra",
@@ -7658,8 +7882,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Arabic Parfums",
-  "foto": "https://arabicparfums.com/cdn/shop/files/AntonioBanderasMediterraneo_18_512x512_5a3d4e87-8778-4a0e-ba4d-e1def935a132_1200x1200.webp?v=1771073641",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/encode-mountain.webp",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": 8,
   "favorito": false,
@@ -7674,7 +7900,8 @@ window.PERFUMES = [
     "recomienda": true,
     "destacado": false
    }
-  }
+  },
+  "fotoOrig": "https://arabicparfums.com/cdn/shop/files/AntonioBanderasMediterraneo_18_512x512_5a3d4e87-8778-4a0e-ba4d-e1def935a132_1200x1200.webp?v=1771073641"
  },
  {
   "id": "9pm-night-out-afnan",
@@ -7770,9 +7997,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.123313.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f123313.webp",
   "colorFrasco": "#2a2a2a",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": 8.5,
   "favorito": false,
@@ -7787,7 +8016,8 @@ window.PERFUMES = [
     "recomienda": true,
     "destacado": false
    }
-  }
+  },
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.123313.jpg"
  },
  {
   "id": "lion-club-elixir-casa-por-confirmar",
@@ -7812,6 +8042,8 @@ window.PERFUMES = [
   "notasPlano": null,
   "fuente": "Documento",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": 8,
   "favorito": false,
@@ -7891,9 +8123,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.130798.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f130798.webp",
   "colorFrasco": "#222222",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": 9,
   "favorito": true,
@@ -7908,7 +8142,8 @@ window.PERFUMES = [
     "recomienda": false,
     "destacado": false
    }
-  }
+  },
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.130798.jpg"
  },
  {
   "id": "obsidian-rayhaan",
@@ -7997,9 +8232,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.121721.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f121721.webp",
   "colorFrasco": "#1e1e1e",
   "estado": "frasco",
+  "probado": true,
+  "tengo": "frasco",
   "tier": "",
   "puntaje": 9.5,
   "favorito": true,
@@ -8014,7 +8251,8 @@ window.PERFUMES = [
     "recomienda": true,
     "destacado": false
    }
-  }
+  },
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.121721.jpg"
  },
  {
   "id": "corium-rayhaan",
@@ -8103,9 +8341,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.97118.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f97118.webp",
   "colorFrasco": "#8a4a2a",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": 8.5,
   "favorito": false,
@@ -8120,7 +8360,8 @@ window.PERFUMES = [
     "recomienda": true,
     "destacado": false
    }
-  }
+  },
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.97118.jpg"
  },
  {
   "id": "aether-french-avenue",
@@ -8212,9 +8453,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.94702.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f94702.webp",
   "colorFrasco": "#8ab8a8",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": 8,
   "favorito": false,
@@ -8229,7 +8472,8 @@ window.PERFUMES = [
     "recomienda": false,
     "destacado": false
    }
-  }
+  },
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.94702.jpg"
  },
  {
   "id": "nocturno-homme-rayhaan",
@@ -8319,9 +8563,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.116731.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f116731.webp",
   "colorFrasco": "#1f2d4a",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": 9,
   "favorito": false,
@@ -8336,7 +8582,8 @@ window.PERFUMES = [
     "recomienda": true,
     "destacado": true
    }
-  }
+  },
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.116731.jpg"
  },
  {
   "id": "liquid-brun-french-avenue",
@@ -8428,9 +8675,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.94713.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f94713.webp",
   "colorFrasco": "#7a3a22",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": 9,
   "favorito": true,
@@ -8445,7 +8694,8 @@ window.PERFUMES = [
     "recomienda": true,
     "destacado": true
    }
-  }
+  },
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.94713.jpg"
  },
  {
   "id": "fakhar-black-lattafa",
@@ -8538,9 +8788,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.70465.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f70465.webp",
   "colorFrasco": "#2a2a2a",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": 9,
   "favorito": true,
@@ -8555,7 +8807,8 @@ window.PERFUMES = [
     "recomienda": true,
     "destacado": false
    }
-  }
+  },
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.70465.jpg"
  },
  {
   "id": "atlantis-casa-por-confirmar",
@@ -8645,8 +8898,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.113595.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f113595.webp",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": 8,
   "favorito": false,
@@ -8661,7 +8916,8 @@ window.PERFUMES = [
     "recomienda": true,
     "destacado": false
    }
-  }
+  },
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.113595.jpg"
  },
  {
   "id": "nocturno-elixir-rayhaan",
@@ -8746,9 +9002,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.132522.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f132522.webp",
   "colorFrasco": "#24365a",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": 7,
   "favorito": false,
@@ -8763,7 +9021,8 @@ window.PERFUMES = [
     "recomienda": false,
     "destacado": false
    }
-  }
+  },
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.132522.jpg"
  },
  {
   "id": "asad-zanzibar-lattafa",
@@ -8852,9 +9111,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.90713.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f90713.webp",
   "colorFrasco": "#2d58b0",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": 6,
   "favorito": false,
@@ -8869,7 +9130,8 @@ window.PERFUMES = [
     "recomienda": false,
     "destacado": false
    }
-  }
+  },
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.90713.jpg"
  },
  {
   "id": "hawas-black-rasasi",
@@ -8955,9 +9217,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.96817.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f96817.webp",
   "colorFrasco": "#1f1f1f",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": 4,
   "favorito": false,
@@ -8972,7 +9236,8 @@ window.PERFUMES = [
     "recomienda": false,
     "destacado": false
    }
-  }
+  },
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.96817.jpg"
  },
  {
   "id": "vintage-radio-lattafa",
@@ -9062,9 +9327,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.89454.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f89454.webp",
   "colorFrasco": "#b4523a",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": 6.5,
   "favorito": false,
@@ -9079,7 +9346,8 @@ window.PERFUMES = [
     "recomienda": true,
     "destacado": true
    }
-  }
+  },
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.89454.jpg"
  },
  {
   "id": "opulence-leather-maison-alhambra",
@@ -9162,9 +9430,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.143071.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f143071.webp",
   "colorFrasco": "#222222",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": 7.5,
   "favorito": false,
@@ -9179,7 +9449,8 @@ window.PERFUMES = [
     "recomienda": true,
     "destacado": false
    }
-  }
+  },
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.143071.jpg"
  },
  {
   "id": "dark-leather-rayhaan",
@@ -9270,9 +9541,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.97122.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f97122.webp",
   "colorFrasco": "#262b38",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": 7.5,
   "favorito": false,
@@ -9287,7 +9560,8 @@ window.PERFUMES = [
     "recomienda": true,
     "destacado": true
    }
-  }
+  },
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.97122.jpg"
  },
  {
   "id": "eternal-touch-maison-alhambra",
@@ -9377,9 +9651,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.100485.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f100485.webp",
   "colorFrasco": "#9a7a3a",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": 8,
   "favorito": false,
@@ -9394,7 +9670,8 @@ window.PERFUMES = [
     "recomienda": false,
     "destacado": false
    }
-  }
+  },
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.100485.jpg"
  },
  {
   "id": "shaheen-silver-lattafa",
@@ -9483,9 +9760,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.82815.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f82815.webp",
   "colorFrasco": "#2a2a2a",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": 7.5,
   "favorito": true,
@@ -9500,7 +9779,8 @@ window.PERFUMES = [
     "recomienda": true,
     "destacado": false
    }
-  }
+  },
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.82815.jpg"
  },
  {
   "id": "laventure-al-haramain",
@@ -9576,9 +9856,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.40405.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f40405.webp",
   "colorFrasco": "#9a9a9a",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": 7,
   "favorito": false,
@@ -9617,7 +9899,8 @@ window.PERFUMES = [
     "recomienda": false,
     "destacado": false
    }
-  }
+  },
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.40405.jpg"
  },
  {
   "id": "laventure-knight-al-haramain",
@@ -9708,9 +9991,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.51824.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f51824.webp",
   "colorFrasco": "#d6d6d6",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": 5,
   "favorito": false,
@@ -9731,7 +10016,8 @@ window.PERFUMES = [
     "recomienda": false,
     "destacado": false
    }
-  }
+  },
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.51824.jpg"
  },
  {
   "id": "azul-rayhaan",
@@ -9793,9 +10079,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.135602.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f135602.webp",
   "colorFrasco": "#5fb0b8",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": 8,
   "favorito": false,
@@ -9834,7 +10122,8 @@ window.PERFUMES = [
     "recomienda": false,
     "destacado": false
    }
-  }
+  },
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.135602.jpg"
  },
  {
   "id": "hawas-chrome-rasasi",
@@ -9921,9 +10210,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.136922.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f136922.webp",
   "colorFrasco": "#c4c4c4",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": 8.5,
   "favorito": true,
@@ -9962,7 +10253,8 @@ window.PERFUMES = [
     "recomienda": true,
     "destacado": false
    }
-  }
+  },
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.136922.jpg"
  },
  {
   "id": "victorioso-legacy-maison-alhambra",
@@ -10053,9 +10345,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.139940.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f139940.webp",
   "colorFrasco": "#2c3e6b",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": 4,
   "favorito": false,
@@ -10094,7 +10388,8 @@ window.PERFUMES = [
     "recomienda": false,
     "destacado": false
    }
-  }
+  },
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.139940.jpg"
  },
  {
   "id": "nitro-black-dumont",
@@ -10189,9 +10484,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.73022.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f73022.webp",
   "colorFrasco": "#4a5248",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": 7,
   "favorito": false,
@@ -10218,7 +10515,8 @@ window.PERFUMES = [
     "recomienda": false,
     "destacado": false
    }
-  }
+  },
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.73022.jpg"
  },
  {
   "id": "nitro-blue-dumont",
@@ -10313,9 +10611,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.73021.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f73021.webp",
   "colorFrasco": "#2a5aa8",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": 7,
   "favorito": false,
@@ -10342,7 +10642,8 @@ window.PERFUMES = [
     "recomienda": true,
     "destacado": false
    }
-  }
+  },
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.73021.jpg"
  },
  {
   "id": "nitro-white-dumont",
@@ -10434,9 +10735,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.95995.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f95995.webp",
   "colorFrasco": "#e6e2da",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": 9,
   "favorito": true,
@@ -10469,7 +10772,8 @@ window.PERFUMES = [
     "recomienda": true,
     "destacado": false
    }
-  }
+  },
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.95995.jpg"
  },
  {
   "id": "nitro-pour-homme-dumont",
@@ -10560,9 +10864,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.73020.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f73020.webp",
   "colorFrasco": "#a86a2a",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": 7.5,
   "favorito": false,
@@ -10601,7 +10907,8 @@ window.PERFUMES = [
     "recomienda": false,
     "destacado": false
    }
-  }
+  },
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.73020.jpg"
  },
  {
   "id": "nitro-pour-homme-intense-dumont",
@@ -10702,9 +11009,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.93955.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f93955.webp",
   "colorFrasco": "#222222",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": 7,
   "favorito": false,
@@ -10743,7 +11052,8 @@ window.PERFUMES = [
     "recomienda": false,
     "destacado": false
    }
-  }
+  },
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.93955.jpg"
  },
  {
   "id": "atlas-lattafa",
@@ -10833,9 +11143,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.89765.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f89765.webp",
   "colorFrasco": "#cfd3d4",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": 7,
   "favorito": false,
@@ -10843,7 +11155,8 @@ window.PERFUMES = [
   "usaria": false,
   "recomienda": true,
   "compraria": null,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.89765.jpg"
  },
  {
   "id": "tommy-now-tommy-hilfiger",
@@ -10927,9 +11240,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.51929.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f51929.webp",
   "colorFrasco": "#2a3560",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": 9,
   "favorito": true,
@@ -10950,7 +11265,8 @@ window.PERFUMES = [
     "recomienda": null,
     "destacado": false
    }
-  }
+  },
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.51929.jpg"
  },
  {
   "id": "tommy-tommy-hilfiger",
@@ -11037,9 +11353,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.6314.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f6314.webp",
   "colorFrasco": "#e4e4e0",
   "estado": "frasco",
+  "probado": true,
+  "tengo": "frasco",
   "tier": "",
   "puntaje": 9,
   "favorito": true,
@@ -11060,7 +11378,8 @@ window.PERFUMES = [
     "recomienda": null,
     "destacado": false
    }
-  }
+  },
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.6314.jpg"
  },
  {
   "id": "starwalker-montblanc",
@@ -11132,9 +11451,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.4023.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f4023.webp",
   "colorFrasco": "#cfd3d6",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": 7,
   "favorito": false,
@@ -11155,7 +11476,8 @@ window.PERFUMES = [
     "recomienda": null,
     "destacado": false
    }
-  }
+  },
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.4023.jpg"
  },
  {
   "id": "invade-mykonos",
@@ -11247,9 +11569,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.121109.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f121109.webp",
   "colorFrasco": "#e0a23a",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": 7,
   "favorito": false,
@@ -11270,7 +11594,8 @@ window.PERFUMES = [
     "recomienda": null,
     "destacado": false
    }
-  }
+  },
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.121109.jpg"
  },
  {
   "id": "glitch-mykonos",
@@ -11362,9 +11687,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.121106.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f121106.webp",
   "colorFrasco": "#5ac0c8",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": 8,
   "favorito": true,
@@ -11403,7 +11730,8 @@ window.PERFUMES = [
     "recomienda": null,
     "destacado": false
    }
-  }
+  },
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.121106.jpg"
  },
  {
   "id": "game-of-spades-king-jo-milano-paris",
@@ -11482,9 +11810,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.74103.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f74103.webp",
   "colorFrasco": "#b99a4a",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": 8,
   "favorito": true,
@@ -11505,7 +11835,8 @@ window.PERFUMES = [
     "recomienda": null,
     "destacado": false
    }
-  }
+  },
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.74103.jpg"
  },
  {
   "id": "aquatica-rayhaan",
@@ -11574,9 +11905,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.120605.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f120605.webp",
   "colorFrasco": "#6cc6d8",
   "estado": "frasco",
+  "probado": true,
+  "tengo": "frasco",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -11584,7 +11917,8 @@ window.PERFUMES = [
   "usaria": true,
   "recomienda": null,
   "compraria": null,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.120605.jpg"
  },
  {
   "id": "carbon-edition-al-haramain",
@@ -11666,9 +12000,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.73207.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f73207.webp",
   "colorFrasco": "#6b6b6b",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -11676,7 +12012,8 @@ window.PERFUMES = [
   "usaria": null,
   "recomienda": null,
   "compraria": null,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.73207.jpg"
  },
  {
   "id": "fresh-wave-rayhaan",
@@ -11770,9 +12107,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.133275.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f133275.webp",
   "colorFrasco": "#2f78c4",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -11780,7 +12119,8 @@ window.PERFUMES = [
   "usaria": null,
   "recomienda": null,
   "compraria": null,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.133275.jpg"
  },
  {
   "id": "lion-rayhaan",
@@ -11873,9 +12213,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.105031.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f105031.webp",
   "colorFrasco": "#2a2620",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -11883,7 +12225,8 @@ window.PERFUMES = [
   "usaria": true,
   "recomienda": null,
   "compraria": true,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.105031.jpg"
  },
  {
   "id": "check-mate-king-casa-por-confirmar",
@@ -11964,8 +12307,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.98725.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f98725.webp",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -11973,7 +12318,8 @@ window.PERFUMES = [
   "usaria": true,
   "recomienda": null,
   "compraria": true,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.98725.jpg"
  },
  {
   "id": "vulcan-feu-french-avenue",
@@ -12067,9 +12413,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.105520.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f105520.webp",
   "colorFrasco": "#3ab8c0",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -12077,7 +12425,8 @@ window.PERFUMES = [
   "usaria": true,
   "recomienda": null,
   "compraria": null,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.105520.jpg"
  },
  {
   "id": "cedrus-blanc-rayhaan",
@@ -12143,9 +12492,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.138575.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f138575.webp",
   "colorFrasco": "#e0d6c0",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -12153,7 +12504,8 @@ window.PERFUMES = [
   "usaria": false,
   "recomienda": null,
   "compraria": null,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.138575.jpg"
  },
  {
   "id": "explorer-platinum-montblanc",
@@ -12223,9 +12575,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.81392.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f81392.webp",
   "colorFrasco": "#bfc2c4",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -12233,7 +12587,8 @@ window.PERFUMES = [
   "usaria": true,
   "recomienda": null,
   "compraria": true,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.81392.jpg"
  },
  {
   "id": "hawas-verde-rasasi",
@@ -12314,9 +12669,11 @@ window.PERFUMES = [
    "Ámbar"
   ],
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.117625.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f117625.webp",
   "colorFrasco": "#b8cc6a",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -12324,7 +12681,8 @@ window.PERFUMES = [
   "usaria": null,
   "recomienda": null,
   "compraria": null,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.117625.jpg"
  },
  {
   "id": "connoisseur-armaf",
@@ -12417,9 +12775,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.98721.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f98721.webp",
   "colorFrasco": "#2b2b2b",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -12427,7 +12787,8 @@ window.PERFUMES = [
   "usaria": true,
   "recomienda": null,
   "compraria": true,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.98721.jpg"
  },
  {
   "id": "urban-man-le-parfum-fragrance-world",
@@ -12510,9 +12871,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.127889.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f127889.webp",
   "colorFrasco": "#222222",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -12520,7 +12883,8 @@ window.PERFUMES = [
   "usaria": true,
   "recomienda": null,
   "compraria": true,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.127889.jpg"
  },
  {
   "id": "nitro-platinum-dumont",
@@ -12620,9 +12984,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.101991.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f101991.webp",
   "colorFrasco": "#3a3a3a",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -12630,7 +12996,8 @@ window.PERFUMES = [
   "usaria": null,
   "recomienda": null,
   "compraria": false,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.101991.jpg"
  },
  {
   "id": "fakhar-platin-lattafa",
@@ -12721,9 +13088,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.107363.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f107363.webp",
   "colorFrasco": "#d9d9d6",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -12731,7 +13100,8 @@ window.PERFUMES = [
   "usaria": null,
   "recomienda": null,
   "compraria": null,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.107363.jpg"
  },
  {
   "id": "amber-oud-private-edition-al-haramain",
@@ -12825,9 +13195,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.83046.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f83046.webp",
   "colorFrasco": "#262626",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -12835,7 +13207,8 @@ window.PERFUMES = [
   "usaria": null,
   "recomienda": null,
   "compraria": null,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.83046.jpg"
  },
  {
   "id": "amber-oud-dubai-night-al-haramain",
@@ -12927,9 +13300,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.96481.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f96481.webp",
   "colorFrasco": "#2a3f9a",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -12937,7 +13312,8 @@ window.PERFUMES = [
   "usaria": null,
   "recomienda": null,
   "compraria": null,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.96481.jpg"
  },
  {
   "id": "oudh-musk-al-haramain",
@@ -13007,9 +13383,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.97996.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f97996.webp",
   "colorFrasco": "#6a3a2a",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -13017,7 +13395,8 @@ window.PERFUMES = [
   "usaria": null,
   "recomienda": null,
   "compraria": null,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.97996.jpg"
  },
  {
   "id": "pacific-aura-rayhaan",
@@ -13091,9 +13470,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.109709.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f109709.webp",
   "colorFrasco": "#3fa6c8",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -13101,7 +13482,8 @@ window.PERFUMES = [
   "usaria": null,
   "recomienda": null,
   "compraria": null,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.109709.jpg"
  },
  {
   "id": "pacific-aloha-rayhaan",
@@ -13181,9 +13563,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.135601.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f135601.webp",
   "colorFrasco": "#4aa0d0",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -13191,7 +13575,8 @@ window.PERFUMES = [
   "usaria": null,
   "recomienda": null,
   "compraria": null,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.135601.jpg"
  },
  {
   "id": "cordova-rayhaan",
@@ -13264,9 +13649,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.97120.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f97120.webp",
   "colorFrasco": "#6a2a2e",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -13274,7 +13661,8 @@ window.PERFUMES = [
   "usaria": null,
   "recomienda": null,
   "compraria": null,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.97120.jpg"
  },
  {
   "id": "supremacy-incense-afnan",
@@ -13367,9 +13755,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.64372.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f64372.webp",
   "colorFrasco": "#2f5a66",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -13377,7 +13767,8 @@ window.PERFUMES = [
   "usaria": null,
   "recomienda": null,
   "compraria": null,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.64372.jpg"
  },
  {
   "id": "dreamscape-mykonos",
@@ -13471,8 +13862,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.121104.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f121104.webp",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -13480,7 +13873,8 @@ window.PERFUMES = [
   "usaria": null,
   "recomienda": null,
   "compraria": null,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.121104.jpg"
  },
  {
   "id": "penthouse-mykonos",
@@ -13577,8 +13971,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.121121.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f121121.webp",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -13586,7 +13982,8 @@ window.PERFUMES = [
   "usaria": null,
   "recomienda": null,
   "compraria": null,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.121121.jpg"
  },
  {
   "id": "game-of-spades-wildcard-jo-milano-paris",
@@ -13677,9 +14074,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.103910.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f103910.webp",
   "colorFrasco": "#2a2620",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -13687,7 +14086,8 @@ window.PERFUMES = [
   "usaria": true,
   "recomienda": null,
   "compraria": true,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.103910.jpg"
  },
  {
   "id": "santorini-matin-martin",
@@ -13776,9 +14176,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.84692.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f84692.webp",
   "colorFrasco": "#3a6aa0",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -13786,7 +14188,8 @@ window.PERFUMES = [
   "usaria": true,
   "recomienda": null,
   "compraria": null,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.84692.jpg"
  },
  {
   "id": "jungle-vibe-rayhaan",
@@ -13874,9 +14277,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.123211.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f123211.webp",
   "colorFrasco": "#3a8a3a",
   "estado": "frasco",
+  "probado": true,
+  "tengo": "frasco",
   "tier": "",
   "puntaje": 9,
   "favorito": false,
@@ -13891,7 +14296,8 @@ window.PERFUMES = [
     "recomienda": true,
     "destacado": false
    }
-  }
+  },
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.123211.jpg"
  },
  {
   "id": "smooth-pace-adidas",
@@ -13975,9 +14381,11 @@ window.PERFUMES = [
    "Siempreviva"
   ],
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.120996.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f120996.webp",
   "colorFrasco": "#b9d4e8",
   "estado": "frasco",
+  "probado": true,
+  "tengo": "frasco",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -13985,7 +14393,8 @@ window.PERFUMES = [
   "usaria": true,
   "recomienda": null,
   "compraria": null,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.120996.jpg"
  },
  {
   "id": "man-silver-zara",
@@ -14070,9 +14479,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.136724.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f136724.webp",
   "colorFrasco": "#6f7a6a",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -14080,7 +14491,8 @@ window.PERFUMES = [
   "usaria": true,
   "recomienda": null,
   "compraria": null,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.136724.jpg"
  },
  {
   "id": "1-million-lucky-rabanne",
@@ -14176,8 +14588,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.48903.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f48903.webp",
   "estado": "frasco",
+  "probado": true,
+  "tengo": "frasco",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -14185,7 +14599,8 @@ window.PERFUMES = [
   "usaria": true,
   "recomienda": null,
   "compraria": null,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.48903.jpg"
  },
  {
   "id": "island-khadlaj",
@@ -14277,9 +14692,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.102362.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f102362.webp",
   "colorFrasco": "#2f8a86",
   "estado": "frasco",
+  "probado": true,
+  "tengo": "frasco",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -14287,7 +14704,8 @@ window.PERFUMES = [
   "usaria": true,
   "recomienda": null,
   "compraria": null,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.102362.jpg"
  },
  {
   "id": "le-beau-paradise-garden-jean-paul-gaultier",
@@ -14378,9 +14796,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.88836.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f88836.webp",
   "colorFrasco": "#4a9a5a",
   "estado": "frasco",
+  "probado": true,
+  "tengo": "frasco",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -14388,7 +14808,8 @@ window.PERFUMES = [
   "usaria": true,
   "recomienda": null,
   "compraria": null,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.88836.jpg"
  },
  {
   "id": "born-in-roma-purple-melancholia-valentino",
@@ -14474,9 +14895,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.120986.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f120986.webp",
   "colorFrasco": "#6a4a9a",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -14484,7 +14907,8 @@ window.PERFUMES = [
   "usaria": true,
   "recomienda": null,
   "compraria": null,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.120986.jpg"
  },
  {
   "id": "y-yves-saint-laurent",
@@ -14577,8 +15001,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.50757.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f50757.webp",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -14586,7 +15012,8 @@ window.PERFUMES = [
   "usaria": null,
   "recomienda": null,
   "compraria": null,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.50757.jpg"
  },
  {
   "id": "le-male-le-parfum-jean-paul-gaultier",
@@ -14669,9 +15096,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.61856.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f61856.webp",
   "colorFrasco": "#2a2f4a",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -14679,7 +15108,8 @@ window.PERFUMES = [
   "usaria": null,
   "recomienda": null,
   "compraria": null,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.61856.jpg"
  },
  {
   "id": "dior-homme-parfum-dior",
@@ -14769,9 +15199,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.27417.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f27417.webp",
   "colorFrasco": "#3a2a1e",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -14779,7 +15211,8 @@ window.PERFUMES = [
   "usaria": true,
   "recomienda": null,
   "compraria": null,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.27417.jpg"
  },
  {
   "id": "khamrah-lattafa",
@@ -14864,9 +15297,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.75805.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f75805.webp",
   "colorFrasco": "#c9873f",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -14874,7 +15309,8 @@ window.PERFUMES = [
   "usaria": false,
   "recomienda": null,
   "compraria": null,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.75805.jpg"
  },
  {
   "id": "stronger-with-you-intensely-emporio-armani",
@@ -14962,9 +15398,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.52802.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f52802.webp",
   "colorFrasco": "#3a2a22",
   "estado": "probado",
+  "probado": true,
+  "tengo": "",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -14972,7 +15410,8 @@ window.PERFUMES = [
   "usaria": false,
   "recomienda": null,
   "compraria": null,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.52802.jpg"
  },
  {
   "id": "cocoa-morado-french-avenue",
@@ -15078,9 +15517,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.98886.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f98886.webp",
   "colorFrasco": "#5a2a4a",
   "estado": "decant",
+  "probado": false,
+  "tengo": "decant",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -15088,7 +15529,8 @@ window.PERFUMES = [
   "usaria": null,
   "recomienda": null,
   "compraria": null,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.98886.jpg"
  },
  {
   "id": "hawas-elixir-rasasi",
@@ -15179,9 +15621,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.110808.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f110808.webp",
   "colorFrasco": "#e8c84a",
   "estado": "decant",
+  "probado": false,
+  "tengo": "decant",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -15189,7 +15633,8 @@ window.PERFUMES = [
   "usaria": null,
   "recomienda": null,
   "compraria": null,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.110808.jpg"
  },
  {
   "id": "white-edition-al-haramain",
@@ -15281,9 +15726,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.73210.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f73210.webp",
   "colorFrasco": "#c9b48a",
   "estado": "decant",
+  "probado": false,
+  "tengo": "decant",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -15291,7 +15738,8 @@ window.PERFUMES = [
   "usaria": null,
   "recomienda": null,
   "compraria": null,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.73210.jpg"
  },
  {
   "id": "amber-oud-gold-edition-extreme-al-haramain",
@@ -15384,9 +15832,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.78612.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f78612.webp",
   "colorFrasco": "#d6a63a",
   "estado": "decant",
+  "probado": false,
+  "tengo": "decant",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -15394,7 +15844,8 @@ window.PERFUMES = [
   "usaria": null,
   "recomienda": null,
   "compraria": null,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.78612.jpg"
  },
  {
   "id": "cool-water-davidoff",
@@ -15477,9 +15928,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.507.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f507.webp",
   "colorFrasco": "#2f7fc4",
   "estado": "decant",
+  "probado": false,
+  "tengo": "decant",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -15487,7 +15940,8 @@ window.PERFUMES = [
   "usaria": null,
   "recomienda": null,
   "compraria": null,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.507.jpg"
  },
  {
   "id": "lail-maleki-oud-lattafa",
@@ -15580,9 +16034,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.82789.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f82789.webp",
   "colorFrasco": "#8a4a24",
   "estado": "decant",
+  "probado": false,
+  "tengo": "decant",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -15590,7 +16046,8 @@ window.PERFUMES = [
   "usaria": null,
   "recomienda": null,
   "compraria": null,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.82789.jpg"
  },
  {
   "id": "perseus-exclusif-maison-alhambra",
@@ -15684,9 +16141,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.91885.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f91885.webp",
   "colorFrasco": "#3d3d3d",
   "estado": "decant",
+  "probado": false,
+  "tengo": "decant",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -15694,7 +16153,8 @@ window.PERFUMES = [
   "usaria": null,
   "recomienda": null,
   "compraria": null,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.91885.jpg"
  },
  {
   "id": "momento-riiffs",
@@ -15785,8 +16245,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.103346.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f103346.webp",
   "estado": "decant",
+  "probado": false,
+  "tengo": "decant",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -15794,7 +16256,8 @@ window.PERFUMES = [
   "usaria": null,
   "recomienda": null,
   "compraria": null,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.103346.jpg"
  },
  {
   "id": "rare-carbon-afnan",
@@ -15887,9 +16350,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.66627.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f66627.webp",
   "colorFrasco": "#b9b9b6",
   "estado": "decant",
+  "probado": false,
+  "tengo": "decant",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -15897,7 +16362,8 @@ window.PERFUMES = [
   "usaria": null,
   "recomienda": null,
   "compraria": null,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.66627.jpg"
  },
  {
   "id": "habik-lattafa",
@@ -15991,9 +16457,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.110353.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f110353.webp",
   "colorFrasco": "#6a4a8a",
   "estado": "decant",
+  "probado": false,
+  "tengo": "decant",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -16001,7 +16469,8 @@ window.PERFUMES = [
   "usaria": null,
   "recomienda": null,
   "compraria": null,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.110353.jpg"
  },
  {
   "id": "supremacy-noir-afnan",
@@ -16071,9 +16540,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.40683.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f40683.webp",
   "colorFrasco": "#222222",
   "estado": "decant",
+  "probado": false,
+  "tengo": "decant",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -16081,7 +16552,8 @@ window.PERFUMES = [
   "usaria": null,
   "recomienda": null,
   "compraria": null,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.40683.jpg"
  },
  {
   "id": "star-men-fragrance-world",
@@ -16183,9 +16655,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.101350.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f101350.webp",
   "colorFrasco": "#24306a",
   "estado": "decant",
+  "probado": false,
+  "tengo": "decant",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -16193,7 +16667,8 @@ window.PERFUMES = [
   "usaria": null,
   "recomienda": null,
   "compraria": null,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.101350.jpg"
  },
  {
   "id": "historic-olmeda-afnan",
@@ -16287,9 +16762,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.75670.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f75670.webp",
   "colorFrasco": "#233f78",
   "estado": "decant",
+  "probado": false,
+  "tengo": "decant",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -16297,7 +16774,8 @@ window.PERFUMES = [
   "usaria": null,
   "recomienda": null,
   "compraria": null,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.75670.jpg"
  },
  {
   "id": "vantage-rayhaan",
@@ -16382,9 +16860,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.143352.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f143352.webp",
   "colorFrasco": "#8a4a2a",
   "estado": "decant",
+  "probado": false,
+  "tengo": "decant",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -16392,7 +16872,8 @@ window.PERFUMES = [
   "usaria": null,
   "recomienda": null,
   "compraria": null,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.143352.jpg"
  },
  {
   "id": "azure-spirit-anfar",
@@ -16485,8 +16966,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.106485.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f106485.webp",
   "estado": "decant",
+  "probado": false,
+  "tengo": "decant",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -16494,7 +16977,8 @@ window.PERFUMES = [
   "usaria": null,
   "recomienda": null,
   "compraria": null,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.106485.jpg"
  },
  {
   "id": "date-nights-homme-anfar",
@@ -16556,8 +17040,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.106502.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f106502.webp",
   "estado": "decant",
+  "probado": false,
+  "tengo": "decant",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -16565,7 +17051,8 @@ window.PERFUMES = [
   "usaria": null,
   "recomienda": null,
   "compraria": null,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.106502.jpg"
  },
  {
   "id": "hayaati-al-maleky-lattafa",
@@ -16653,9 +17140,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.84306.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f84306.webp",
   "colorFrasco": "#4a7fb0",
   "estado": "decant",
+  "probado": false,
+  "tengo": "decant",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -16663,7 +17152,8 @@ window.PERFUMES = [
   "usaria": null,
   "recomienda": null,
   "compraria": null,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.84306.jpg"
  },
  {
   "id": "turathi-electric-afnan",
@@ -16755,9 +17245,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.108244.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f108244.webp",
   "colorFrasco": "#8fc3de",
   "estado": "decant",
+  "probado": false,
+  "tengo": "decant",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -16765,7 +17257,8 @@ window.PERFUMES = [
   "usaria": null,
   "recomienda": null,
   "compraria": null,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.108244.jpg"
  },
  {
   "id": "bareq-ard-al-zaafaran",
@@ -16857,8 +17350,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.128363.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f128363.webp",
   "estado": "decant",
+  "probado": false,
+  "tengo": "decant",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -16866,7 +17361,8 @@ window.PERFUMES = [
   "usaria": null,
   "recomienda": null,
   "compraria": null,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.128363.jpg"
  },
  {
   "id": "extravagant-lover-maison-alhambra",
@@ -16945,9 +17441,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.115960.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f115960.webp",
   "colorFrasco": "#2e3a2e",
   "estado": "decant",
+  "probado": false,
+  "tengo": "decant",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -16955,7 +17453,8 @@ window.PERFUMES = [
   "usaria": null,
   "recomienda": null,
   "compraria": null,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.115960.jpg"
  },
  {
   "id": "california-blue-mykonos",
@@ -17047,8 +17546,10 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.120464.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f120464.webp",
   "estado": "decant",
+  "probado": false,
+  "tengo": "decant",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -17056,7 +17557,8 @@ window.PERFUMES = [
   "usaria": null,
   "recomienda": null,
   "compraria": null,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.120464.jpg"
  },
  {
   "id": "empire-mykonos",
@@ -17124,9 +17626,11 @@ window.PERFUMES = [
   },
   "notasPlano": null,
   "fuente": "Fragrantica",
-  "foto": "https://fimgs.net/mdimg/perfume-thumbs/375x500.136806.jpg",
+  "foto": "https://nuqgalljucvxjgywgezu.supabase.co/storage/v1/object/public/frascos/f136806.webp",
   "colorFrasco": "#222222",
   "estado": "decant",
+  "probado": false,
+  "tengo": "decant",
   "tier": "",
   "puntaje": null,
   "favorito": false,
@@ -17134,7 +17638,8 @@ window.PERFUMES = [
   "usaria": null,
   "recomienda": null,
   "compraria": null,
-  "resenas": {}
+  "resenas": {},
+  "fotoOrig": "https://fimgs.net/mdimg/perfume-thumbs/375x500.136806.jpg"
  },
  {
   "id": "rey-de-reyes-bharara",
@@ -17159,6 +17664,8 @@ window.PERFUMES = [
   "notasPlano": null,
   "fuente": "Documento",
   "estado": "decant",
+  "probado": false,
+  "tengo": "decant",
   "tier": "",
   "puntaje": null,
   "favorito": false,
