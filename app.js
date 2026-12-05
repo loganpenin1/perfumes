@@ -388,6 +388,68 @@ function groups(list) {
 	if (UI.orden !== "perfil") return [[null, list]];
 	return PF.map((f) => [f, list.filter((p) => p.perfil === f.id)]).filter(([, l]) => l.length);
 }
+// ---------- Perfil de cada participante ----------
+function revStats(n) {
+	const ops = P.map((p) => ({ p, o: opOf(p, n) }));
+	const rated = ops.filter((x) => x.o.puntaje != null);
+	const favs = ops.filter((x) => x.o.favorito || x.o.destacado).map((x) => x.p);
+	const wish = ops.filter((x) => x.o.deseado).map((x) => x.p);
+	const avg = rated.length ? rated.reduce((s, x) => s + x.o.puntaje, 0) / rated.length : null;
+	// Cuánto "suma" cada perfume a su gusto: lo que pasa del 5, más un plus si es favorito
+	const like = (x) => Math.max(0, (x.o.puntaje ?? (x.o.favorito ? 8 : 5)) - 5) + (x.o.favorito || x.o.destacado ? 2 : 0) + (x.o.deseado ? 1 : 0);
+	const dislike = (x) => (x.o.puntaje != null ? Math.max(0, 6 - x.o.puntaje) : 0);
+	const tally = (w, keyFn) => {
+		const acc = new Map(), color = {};
+		let tot = 0;
+		for (const x of ops) { const k = w(x); if (!k) continue; tot += k; for (const [name, v, c] of keyFn(x.p)) { acc.set(name, (acc.get(name) || 0) + k * v); if (c) color[name] = c; } }
+		return [...acc.entries()].sort((a, b) => b[1] - a[1]).map(([name, v]) => ({ n: name, v: tot ? v / tot : 0, c: color[name] }));
+	};
+	const accKey = (p) => p.acordes.map((a) => [a.n, a.v / 100, a.c]);
+	const noteKey = (p) => (p.piramide ? [...p.piramide.salida, ...p.piramide.corazon, ...p.piramide.fondo] : p.notas || []).map((x) => [typeof x === "string" ? x : x.n || x, 1]);
+	const groupKey = (p) => (PERFIL[p.perfil] && PERFIL[p.perfil].tipo !== "grupo" ? [[p.perfil, 1]] : []);
+	return { ops, rated, favs, wish, avg, acordes: tally(like, accKey), notas: tally(like, noteKey), grupos: tally(like, groupKey), menos: lowAcc(tally(dislike, accKey), tally(like, accKey)) };
+}
+// Acordes que pesan más en lo que le gustó poco que en lo que le gustó (para no repetir los de siempre)
+function lowAcc(low, high) {
+	const h = Object.fromEntries(high.map((x) => [x.n, x.v]));
+	return low.map((x) => ({ ...x, v: x.v - (h[x.n] || 0) })).filter((x) => x.v > 0.04).sort((a, b) => b.v - a.v);
+}
+function revView(n) {
+	const s = revStats(n);
+	const top = [...s.rated].sort((a, b) => b.o.puntaje - a.o.puntaje);
+	const max = s.acordes[0]?.v || 1, maxLow = s.menos[0]?.v || 1;
+	const bars = (list, m) => list.map((a, j) => `<div class="bar"><span>${esc(a.n)}</span><div><i style="width:${Math.round((a.v / m) * 100)}%;background:${a.c || "var(--fg)"};animation-delay:${j * 50}ms"></i></div></div>`).join("");
+	const mini = (p, extra = "") => `<a class="pmini" href="#/p/${p.id}" style="${vars(p)}">${thumb(p)}<span><b>${esc(p.nombre)}</b><small>${esc(p.casa)}</small></span>${extra}</a>`;
+	const score = (x) => `<span class="pm-score">${fmt(x.o.puntaje)}</span>`;
+	const dom = s.acordes.slice(0, 3).map((a) => a.n.toLowerCase());
+	const g = s.grupos[0] && PERFIL[s.grupos[0].n];
+	const empty = !s.rated.length && !s.favs.length && !s.wish.length;
+	return `<div class="prof">
+		<a class="back link" href="#/">← Todos los perfumes</a>
+		<div class="prof-head">
+			<div class="avatar" aria-hidden="true">${esc(n.charAt(0))}</div>
+			<div><h1>${esc(n)}</h1>
+			<p>${s.rated.length} perfumes puntuados${s.avg != null ? ` · promedio ${fmt(Math.round(s.avg * 10) / 10)}` : ""} · ${s.favs.length} favoritos · ${s.wish.length} deseados</p></div>
+		</div>
+		<nav class="chips prof-nav" aria-label="Participantes">${REV.map((x) => `<a class="tag${x === n ? " on" : ""}" href="${revHref(x)}" ${x === n ? 'aria-current="page"' : ""}>${esc(x)}</a>`).join("")}</nav>
+		${empty ? `<p class="empty">${esc(n)} todavía no tiene opiniones cargadas.${canEdit() ? " Elegilo en «Opinando como» o usá el modo cata para cargarlas." : ""}</p>` : `
+		<section class="prof-sum">
+			<p class="prof-line">${dom.length ? `Le tiran los perfumes <b>${esc(dom.join(", ").replace(/, ([^,]*)$/, " y $1"))}</b>.` : ""}${g ? ` Su grupo favorito de la lista por probar: <b>${esc(g.name)}</b>.` : ""}</p>
+		</section>
+		<div class="prof-grid">
+			<section><h2 class="label">Acordes que más le gustan</h2><div class="bars">${bars(s.acordes.slice(0, 8), max)}</div></section>
+			<section><h2 class="label">Notas preferidas</h2><div class="chips">${s.notas.slice(0, 16).map((x, i) => `<span class="tag${i < 5 ? " strong" : ""}">${esc(x.n)}</span>`).join("") || '<span class="hint">Sin datos</span>'}</div>
+				${s.menos.length ? `<h2 class="label" style="margin-top:24px">Lo que menos le gusta</h2><div class="bars low">${bars(s.menos.slice(0, 5), maxLow)}</div>` : ""}</section>
+		</div>
+		<div class="prof-grid three">
+			<section><h2 class="label">Favoritos · ${s.favs.length}</h2>${s.favs.map((p) => mini(p)).join("") || '<p class="hint">Ninguno todavía.</p>'}</section>
+			<section><h2 class="label">Deseados · ${s.wish.length}</h2>${s.wish.map((p) => mini(p)).join("") || '<p class="hint">Ninguno todavía.</p>'}</section>
+			<section><h2 class="label">Mejores puntajes</h2>${top.slice(0, 8).map((x) => mini(x.p, score(x))).join("") || '<p class="hint">Sin puntajes.</p>'}
+				${top.length > 8 ? `<h2 class="label" style="margin-top:24px">Los que menos</h2>${top.slice(-4).reverse().map((x) => mini(x.p, score(x))).join("")}` : ""}</section>
+		</div>`}
+	</div>`;
+}
+
 // ---------- Modo cata: perfumes por fila, reseñadores por columna ----------
 let EDITCELL = null;
 function cellView(p, n) {
@@ -407,7 +469,7 @@ function cellEdit(p, n) {
 }
 function cataTable(list) {
 	const cols = REV;
-	const head = `<tr><th class="c-pf" scope="col">Perfume</th>${cols.map((n) => `<th scope="col">${esc(n)}</th>`).join("")}<th scope="col">Prom.</th></tr>`;
+	const head = `<tr><th class="c-pf" scope="col">Perfume</th>${cols.map((n) => `<th scope="col"><a class="who" href="${revHref(n)}">${esc(n)}</a></th>`).join("")}<th scope="col">Prom.</th></tr>`;
 	const rowsFor = (l) => l.map((p) => {
 		const vals = cols.map((n) => opOf(p, n).puntaje).filter((x) => x != null);
 		const av = vals.length ? Math.round((vals.reduce((s, x) => s + x, 0) / vals.length) * 10) / 10 : null;
@@ -492,7 +554,7 @@ function friendsBox(p) {
 		</div>`;
 		if (!hasOp(o)) return `<div class="fr empty-fr"><b>${esc(n)}</b><span class="hint">Sin opinión</span>${canEdit() ? `<button class="link" data-fredit="${esc(n)}">Agregar</button>` : ""}</div>`;
 		return `<div class="fr">
-			<div class="fr-head"><b>${esc(n)}</b>${o.destacado ? `<span class="star" title="Destacado">★</span>` : ""}${o.favorito ? `<span class="star" title="Favorito">♥</span>` : ""}<span class="fr-score">${o.nota == null ? "–" : fmt(o.nota)}<small>/10</small></span></div>
+			<div class="fr-head"><a class="who" href="${revHref(n)}">${esc(n)}</a>${o.destacado ? `<span class="star" title="Destacado">★</span>` : ""}${o.favorito ? `<span class="star" title="Favorito">♥</span>` : ""}<span class="fr-score">${o.nota == null ? "–" : fmt(o.nota)}<small>/10</small></span></div>
 			<div class="fr-tags">${o.usaria != null ? `<span class="tag">${o.usaria ? "Lo usaría" : "No lo usaría"}</span>` : ""}${o.recomienda != null ? `<span class="tag">${o.recomienda ? "Lo recomienda" : "No lo recomienda"}</span>` : ""}</div>
 			${o.comentario ? `<p class="fr-com">${esc(o.comentario)}</p>` : ""}
 			${canEdit() ? `<button class="link" data-fredit="${esc(n)}">Editar</button>` : ""}
@@ -572,6 +634,8 @@ function pdpView(p) {
 }
 
 // ---------- Dibujar ----------
+const revHref = (n) => "#/r/" + encodeURIComponent(n);
+function routeRev() { const m = location.hash.match(/^#\/r\/(.+)$/); if (!m) return null; const n = decodeURIComponent(m[1]); return REV.includes(n) ? n : null; }
 function route() { const m = location.hash.match(/^#\/p\/([\w-]+)/); return m && BY.has(m[1]) ? BY.get(m[1]) : null; }
 function setTint(p) {
 	document.body.classList.toggle("tinted", !!p);
@@ -581,8 +645,9 @@ function render(animate) {
 	const p = route(), v = $("#view");
 	const draw = () => {
 		v.classList.toggle("still", !animate);
-		v.innerHTML = p ? pdpView(p) : listView();
-		document.title = p ? `${p.nombre} · Perfumería` : "Perfumería · Lucas Gaetani";
+		const rv = p ? null : routeRev();
+		v.innerHTML = p ? pdpView(p) : rv ? revView(rv) : listView();
+		document.title = p ? `${p.nombre} · Perfumería` : rv ? `Perfil de ${rv} · Perfumería` : "Perfumería · Lucas Gaetani";
 		setTint(p);
 		if (animate && !document.startViewTransition) { v.classList.remove("enter"); void v.offsetWidth; v.classList.add("enter"); }
 	};
@@ -590,6 +655,7 @@ function render(animate) {
 	return p;
 }
 function refreshList() {
+	if (routeRev()) { render(); return []; }
 	const list = sorted(P.filter(matches));
 	const keep = document.activeElement?.id;
 	$("#view").classList.add("still");
@@ -602,7 +668,7 @@ window.addEventListener("hashchange", () => {
 	OPTAB = "mia"; EDITING = null; CONFIRM_DEL = null;
 	const was = lastRoute, p = render(true);
 	lastRoute = p;
-	if (p) window.scrollTo({ top: 0 });
+	if (p || routeRev()) window.scrollTo({ top: 0 });
 	else if (was) window.scrollTo({ top: listScroll });
 });
 
@@ -782,9 +848,7 @@ function settingsBody() {
 		segOpt("tamano", "Tamaño de tarjetas", [["s", "Chicas"], ["m", "Medianas"], ["l", "Grandes"]]) +
 		`<div class="opt"><span class="label">Tinte al abrir un perfume · <span id="tinte-v">${AP.tinte}%</span></span>
 			<input type="range" min="0" max="60" step="2" value="${AP.tinte}" id="tinte" aria-label="Intensidad del tinte"></div>
-		<div class="opt"><span class="label">Reseñadores</span>
-			<div class="chips">${REV.map((n) => `<span class="tag">${esc(n)}${n === "Lucas" || !canEdit() ? "" : ` <button data-unrev="${esc(n)}" aria-label="Quitar a ${esc(n)}">${CONFIRM_REV === n ? "¿Borrar sus opiniones? Tocá de nuevo" : "×"}</button>`}</span>`).join("")}</div>
-			${canEdit() ? `<form class="row" id="rev-form"><input id="rev-new" class="txt" placeholder="Nombre" aria-label="Nombre del reseñador" maxlength="24"><button class="btn ghost">Agregar</button></form>` : `<p class="hint">Para sumar o quitar reseñadores, <button class="link" data-login>ingresá como admin</button>.</p>`}</div>
+		<div class="opt"><span class="label">Participantes</span><p class="hint">Los perfiles y los participantes se gestionan desde <button class="link" data-openacct>el ícono de cuenta</button>.</p></div>
 		${canEdit() && pendingLocal() ? `<div class="opt"><span class="label">Datos de este navegador</span>
 			<p class="hint">Hay cambios que hiciste antes de que existiera la base (en ${pendingLocal()} perfumes). Subilos para que queden para siempre y se vean en todos lados.</p>
 			<div class="row"><button class="btn" id="up-local">Subir a la base</button></div></div>` : ""}
@@ -796,6 +860,16 @@ function settingsBody() {
 let lastFocus, CONFIRM_REV = null;
 
 // ---------- Ingresar (cuenta de admin) ----------
+let PANEL = "settings";
+function participantsBlock() {
+	const count = (n) => P.filter((p) => { const o = opOf(p, n); return o.puntaje != null || o.favorito || o.deseado; }).length;
+	return `<div class="opt"><span class="label">Participantes</span>
+		<ul class="plist">${REV.map((n) => `<li><a href="${revHref(n)}" data-close><span class="avatar sm" aria-hidden="true">${esc(n.charAt(0))}</span><b>${esc(n)}</b><small>${count(n)} perfumes</small></a>${n === "Lucas" || !canEdit() ? "" : `<button class="link danger" data-unrev="${esc(n)}" aria-label="Quitar a ${esc(n)}">${CONFIRM_REV === n ? "¿Borrar sus opiniones? Tocá de nuevo" : "Quitar"}</button>`}</li>`).join("")}</ul>
+		${canEdit() ? `<form class="row" id="rev-form"><input id="rev-new" class="txt" placeholder="Nombre del nuevo participante" aria-label="Nombre del participante" maxlength="24"><button class="btn ghost">Agregar</button></form>` : ""}
+	</div>`;
+}
+const accountBody = () => (sb ? loginBody() : `<p class="hint">No se pudo conectar con la base de datos. Revisá la conexión y recargá.</p>`) + participantsBlock();
+const redrawPanel = () => { $("#settings-body").innerHTML = PANEL === "account" ? accountBody() : settingsBody(); };
 function loginBody() {
 	if (DB.admin) return `<div class="opt"><span class="label">Sesión</span><p>Estás como <b>admin</b>${DB.email ? ` (${esc(DB.email.replace("@" + ADMIN_DOMAIN, ""))})` : ""}. Podés editar todo.</p>
 		<div class="row"><button class="btn ghost" id="logout">Salir</button></div></div>`;
@@ -808,8 +882,8 @@ function loginBody() {
 		<div class="row"><button class="btn">Ingresar</button></div></form>`;
 }
 function openLogin() {
-	lastFocus = document.activeElement; $("#settings-title").textContent = DB.admin ? "Cuenta" : "Ingresar";
-	$("#settings-body").innerHTML = sb ? loginBody() : `<p class="hint">No se pudo conectar con la base de datos. Revisá la conexión y recargá.</p>`;
+	lastFocus = document.activeElement; PANEL = "account"; $("#settings-title").textContent = "Cuenta y participantes";
+	$("#settings-body").innerHTML = accountBody();
 	$("#settings").hidden = false; ($("#lg-user") || $("#settings .panel-head button")).focus();
 }
 async function doLogin() {
@@ -819,7 +893,7 @@ async function doLogin() {
 	const { error } = await sb.auth.signInWithPassword({ email, password: pw });
 	if (error) { $("#lg-msg").textContent = "Usuario o contraseña incorrectos."; return; }
 	await dbSession(); await dbLoad(); syncAuthBtn();
-	$("#settings-body").innerHTML = loginBody(); render();
+	redrawPanel(); render();
 	toast(DB.admin ? "Listo, estás como admin" : "Esa cuenta no es admin");
 }
 async function uploadLocal() {
@@ -847,30 +921,31 @@ function syncAuthBtn() {
 	b.setAttribute("aria-label", DB.admin ? "Cuenta de admin (sesión iniciada)" : "Ingresar como admin");
 	b.title = DB.admin ? "Admin" : "Ingresar";
 }
-function openSettings() { lastFocus = document.activeElement; $("#settings-title").textContent = "Apariencia"; $("#settings-body").innerHTML = settingsBody(); $("#settings").hidden = false; $("#settings .panel-head button").focus(); }
+function openSettings() { lastFocus = document.activeElement; PANEL = "settings"; $("#settings-title").textContent = "Apariencia"; $("#settings-body").innerHTML = settingsBody(); $("#settings").hidden = false; $("#settings .panel-head button").focus(); }
 function closeSettings() { $("#settings").hidden = true; lastFocus?.focus(); }
 $("#settings-btn").addEventListener("click", openSettings);
 $("#auth-btn").addEventListener("click", openLogin);
 $("#actor").addEventListener("change", (e) => { ACTOR = e.target.value; save("mp.actor", ACTOR); EDITING = null; render(); toast(`Ahora opinás como ${ACTOR}`); });
 $("#settings").addEventListener("click", (e) => {
 	if (e.target.closest("[data-close]")) return closeSettings();
+	if (e.target.closest("[data-openacct]")) return openLogin();
 	const b = e.target.closest("[data-ap]");
 	if (b) { AP[b.dataset.ap] = b.dataset.val; applyAp(); if (b.dataset.ap === "frascos") render(); $("#settings-body").innerHTML = settingsBody(); $(`[data-ap="${b.dataset.ap}"][data-val="${CSS.escape(b.dataset.val)}"]`)?.focus(); }
 	const ur = e.target.closest("[data-unrev]");
 	if (ur) {
 		const n = ur.dataset.unrev;
-		if (CONFIRM_REV !== n) { CONFIRM_REV = n; $("#settings-body").innerHTML = settingsBody(); return; }
+		if (CONFIRM_REV !== n) { CONFIRM_REV = n; redrawPanel(); return; }
 		CONFIRM_REV = null;
 		sb.from("resenadores").delete().eq("nombre", n).then(({ error }) => {
 			if (error) return toast("No se pudo quitar: " + error.message);
 			REV = REV.filter((x) => x !== n); for (const id in DB.rows) delete DB.rows[id][n];
-			toast(`${n} ya no es reseñador`); $("#settings-body").innerHTML = settingsBody(); if (route()) render();
+			toast(`${n} ya no es participante`); redrawPanel(); syncAuthBtn(); render();
 		});
 		return;
 	}
 	if (e.target.id === "up-local") { uploadLocal(); return; }
 	if (e.target.id === "reset-ap") { AP = { tema: "light", frascos: "fotos", fuente: "moderna", bordes: "suave", tamano: "m", acento: "", tinte: 30 }; applyAp(); render(); $("#settings-body").innerHTML = settingsBody(); }
-	if (e.target.id === "logout") { sb.auth.signOut().then(async () => { await dbSession(); $("#settings-body").innerHTML = loginBody(); render(); toast("Sesión cerrada"); }); return; }
+	if (e.target.id === "logout") { sb.auth.signOut().then(async () => { await dbSession(); redrawPanel(); syncAuthBtn(); render(); toast("Sesión cerrada"); }); return; }
 	if (e.target.id === "gen-copy") {
 		const txt = $("#gen-out").value;
 		const done = () => toast("Lista copiada");
@@ -894,7 +969,7 @@ $("#settings").addEventListener("submit", (e) => {
 	if (!n || REV.some((x) => x.toLowerCase() === n.toLowerCase())) return;
 	sb.from("resenadores").insert({ nombre: n, orden: REV.length }).then(({ error }) => {
 		if (error) return toast("No se pudo agregar: " + error.message);
-		REV.push(n); toast(`${n} agregado`); $("#settings-body").innerHTML = settingsBody(); $("#rev-new")?.focus(); if (route()) render();
+		REV.push(n); toast(`${n} agregado`); redrawPanel(); syncAuthBtn(); $("#rev-new")?.focus(); render();
 	});
 });
 $("#settings").addEventListener("input", (e) => {
