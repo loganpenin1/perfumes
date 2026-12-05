@@ -171,7 +171,9 @@ function stripe(p) {
 	const a = p.acordes.slice(0, 4), tot = a.reduce((s, x) => s + x.v, 0) || 1;
 	return `<div class="stripe" aria-hidden="true">${a.map((x) => `<i style="width:${(x.v / tot) * 100}%;background:${x.c}"></i>`).join("")}</div>`;
 }
-function visual(p) {
+function visual(p, big = false) {
+	// En la ficha va la foto entera (fundida con el fondo); en tarjetas y lista, el recorte
+	if (big && showPhoto(p)) return `<img src="${esc(p.fotoOrig || p.foto)}" class="orig" alt="Frasco de ${esc(p.nombre)}" decoding="async">`;
 	if (showPhoto(p)) return `<img src="${esc(p.foto)}" ${p.fotoOrig ? `data-orig="${esc(p.fotoOrig)}"` : 'class="orig"'} alt="Frasco de ${esc(p.nombre)}" loading="lazy" decoding="async">`;
 	return `<div class="bottle" aria-hidden="true"><span class="cap"></span><span class="neck"></span><span class="body"></span></div>`;
 }
@@ -403,7 +405,7 @@ function pdpView(p) {
 			<div class="pdp-step"><a href="#/p/${prev.id}" aria-label="Anterior: ${esc(prev.nombre)}">${ICON.left}</a><span>${i + 1} / ${P.length}</span><a href="#/p/${next.id}" aria-label="Siguiente: ${esc(next.nombre)}">${ICON.right}</a></div>
 		</nav>
 		<div class="pdp" style="${vars(p)}">
-			<div class="pdp-visual${showPhoto(p) ? " photo" : ""}">${visual(p)}</div>
+			<div class="pdp-visual${showPhoto(p) ? " photo" : ""}">${visual(p, true)}</div>
 			<div class="pdp-info">
 				<div class="pdp-title">
 					<span class="label">${f.tipo === "grupo" ? "Probados · " + esc(f.name) : f.id + " · " + esc(f.name)}</span>

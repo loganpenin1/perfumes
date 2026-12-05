@@ -313,3 +313,7 @@ textarea.op:focus { border-color: var(--muted); }
 .actor { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); }
 .actor select { height: 40px; border: 1px solid var(--accent); border-radius: min(var(--r), 12px); background: var(--surface); color: var(--fg); padding: 0 10px; font-weight: 600; }
 @media (max-width: 640px) { .actor span { display: none; } .actor select { max-width: 92px; } }
+
+/* Ficha: foto entera como antes, fundida con el fondo de color */
+.pdp-visual img.orig { position: static; width: 78%; height: 82%; object-fit: contain; mix-blend-mode: darken; filter: none; }
+[data-theme="dark"] .pdp-visual.photo { background: color-mix(in srgb, var(--c1) 14%, #e7e5e0); }
