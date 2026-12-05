@@ -29,7 +29,7 @@ const fromEstado = (e, base) => e === "por-probar" ? { probado: false, tengo: ba
 	: e === "decant" || e === "frasco" ? { probado: base.probado, tengo: e } : {};
 const TIERS = ["S", "A", "B", "C", "D"];
 const ORDEN = { perfil: "Grupo", nombre: "Nombre", casa: "Casa", puntaje: "Mi puntaje", amigos: "Promedio de amigos", tier: "Tier" };
-const LISTAS = { todos: "Todos", "por-probar": "Por probar", probados: "Probados", tengo: "Los que tengo" };
+const LISTAS = { todos: "Todos", "por-probar": "Por probar", probados: "Probados", tengo: "Los que tengo", deseados: "Deseados" };
 const YN = { usaria: "¿Lo usaría?", recomienda: "¿Lo recomendaría?", compraria: "¿Lo compraría?" };
 if (!PF.some((f) => f.id === "NV")) PF.push({ id: "NV", name: "Agregados", desc: "Perfumes que sumaste desde la página.", tipo: "grupo" });
 const PERFIL = Object.fromEntries(PF.map((f) => [f.id, f]));
@@ -55,7 +55,7 @@ function mine(p) {
 	const r = dbRow(p.id, "Lucas");
 	if (r) return { ...base, ...fromEstado(r.estado, base), ...(r.probado != null ? { probado: r.probado } : {}), ...(r.tengo != null ? { tengo: r.tengo } : {}),
 		tier: r.tier ?? base.tier, puntaje: r.nota != null ? Number(r.nota) : null,
-		favorito: !!r.favorito, opinion: r.comentario ?? "", usaria: r.usaria, recomienda: r.recomienda, compraria: r.compraria };
+		favorito: !!r.favorito, deseado: !!r.deseado, opinion: r.comentario ?? "", usaria: r.usaria, recomienda: r.recomienda, compraria: r.compraria };
 	if (!DB.ok) { const l = MINE[p.id] || {}; return { ...base, ...l, ...fromEstado(l.estado, base) }; }
 	return base;
 }
@@ -66,7 +66,7 @@ let REV = REV_DEFAULT.slice();
 const friends = () => REV.filter((n) => n !== "Lucas");
 function friendOp(p, n) {
 	const base = (p.resenas || {})[n] || {}, r = dbRow(p.id, n);
-	if (r) return { nota: r.nota != null ? Number(r.nota) : null, usaria: r.usaria, recomienda: r.recomienda, compraria: r.compraria, favorito: !!r.favorito, destacado: !!r.destacado, comentario: r.comentario || "" };
+	if (r) return { nota: r.nota != null ? Number(r.nota) : null, usaria: r.usaria, recomienda: r.recomienda, compraria: r.compraria, favorito: !!r.favorito, deseado: !!r.deseado, destacado: !!r.destacado, comentario: r.comentario || "" };
 	return DB.ok ? base : { ...base, ...((AMIGOS[p.id] || {})[n] || {}) };
 }
 const hasOp = (o) => o && (o.nota != null || o.comentario || o.usaria != null || o.recomienda != null || o.favorito);
@@ -83,7 +83,7 @@ const actor = () => (canEdit() && REV.includes(ACTOR) ? ACTOR : "Lucas");
 function opOf(p, n) {
 	if (n === "Lucas") return mine(p);
 	const o = friendOp(p, n);
-	return { probado: mine(p).probado, tengo: mine(p).tengo, tier: "", puntaje: o.nota ?? null, favorito: !!o.favorito, opinion: o.comentario || "",
+	return { probado: mine(p).probado, tengo: mine(p).tengo, tier: "", puntaje: o.nota ?? null, favorito: !!o.favorito, deseado: !!o.deseado, opinion: o.comentario || "",
 		usaria: o.usaria ?? null, recomienda: o.recomienda ?? null, compraria: o.compraria ?? null, destacado: !!o.destacado };
 }
 function setOp(p, n, patch, wait = 0) {
@@ -91,7 +91,7 @@ function setOp(p, n, patch, wait = 0) {
 	if (!canEdit()) { toast("Ingresá como admin para editar"); return false; }
 	const o = { ...opOf(p, n), ...patch };
 	const fields = { nota: o.puntaje ?? null, usaria: o.usaria ?? null, recomienda: o.recomienda ?? null, compraria: o.compraria ?? null,
-		favorito: !!o.favorito, destacado: !!o.destacado, comentario: o.opinion || null };
+		favorito: !!o.favorito, deseado: !!o.deseado, destacado: !!o.destacado, comentario: o.opinion || null };
 	(DB.rows[p.id] ||= {})[n] = { ...(dbRow(p.id, n) || {}), perfume_id: p.id, resenador: n, ...fields };
 	const k = p.id + "|" + n;
 	clearTimeout(saveTimers[k]);
@@ -199,7 +199,7 @@ async function dbSave(perfume, n, fields) {
 	if (error) { if (prev) DB.rows[perfume][n] = prev; else delete DB.rows[perfume][n]; toast("No se pudo guardar: " + error.message); return false; }
 	return true;
 }
-const mineRow = (m) => ({ estado: null, probado: !!m.probado, tengo: m.tengo || "", tier: m.tier || "", nota: m.puntaje, favorito: !!m.favorito, comentario: m.opinion || null,
+const mineRow = (m) => ({ estado: null, probado: !!m.probado, tengo: m.tengo || "", tier: m.tier || "", nota: m.puntaje, favorito: !!m.favorito, deseado: !!m.deseado, comentario: m.opinion || null,
 	usaria: m.usaria ?? null, recomienda: m.recomienda ?? null, compraria: m.compraria ?? null });
 const saveTimers = {};
 function setMine(id, patch, wait = 0) {
@@ -228,6 +228,7 @@ const vars = (p) => `--c1:${c1(p)};--c2:${c2(p)}`;
 const sdot = (k) => `<span class="sdot" style="background:var(--s-${k})"></span>`;
 const fmt = (n) => (n == null || n === "" ? "—" : String(n).replace(".", ","));
 const ICON = {
+	wish: `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.5h11v17l-5.5-4-5.5 4z"/></svg>`,
 	list: `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1"/><circle cx="4.5" cy="12" r="1"/><circle cx="4.5" cy="18" r="1"/></svg>`,
 	heart: `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.3a4.3 4.3 0 0 1 7.5 2.5C19.5 15.4 12 20 12 20z"/></svg>`,
 	chev: `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>`,
@@ -256,7 +257,8 @@ document.addEventListener("error", (e) => {
 	if (img.closest(".sw")) { img.remove(); return; }
 	const box = img.closest(".tile, .pdp-visual"); box.classList.remove("photo"); img.outerHTML = DRAWN;
 }, true);
-const favBtn = (p, m, cls) => `<button class="${cls}${m.favorito ? " on" : ""}" data-fav="${p.id}" aria-pressed="${m.favorito}" aria-label="${m.favorito ? "Quitar de favoritos" : "Agregar a favoritos"}">${ICON.heart}</button>`;
+const favBtn = (p, m, cls) => `<button class="${cls}${m.favorito ? " on" : ""}" data-fav="${p.id}" aria-pressed="${m.favorito}" aria-label="${m.favorito ? "Quitar de favoritos" : "Agregar a favoritos"}" title="Favorito">${ICON.heart}</button>`;
+const wishBtn = (p, m, cls) => `<button class="${cls} wish${m.deseado ? " on" : ""}" data-wish="${p.id}" aria-pressed="${m.deseado}" aria-label="${m.deseado ? "Quitar de deseados" : "Agregar a deseados"}" title="Lista de deseados">${ICON.wish}</button>`;
 
 // ---------- Filtrar y ordenar ----------
 function matches(p) {
@@ -264,6 +266,7 @@ function matches(p) {
 	if (UI.lista === "por-probar" && m.probado) return false;
 	if (UI.lista === "probados" && !m.probado) return false;
 	if (UI.lista === "tengo" && !m.tengo) return false;
+	if (UI.lista === "deseados" && !opOf(p, actor()).deseado) return false;
 	if (F.perfil.size && !F.perfil.has(p.perfil)) return false;
 	if (F.temporada.size && !F.temporada.has(p.temporada)) return false;
 	if (F.estado.size) {
@@ -358,7 +361,7 @@ function card(p) {
 	return `<article class="card" style="${vars(p)}">
 		<a class="tile${showPhoto(p) ? " photo" : ""}" href="#/p/${p.id}" aria-label="${esc(p.nombre)}, ${esc(p.casa)}">${visual(p)}</a>
 		${m.tier ? `<span class="badge" aria-label="Tier ${m.tier}">${m.tier}</span>` : ""}
-		${favBtn(p, opOf(p, actor()), "card-fav")}
+		${wishBtn(p, opOf(p, actor()), "card-fav")}${favBtn(p, opOf(p, actor()), "card-fav")}
 		<a class="card-txt" href="#/p/${p.id}" tabindex="-1">
 			<span class="card-casa">${esc(p.casa)}</span>
 			<span class="card-name">${esc(p.nombre)}</span>
@@ -378,7 +381,7 @@ function row(p) {
 		<span class="meta">${estadoTxt(m)}</span>
 		<span class="tmono">${m.tier || "—"}</span>
 		<span class="tmono">${fmt(m.puntaje)}</span>
-		${favBtn(p, opOf(p, actor()), "tfav")}
+		<span class="tacts">${wishBtn(p, opOf(p, actor()), "tfav")}${favBtn(p, opOf(p, actor()), "tfav")}</span>
 	</a>`;
 }
 function groups(list) {
@@ -438,10 +441,10 @@ function listBody(list) {
 function listView() {
 	const list = sorted(P.filter(matches));
 	const cnt = (fn) => P.filter((p) => fn(mine(p))).length;
-	const probados = cnt((m) => m.probado), porProbar = P.length - probados, tengo = cnt((m) => !!m.tengo), favs = P.filter((p) => opOf(p, actor()).favorito).length;
+	const probados = cnt((m) => m.probado), porProbar = P.length - probados, tengo = cnt((m) => !!m.tengo), favs = P.filter((p) => opOf(p, actor()).favorito).length, deseos = P.filter((p) => opOf(p, actor()).deseado).length;
 	return `<div class="head">
 			<div><h1>${UI.lista === "todos" ? "Perfumes" : LISTAS[UI.lista]}</h1>
-			<p>${list.length} perfumes · ${porProbar} por probar · ${probados} probados · ${tengo} en mi colección · ${favs} favoritos</p></div>
+			<p>${list.length} ${list.length === 1 ? "perfume" : "perfumes"} · ${porProbar} por probar · ${probados} probados · ${tengo} en mi colección · ${favs} favoritos${deseos ? ` · ${deseos} deseados` : ""}</p></div>
 			<div class="head-tools">${canEdit() ? `<button class="btn ghost" data-add>+ Agregar perfume</button>` : ""}<button class="btn ghost" data-genlist>${ICON.list}Generar lista</button>
 			<div class="seg lista-seg" role="group" aria-label="Lista">${Object.entries(LISTAS).map(([k, v]) => `<button data-lista="${k}" aria-pressed="${UI.lista === k}">${v}</button>`).join("")}</div></div>
 		</div>
@@ -526,7 +529,10 @@ function pdpView(p) {
 							<button role="tab" data-optab="mia" aria-pressed="${OPTAB === "mia"}" aria-selected="${OPTAB === "mia"}">${who === "Lucas" ? "Mi opinión" : "Opinión de " + esc(who)}</button>
 							<button role="tab" data-optab="amigos" aria-pressed="${OPTAB === "amigos"}" aria-selected="${OPTAB === "amigos"}">Amigos${Object.keys(friendOps(p)).length ? ` · ${Object.keys(friendOps(p)).length}` : ""}</button>
 						</div>
-						<button class="fav-btn${mo.favorito ? " on" : ""}" data-fav="${p.id}" aria-pressed="${mo.favorito}"${canEdit() ? "" : " disabled"}>${ICON.heart}${who === "Lucas" ? "Favorito" : "Favorito de " + esc(who)}</button>
+						<div class="fav-acts">
+							<button class="fav-btn${mo.deseado ? " on" : ""}" data-wish="${p.id}" aria-pressed="${mo.deseado}"${canEdit() ? "" : " disabled"}>${ICON.wish}Deseado</button>
+							<button class="fav-btn${mo.favorito ? " on" : ""}" data-fav="${p.id}" aria-pressed="${mo.favorito}"${canEdit() ? "" : " disabled"}>${ICON.heart}${who === "Lucas" ? "Favorito" : "Favorito de " + esc(who)}</button>
+						</div>
 					</div>
 					${OPTAB === "mia" ? myBox(p, mo, who) : friendsBox(p)}
 				</section>
@@ -605,7 +611,13 @@ document.addEventListener("click", (e) => {
 	const t = e.target.closest("button, a, input");
 	if (!t) { if (openPop && !e.target.closest("#pop")) { openPop = null; refreshList(); } return; }
 	const d = t.dataset;
-	if (t.closest("a.tile, a.card-txt, a.trow") && !d.fav) listScroll = window.scrollY;
+	if (t.closest("a.tile, a.card-txt, a.trow") && !d.fav && !d.wish) listScroll = window.scrollY;
+	if (d.wish) {
+		e.preventDefault(); e.stopPropagation();
+		const p = BY.get(d.wish), who = actor(), on = !opOf(p, who).deseado;
+		if (setOp(p, who, { deseado: on })) toast(`${on ? "Agregado a" : "Quitado de"} deseados${who === "Lucas" ? "" : " de " + who}`);
+		return route() ? render() : refreshList();
+	}
 	if (d.fav) {
 		e.preventDefault(); e.stopPropagation();
 		const p = BY.get(d.fav), who = actor(), on = !opOf(p, who).favorito;

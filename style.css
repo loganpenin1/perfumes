@@ -142,7 +142,7 @@ body.tinted .top { background: color-mix(in srgb, var(--bg) 55%, transparent); }
 
 /* ---------- Lista densa ---------- */
 .table { background: var(--surface); border: 1px solid var(--line); border-radius: min(var(--r), 12px); overflow: hidden; margin-top: 16px; }
-.trow { display: grid; grid-template-columns: 40px 38px minmax(0, 1.6fr) minmax(90px, 1fr) 130px 110px 44px 52px 36px; gap: 12px; align-items: center; padding: 10px 16px; border-bottom: 1px solid var(--line); font-size: 13px; }
+.trow { display: grid; grid-template-columns: 40px 38px minmax(0, 1.6fr) minmax(90px, 1fr) 130px 110px 44px 52px 64px; gap: 12px; align-items: center; padding: 10px 16px; border-bottom: 1px solid var(--line); font-size: 13px; }
 .trow:last-child { border-bottom: 0; }
 a.trow:hover { background: var(--soft); }
 .thead { font-family: var(--label); font-size: 10px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); padding-block: 12px; }
@@ -248,7 +248,7 @@ textarea.op:focus { border-color: var(--muted); }
 	.pdp { grid-template-columns: 1fr; }
 	.pdp-visual { position: relative; top: 0; aspect-ratio: 1 / .8; }
 	.facts { grid-template-columns: 1fr; }
-	.trow { grid-template-columns: 30px minmax(0, 1fr) 70px 36px 30px; }
+	.trow { grid-template-columns: 30px minmax(0, 1fr) 70px 36px 58px; }
 	.trow > :nth-child(1), .trow > :nth-child(4), .trow > :nth-child(5), .trow > :nth-child(6) { display: none; }
 }
 @media (max-width: 640px) {
@@ -358,3 +358,10 @@ select.txt { appearance: auto; }
 	.cata { min-width: 0; }
 	.cata td { padding: 6px 4px; }
 }
+
+/* Deseados (wishlist), al lado del corazón */
+.card-fav.wish { right: 48px; }
+.wish svg { stroke-linejoin: round; }
+.tacts { display: inline-flex; gap: 6px; justify-content: flex-end; }
+[data-admin="no"] .tacts .tfav:not(.on) { visibility: hidden; }
+.fav-acts { display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
