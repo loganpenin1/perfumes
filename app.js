@@ -451,7 +451,7 @@ function revView(n) {
 }
 
 // ---------- Modo cata: perfumes por fila, reseñadores por columna ----------
-let EDITCELL = null;
+let EDITCELL = null, CATAADD = false;
 function cellView(p, n) {
 	const o = opOf(p, n), star = o.favorito || o.destacado;
 	if (!hasOp({ nota: o.puntaje, usaria: o.usaria, recomienda: o.recomienda, favorito: star })) return `<span class="c-empty">–</span>`;
@@ -468,8 +468,8 @@ function cellEdit(p, n) {
 	</div>`;
 }
 function cataTable(list) {
-	const cols = REV;
-	const head = `<tr><th class="c-pf" scope="col">Perfume</th>${cols.map((n) => `<th scope="col"><a class="who" href="${revHref(n)}">${esc(n)}</a></th>`).join("")}<th scope="col">Prom.</th></tr>`;
+	const off = new Set(UI.cataOff || []), cols = REV.filter((n) => !off.has(n)), hidden = REV.filter((n) => off.has(n));
+	const head = `<tr><th class="c-pf" scope="col">Perfume</th>${cols.map((n) => `<th scope="col" class="c-col"><a class="who" href="${revHref(n)}">${esc(n)}</a><button class="c-x" data-cataoff="${esc(n)}" aria-label="Sacar a ${esc(n)} de esta tabla" title="Sacar de la tabla">×</button></th>`).join("")}<th scope="col" class="c-plus"><button class="c-addbtn" data-cataadd aria-expanded="${CATAADD}" aria-label="Sumar participante a la tabla" title="Sumar participante">+</button>${CATAADD ? `<div class="c-addmenu" role="menu">${hidden.map((n) => `<button role="menuitem" data-cataon="${esc(n)}">${esc(n)}</button>`).join("") || `<p class="hint">Ya están todos.</p>`}${canEdit() ? `<button role="menuitem" class="link" data-openacct>Nuevo participante…</button>` : ""}</div>` : ""}</th><th scope="col">Prom.</th></tr>`;
 	const rowsFor = (l) => l.map((p) => {
 		const vals = cols.map((n) => opOf(p, n).puntaje).filter((x) => x != null);
 		const av = vals.length ? Math.round((vals.reduce((s, x) => s + x, 0) / vals.length) * 10) / 10 : null;
@@ -478,12 +478,12 @@ function cataTable(list) {
 				const k = p.id + "|" + n, ed = EDITCELL === k;
 				return `<td class="${ed ? "editing" : ""}">${ed ? cellEdit(p, n) : canEdit() ? `<button class="c-btn" data-cell="${esc(k)}" aria-label="Editar ${esc(n)} en ${esc(p.nombre)}">${cellView(p, n)}</button>` : cellView(p, n)}</td>`;
 			}).join("")}
-			<td class="c-avg">${av == null ? "–" : fmt(av)}</td></tr>`;
+			<td class="c-plus"></td><td class="c-avg">${av == null ? "–" : fmt(av)}</td></tr>`;
 	}).join("");
 	return `<p class="hint c-legend">Nota · <i class="y">U</i> lo usaría · <i class="y">R</i> lo recomienda · ★ destacado${canEdit() ? " · Tocá una casilla para editarla." : ""}</p>
 		<div class="cata-wrap"><table class="cata">
 		<thead>${head}</thead>
-		${groups(list).map(([f, l]) => `<tbody>${f ? `<tr class="c-group"><th colspan="${cols.length + 2}">${esc(grupoLabel(f))}</th></tr>` : ""}${rowsFor(l)}</tbody>`).join("")}
+		${groups(list).map(([f, l]) => `<tbody>${f ? `<tr class="c-group"><th colspan="${cols.length + 3}">${esc(grupoLabel(f))}</th></tr>` : ""}${rowsFor(l)}</tbody>`).join("")}
 	</table></div>`;
 }
 function listBody(list) {
@@ -674,6 +674,7 @@ window.addEventListener("hashchange", () => {
 
 // ---------- Eventos ----------
 document.addEventListener("click", (e) => {
+	if (CATAADD && !e.target.closest(".c-plus")) { CATAADD = false; const y = window.scrollY; refreshList(); window.scrollTo(0, y); }
 	const t = e.target.closest("button, a, input");
 	if (!t) { if (openPop && !e.target.closest("#pop")) { openPop = null; refreshList(); } return; }
 	const d = t.dataset;
@@ -700,6 +701,10 @@ document.addEventListener("click", (e) => {
 	if (d.add !== undefined) return openAdd();
 	if (d.editp) return openAdd(BY.get(d.editp));
 	if (d.delp) { const p = BY.get(d.delp); if (CONFIRM_DEL !== p.id) { CONFIRM_DEL = p.id; return render(); } CONFIRM_DEL = null; removePerfume(p); return; }
+	if (d.cataoff) { UI.cataOff = [...new Set([...(UI.cataOff || []), d.cataoff])]; save("mp.ui", UI); CATAADD = false; const y = window.scrollY; refreshList(); window.scrollTo(0, y); return; }
+	if (d.cataon) { UI.cataOff = (UI.cataOff || []).filter((n) => n !== d.cataon); save("mp.ui", UI); CATAADD = false; const y = window.scrollY; refreshList(); window.scrollTo(0, y); return; }
+	if (d.cataadd !== undefined) { CATAADD = !CATAADD; const y = window.scrollY; refreshList(); window.scrollTo(0, y); return; }
+	if (d.openacct !== undefined) { CATAADD = false; refreshList(); return openLogin(); }
 	if (d.cell) { EDITCELL = d.cell; const y = window.scrollY; refreshList(); window.scrollTo(0, y); $(".c-edit input")?.focus(); return; }
 	if (d.cdone !== undefined) { EDITCELL = null; const y = window.scrollY; refreshList(); window.scrollTo(0, y); return; }
 	if (d.cyn && EDITCELL) {
