@@ -109,7 +109,7 @@ body.tinted .top { background: color-mix(in srgb, var(--bg) 55%, transparent); }
 .group-head p { color: var(--muted); font-size: 13px; }
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(var(--card-min), 1fr)); gap: 28px 16px; }
 .card { display: flex; flex-direction: column; gap: 10px; position: relative; }
-.tile { position: relative; aspect-ratio: 1 / 1.02; border-radius: var(--r); display: grid; place-items: center; overflow: hidden;
+.tile { isolation: isolate; position: relative; aspect-ratio: 1 / 1.02; border-radius: var(--r); display: grid; place-items: center; overflow: hidden;
 	background: color-mix(in srgb, var(--c1) 22%, var(--tile)); transition: background-color .4s, transform .5s var(--ease); }
 [data-theme="dark"] .tile { background: radial-gradient(62% 70% at 50% 58%, color-mix(in srgb, var(--c1) 30%, transparent), transparent 72%), var(--tile); }
 .card:hover .tile { background-color: color-mix(in srgb, var(--c1) 34%, var(--tile)); }
@@ -167,7 +167,7 @@ a.trow:hover { background: var(--soft); }
 .pdp-step { display: flex; gap: 6px; align-items: center; }
 .pdp-step a { width: 34px; height: 34px; display: grid; place-items: center; border-radius: 50%; border: 1px solid var(--line-2); }
 .pdp { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(24px, 5vw, 72px); align-items: start; }
-.pdp-visual { position: sticky; top: 92px; aspect-ratio: 1 / 1.05; border-radius: calc(var(--r) + 6px); display: grid; place-items: center; background: color-mix(in srgb, var(--c1) 16%, color-mix(in srgb, var(--surface) 55%, transparent)); }
+.pdp-visual { position: sticky; top: 92px; aspect-ratio: 1 / 1.05; border-radius: calc(var(--r) + 6px); display: grid; place-items: center; background: color-mix(in srgb, var(--c1) 14%, var(--surface)); isolation: isolate; }
 .pdp-visual .bottle { width: 30%; }
 .pdp-visual img { width: 78%; height: 82%; object-fit: contain; mix-blend-mode: multiply; }
 .pdp-info { display: flex; flex-direction: column; gap: 26px; padding-bottom: 20px; }
